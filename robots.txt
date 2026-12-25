@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vetrinaoccasioni.site/accademia/sitemap.xml

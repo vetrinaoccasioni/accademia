@@ -1,0 +1,416 @@
+/* Accademia Bisesi Gianluca — stile condiviso.
+   Testata navy #1f4e79, accento bordeaux #9f1239, titoli in Fraunces,
+   testo in Sora. Tutto centrato, pensato prima per lo smartphone. */
+:root {
+  --blu: #1f4e79;
+  --blu-scuro: #14334f;
+  --blu-chiaro: #2f6aa5;
+  --grigio: #5a6570;
+  --grigio-chiaro: #eef1f4;
+  --bordeaux: #9f1239;
+  --bordeaux-scuro: #7f0e2e;
+  --bordeaux-chiaro: #fdf2f5;
+  --oro: #d4a017;
+  --verde: #1e6b34;
+  --verde-chiaro: #e6f4ea;
+  --rosso: #a1271b;
+  --rosso-chiaro: #fdecea;
+  --testo: #22282e;
+  --sfondo: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Sora", "Segoe UI", Arial, Helvetica, sans-serif;
+  color: var(--testo);
+  background: var(--sfondo);
+  line-height: 1.6;
+}
+
+h1, h2, h3 { font-family: "Fraunces", Georgia, "Times New Roman", serif; }
+
+header {
+  background: var(--blu);
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+}
+
+header .nome-sito {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+header .sottotitolo {
+  margin: 0.2rem 0 0.8rem;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  justify-content: center;
+}
+
+nav a { color: #fff; text-decoration: none; font-weight: 700; }
+nav a:hover { text-decoration: underline; }
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.2rem 1rem 2rem;
+}
+
+h1 { color: var(--blu); font-size: 1.8rem; margin-top: 0.4rem; }
+h2 { color: var(--blu); font-size: 1.3rem; margin-top: 2rem; }
+a { color: var(--blu-chiaro); }
+
+/* CENTRATURA GENERALE — regola di Gianluca: tutto centrato, visione ottimale su smartphone */
+h1, h2, h3, h4 { text-align: center; }
+section p, .lead { text-align: center; }
+ul, ol { list-style-position: inside; }
+
+.hero { text-align: center; padding: 0.5rem 0 0.5rem; }
+.hero .contatore {
+  display: inline-block;
+  background: var(--bordeaux);
+  color: #fff;
+  font-weight: 800;
+  border-radius: 999px;
+  padding: 0.45rem 1.2rem;
+  font-size: 1.05rem;
+  margin: 0.6rem 0;
+}
+.hero .lead { font-size: 1.12rem; max-width: 720px; margin: 0.6rem auto; }
+
+.passaggi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.passaggio {
+  background: var(--grigio-chiaro);
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+}
+
+.passaggio .numero {
+  display: inline-block;
+  background: var(--bordeaux);
+  color: #fff;
+  font-weight: 800;
+  border-radius: 50%;
+  width: 2rem;
+  height: 2rem;
+  line-height: 2rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.passaggio p { margin: 0; }
+
+.pulsante {
+  display: inline-block;
+  background: var(--blu-chiaro);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 0.7rem 1.3rem;
+  border: none;
+  border-radius: 6px;
+  margin: 0.5rem 0;
+  cursor: pointer;
+  font: inherit;
+}
+
+.pulsante:hover { opacity: 0.9; }
+.pulsante:disabled { opacity: 0.5; cursor: not-allowed; }
+.pulsante-secondario { background: var(--blu); }
+.pulsante-bordeaux { background: var(--bordeaux); }
+.pulsante-whatsapp { background: #25d366; }
+.pulsante-piccolo { padding: 0.45rem 0.9rem; font-size: 0.95rem; margin: 0; }
+
+.nota { font-size: 0.9rem; color: var(--grigio); }
+
+footer {
+  background: var(--blu);
+  color: #fff;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+footer a { color: #ffd9ae; }
+
+@media (max-width: 600px) {
+  header .nome-sito { font-size: 1.25rem; }
+  h1 { font-size: 1.5rem; }
+  nav ul { gap: 0.3rem 0.9rem; }
+}
+
+/* === Catalogo corsi === */
+.area-catalogo { margin-top: 2.2rem; }
+.area-desc { text-align: center; color: var(--grigio); margin-top: -0.4rem; }
+
+.griglia-corsi {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.carta-corso {
+  border: 1px solid var(--grigio-chiaro);
+  border-top: 5px solid var(--bordeaux);
+  border-radius: 10px;
+  background: #fbfcfd;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+
+.carta-corso h3 { margin: 0.2rem 0 0.4rem; color: var(--blu); font-size: 1.08rem; }
+.carta-corso p { margin: 0.3rem 0 0.6rem; }
+.carta-corso .pulsante { margin-top: auto; }
+.carta-corso.arrivo { border-top-color: var(--grigio); background: #f7f8f9; }
+
+.meta-corso { color: var(--grigio); font-size: 0.92rem; font-weight: 600; text-align: center; }
+.stato-corso { font-weight: 700; color: var(--blu); }
+.stato-corso.fatto { color: var(--verde); }
+
+.etichetta-arrivo {
+  display: inline-block;
+  background: var(--oro);
+  color: #3a2c07;
+  font-weight: 800;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  border-radius: 999px;
+  padding: 0.25rem 0.9rem;
+  margin: 0.3rem auto;
+}
+
+.griglia-inarrivo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.carta-inarrivo {
+  border: 2px dashed var(--grigio);
+  border-radius: 10px;
+  background: #fbfcfd;
+  padding: 1rem;
+  text-align: center;
+  color: var(--grigio);
+}
+
+.carta-inarrivo h3 { margin: 0.2rem 0 0.4rem; color: var(--blu); }
+
+.riquadro-onesto {
+  background: #fff8ec;
+  border: 2px solid #f0dcb4;
+  border-radius: 12px;
+  padding: 1.1rem 1.2rem;
+  margin: 1.2rem 0;
+  text-align: center;
+}
+
+/* === Account, registrazione e blocco === */
+.banner-gratuito {
+  background: #fff8ec;
+  border: 2px solid #f0dcb4;
+  color: #7a5410;
+  border-radius: 10px;
+  padding: 0.9rem 1rem;
+  font-weight: 800;
+  text-align: center;
+  font-size: 1.05rem;
+  margin: 1rem 0;
+}
+
+.blocco-registrazione {
+  border: 3px solid var(--bordeaux);
+  border-radius: 14px;
+  background: var(--bordeaux-chiaro);
+  padding: 1.6rem 1rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+.blocco-registrazione .blocco-titolo {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--blu);
+  margin: 0.2rem 0 0.6rem;
+}
+
+.auth-griglia {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.auth-box {
+  border: 1px solid var(--grigio-chiaro);
+  border-radius: 8px;
+  padding: 1rem;
+  background: #fbfcfd;
+  text-align: left;
+}
+
+.auth-box label { display: block; font-weight: 600; margin-bottom: 0.8rem; }
+
+.auth-box input, .auth-box select, .auth-box textarea {
+  display: block;
+  width: 100%;
+  margin-top: 0.3rem;
+  padding: 0.55rem;
+  border: 1px solid var(--grigio);
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 400;
+  background: #fff;
+}
+
+.auth-box .pulsante { border: none; cursor: pointer; font: inherit; margin-right: 0.4rem; }
+.auth-box .pulsante:disabled { opacity: 0.5; cursor: not-allowed; }
+.pulsante-google { background: var(--blu-chiaro); }
+
+.auth-msg { border-radius: 8px; padding: 0.8rem 1rem; margin: 1rem 0; }
+.auth-msg.ok { background: var(--verde-chiaro); color: var(--verde); border: 1px solid var(--verde); }
+.auth-msg.errore { background: var(--rosso-chiaro); color: var(--rosso); border: 1px solid var(--rosso); }
+
+.msg { border-radius: 8px; padding: 0.8rem 1rem; margin: 0.8rem 0; text-align: center; }
+.msg.ok { background: var(--verde-chiaro); color: var(--verde); border: 1px solid var(--verde); }
+.msg.errore { background: var(--rosso-chiaro); color: var(--rosso); border: 1px solid var(--rosso); }
+.msg.info { background: var(--bordeaux-chiaro); color: var(--blu); border: 1px solid var(--blu); }
+
+/* === Pagina corso: programma === */
+.elenco-lezioni { list-style: none; margin: 1rem 0; padding: 0; }
+.elenco-lezioni .lezione {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid var(--grigio-chiaro);
+  border-left: 5px solid var(--bordeaux);
+  border-radius: 8px;
+  background: #fbfcfd;
+  padding: 0.8rem 1rem;
+  margin: 0.6rem 0;
+  text-align: left;
+}
+.elenco-lezioni .lez-testo { flex: 1 1 260px; }
+.elenco-lezioni .vista { color: var(--verde); font-weight: 700; white-space: nowrap; }
+
+/* === Esame finale === */
+.domanda {
+  border: 1px solid var(--grigio-chiaro);
+  border-radius: 10px;
+  background: #fbfcfd;
+  padding: 1rem 1.1rem;
+  margin: 1rem 0;
+  text-align: left;
+}
+.domanda legend { font-weight: 700; color: var(--blu); padding: 0 0.4rem; }
+.opzione { display: block; padding: 0.45rem 0.6rem; border-radius: 6px; cursor: pointer; }
+.opzione:hover { background: var(--bordeaux-chiaro); }
+.opzione input { margin-right: 0.5rem; }
+.perche { border-radius: 8px; padding: 0.7rem 0.9rem; margin: 0.7rem 0 0; font-size: 0.95rem; }
+.perche.giusta { background: var(--verde-chiaro); color: #14532d; }
+.perche.sbagliata { background: var(--rosso-chiaro); color: #7f1d1d; }
+
+.esito-finale {
+  border-radius: 14px;
+  padding: 1.6rem 1rem;
+  text-align: center;
+  margin: 1rem 0;
+}
+.esito-finale.superato { background: var(--verde-chiaro); border: 3px solid var(--verde); }
+.esito-finale.non-superato { background: var(--rosso-chiaro); border: 3px solid var(--rosso); }
+.esito-finale.in-corso { background: var(--grigio-chiaro); border: 3px solid var(--grigio); }
+.esito-finale .grande { font-size: 1.6rem; font-weight: 800; margin: 0.2rem 0; font-family: "Fraunces", Georgia, serif; }
+.esito-finale.superato .grande { color: var(--verde); }
+.esito-finale.non-superato .grande { color: var(--rosso); }
+
+/* === Attestato === */
+.riquadro-pagamento {
+  border: 3px solid var(--bordeaux);
+  border-radius: 14px;
+  background: var(--bordeaux-chiaro);
+  padding: 1.4rem 1.1rem;
+  margin: 1.2rem 0;
+  text-align: center;
+}
+.riquadro-pagamento input[type="text"] {
+  padding: 0.55rem;
+  border: 1px solid var(--grigio);
+  border-radius: 6px;
+  font: inherit;
+  max-width: 260px;
+  width: 100%;
+}
+
+.attestato {
+  position: relative;
+  border: 4px double var(--bordeaux);
+  border-radius: 10px;
+  background: #fffdf5;
+  padding: 2rem 1.4rem;
+  margin: 1.2rem auto;
+  max-width: 760px;
+  text-align: center;
+  overflow: hidden;
+}
+.attestato .att-logo { width: 84px; height: auto; }
+.attestato .att-testa { font-family: "Fraunces", Georgia, serif; font-size: 1.15rem; color: var(--blu); margin: 0.3rem 0 0; }
+.attestato .att-titolo { font-family: "Fraunces", Georgia, serif; font-size: 1.9rem; font-weight: 700; color: var(--bordeaux); letter-spacing: 1px; margin: 0.4rem 0 1rem; }
+.attestato .att-corso { font-family: "Fraunces", Georgia, serif; font-size: 1.35rem; font-weight: 700; color: var(--blu); }
+.attestato .att-data { font-weight: 700; }
+.attestato .att-nota { font-size: 0.82rem; color: var(--grigio); max-width: 560px; margin: 1rem auto 0; }
+.attestato .att-firma { margin-top: 1.1rem; font-style: italic; color: var(--blu); }
+.attestato .att-verifica {
+  display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; justify-content: center;
+  border-top: 1px solid #e5d9b8; padding-top: 1rem; margin-top: 1rem; text-align: left;
+}
+.attestato .att-qr svg { width: 110px; height: 110px; display: block; }
+.attestato .att-verifica-testo { font-size: 0.9rem; max-width: 420px; }
+.attestato .att-nongaranzia {
+  border-top: 1px solid #e5d9b8; padding-top: 1rem; margin-top: 1rem; font-size: 0.9rem;
+}
+.attestato.anteprima { filter: none; opacity: 0.92; }
+.attestato.anteprima > *:not(.filigrana) { filter: blur(1.6px); }
+.attestato .filigrana {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 1.25rem; color: rgba(159, 18, 57, 0.55);
+  transform: rotate(-12deg);
+  pointer-events: none; text-align: center; padding: 1rem;
+}
+
+.elenco-attestati { text-align: left; max-width: 720px; margin: 0 auto; }
+.elenco-attestati li { margin: 0.6rem 0; }
+
+@media print {
+  body * { visibility: hidden; }
+  #attestato-stampa, #attestato-stampa * { visibility: visible; }
+  #attestato-stampa { position: absolute; left: 0; right: 0; top: 0; margin: 0 auto; }
+  .no-print { display: none !important; }
+}
