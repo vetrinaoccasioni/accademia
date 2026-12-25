@@ -357,6 +357,7 @@ footer a { color: #ffd9ae; }
 }
 .lez-riepilogo h3 { color: var(--bordeaux); }
 .lez-approfondimento { border-top: 1px dashed var(--grigio); padding-top: 0.8rem; }
+.lez-slide { border-top: 1px dashed var(--grigio); padding-top: 0.8rem; }
 
 /* === Esame finale === */
 .domanda {

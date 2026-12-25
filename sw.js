@@ -1,6 +1,6 @@
 // Service worker Accademia Bisesi Gianluca — cache leggera per avvio rapido dell'app installata.
 // Nota: i moduli Firebase arrivano da CDN esterni e non vengono messi in cache qui.
-var CACHE = "accademia-v4";
+var CACHE = "accademia-v5";
 var PAGINE = [
   "./",
   "./index.html",
@@ -40,6 +40,9 @@ self.addEventListener("activate", function (e) {
 });
 self.addEventListener("fetch", function (e) {
   if (e.request.method !== "GET") return;
+  // I PDF delle lezioni sono materiale protetto riservato agli iscritti:
+  // NON vanno mai messi nella cache offline del service worker.
+  if (e.request.url.indexOf("/pdf-lezioni/") !== -1) return;
   e.respondWith(
     fetch(e.request).then(function (r) {
       var copia = r.clone();
