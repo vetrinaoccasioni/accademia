@@ -86,9 +86,21 @@
         "<h2>Programma del corso</h2><ol class=\"elenco-lezioni\">";
       corso.lezioni.forEach(function (l, i) {
         var vista = viste.indexOf(i) !== -1;
-        htmlC += "<li class=\"lezione\"><span class=\"lez-testo\"><strong>Lezione " + (i + 1) + ".</strong> " + esc(l.t) + (vista ? " <span class=\"vista\">✔ vista</span>" : "") + "</span>" +
-          "<span class=\"lez-azioni area-gated\" style=\"display:none\"><a class=\"pulsante pulsante-piccolo\" href=\"" + esc(l.u) + "\" target=\"_blank\" rel=\"noopener\" data-lezione=\"" + i + "\">Apri la lezione</a></span>" +
-          "<span class=\"lez-azioni area-locked\"><a class=\"pulsante pulsante-piccolo pulsante-secondario\" href=\"account.html\">Registrati gratis per iniziare</a></span></li>";
+        var intestazione = "<span class=\"lez-testo\"><strong>Lezione " + (i + 1) + ".</strong> " + esc(l.t) + (vista ? " <span class=\"vista\">✔ vista</span>" : "") + "</span>";
+        var registrazione = "<span class=\"lez-azioni area-locked\"><a class=\"pulsante pulsante-piccolo pulsante-secondario\" href=\"account.html\">Registrati gratis per iniziare</a></span>";
+        if (l.testo) {
+          // Lezione potenziata: il testo originale si legge dentro la pagina
+          // del corso; la guida collegata resta come approfondimento in fondo.
+          htmlC += "<li class=\"lezione lezione-con-testo\"><div class=\"lez-riga\">" + intestazione +
+            "<span class=\"lez-azioni area-gated\" style=\"display:none\"><button type=\"button\" class=\"pulsante pulsante-piccolo lez-toggle\" data-lezione-toggle=\"" + i + "\" aria-expanded=\"false\" aria-controls=\"lez-corpo-" + i + "\">Leggi la lezione</button></span>" +
+            registrazione + "</div>" +
+            "<div class=\"lez-corpo area-gated\" id=\"lez-corpo-" + i + "\" hidden>" + l.testo +
+            "<p class=\"lez-approfondimento\"><a class=\"pulsante pulsante-piccolo pulsante-secondario\" href=\"" + esc(l.u) + "\" target=\"_blank\" rel=\"noopener\" data-lezione=\"" + i + "\">Guida illustrata completa</a> <span class=\"nota\">Si apre in una nuova scheda: è l’approfondimento illustrato di questa lezione.</span></p></div></li>";
+        } else {
+          htmlC += "<li class=\"lezione\">" + intestazione +
+            "<span class=\"lez-azioni area-gated\" style=\"display:none\"><a class=\"pulsante pulsante-piccolo\" href=\"" + esc(l.u) + "\" target=\"_blank\" rel=\"noopener\" data-lezione=\"" + i + "\">Apri la lezione</a></span>" +
+            registrazione + "</li>";
+        }
       });
       htmlC += "</ol>" +
         "<div class=\"riquadro-onesto\"><p><strong>Esame finale e attestato.</strong> Quando hai seguito le lezioni puoi sostenere l'<strong>esame finale gratuito</strong>: " + corso.domande.length + " domande, si supera con almeno l'" + corso.soglia + "% di risposte giuste. Se vuoi, dopo l'esame puoi richiedere l'<strong>attestato di frequenza</strong> dell'Accademia Bisesi Gianluca: è <strong>a pagamento (" + esc(prezzo()) + ")</strong> e viene rilasciato con codice di verifica. Il codice di rilascio è <strong>monouso e nominativo</strong>: un pagamento vale per un solo attestato, intestato al nome del tuo account. È un attestato di frequenza e completamento del corso: <strong>non è una certificazione ufficiale</strong> e non ha valore legale o riconosciuto da enti terzi.</p></div>" +
@@ -99,16 +111,32 @@
       }
       boxCorso.innerHTML = htmlC;
 
-      // Segna le lezioni come viste quando vengono aperte (solo da abilitati).
-      boxCorso.addEventListener("click", function (ev) {
-        var a = ev.target.closest ? ev.target.closest("a[data-lezione]") : null;
-        if (!a || !window.ACC_ABILITATO) return;
-        var idx = parseInt(a.getAttribute("data-lezione"), 10);
+      // Segna le lezioni come viste quando vengono aperte (solo da abilitati):
+      // vale sia per il testo interno sia per la guida di approfondimento.
+      function segnaVista(idx) {
         var p2 = leggi("acc_progressi", {});
         var c2 = p2[corso.id] || { lezioniViste: [] };
         c2.lezioniViste = c2.lezioniViste || [];
         if (c2.lezioniViste.indexOf(idx) === -1) { c2.lezioniViste.push(idx); }
         p2[corso.id] = c2; salva("acc_progressi", p2);
+      }
+      boxCorso.addEventListener("click", function (ev) {
+        if (!window.ACC_ABILITATO || !ev.target.closest) return;
+        var b = ev.target.closest("button[data-lezione-toggle]");
+        if (b) {
+          var idxB = parseInt(b.getAttribute("data-lezione-toggle"), 10);
+          var corpo = document.getElementById("lez-corpo-" + idxB);
+          if (!corpo) return;
+          var apri = corpo.hidden;
+          corpo.hidden = !apri;
+          b.setAttribute("aria-expanded", apri ? "true" : "false");
+          b.textContent = apri ? "Chiudi la lezione" : "Leggi la lezione";
+          if (apri) segnaVista(idxB);
+          return;
+        }
+        var a = ev.target.closest("a[data-lezione]");
+        if (!a) return;
+        segnaVista(parseInt(a.getAttribute("data-lezione"), 10));
       });
     }
   }

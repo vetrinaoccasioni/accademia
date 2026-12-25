@@ -320,6 +320,44 @@ footer a { color: #ffd9ae; }
 .elenco-lezioni .lez-testo { flex: 1 1 260px; }
 .elenco-lezioni .vista { color: var(--verde); font-weight: 700; white-space: nowrap; }
 
+/* Lezioni potenziate: testo originale leggibile dentro la pagina del corso */
+.elenco-lezioni .lezione-con-testo { display: block; }
+.elenco-lezioni .lez-riga {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.lez-corpo {
+  border-top: 1px solid var(--grigio-chiaro);
+  margin-top: 0.8rem;
+  padding: 0.6rem 0.2rem 0.2rem;
+  text-align: left;
+  line-height: 1.7;
+}
+.lez-corpo p { margin: 0.7rem 0; text-align: left; }
+.lez-corpo h3 { color: var(--blu); text-align: left; margin: 0.4rem 0; }
+.lez-corpo ol, .lez-corpo ul { list-style-position: outside; padding-left: 1.4rem; }
+.lez-corpo li { margin: 0.35rem 0; }
+.lez-pratica {
+  background: #fff8ec;
+  border: 1px solid #f0dcb4;
+  border-left: 5px solid var(--oro);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin: 1rem 0;
+}
+.lez-riepilogo {
+  background: var(--bordeaux-chiaro);
+  border: 1px solid var(--bordeaux);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  margin: 1rem 0;
+}
+.lez-riepilogo h3 { color: var(--bordeaux); }
+.lez-approfondimento { border-top: 1px dashed var(--grigio); padding-top: 0.8rem; }
+
 /* === Esame finale === */
 .domanda {
   border: 1px solid var(--grigio-chiaro);
