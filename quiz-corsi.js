@@ -476,3 +476,64 @@
     }
   }
 })();
+
+/* ===== DATI STRUTTURATI Schema.org (autorevolezza SEO, 25/12/2026) =====
+   Genera da solo i dati che Google legge per capire chi siamo e cosa offriamo:
+   organizzazione + elenco dei corsi ATTIVI sulla home, scheda Corso sulla
+   pagina del corso. Si aggiorna da solo a ogni rotazione del catalogo. */
+(function datiStrutturatiAccademia() {
+  try {
+    var BASE = "https://vetrinaoccasioni.site/accademia/";
+    var org = {
+      "@type": "EducationalOrganization",
+      "@id": BASE + "#accademia",
+      "name": "Accademia Bisesi Gianluca",
+      "url": BASE,
+      "description": "Corsi online gratuiti con lezioni complete, video-lezioni ed esame finale. Attestato di frequenza disponibile a pagamento.",
+      "founder": { "@type": "Person", "name": "Gianluca Bisesi" },
+      "parentOrganization": {
+        "@type": "ProfessionalService",
+        "name": "Siti Web & Social Media Manager di Bisesi Gianluca",
+        "url": "https://gianlucabisesisocialmediamanager.space/"
+      }
+    };
+    var nodi = [org];
+    var attivi = (window.ACC_CORSI || []).filter(function (c) { return c.stato === "attivo"; });
+    var idCorso = new URLSearchParams(location.search).get("c");
+    var corso = null;
+    if (idCorso && window.ACC_CORSI) {
+      for (var i = 0; i < window.ACC_CORSI.length; i++) {
+        if (window.ACC_CORSI[i].id === idCorso) { corso = window.ACC_CORSI[i]; break; }
+      }
+    }
+    if (corso) {
+      nodi.push({
+        "@type": "Course",
+        "name": corso.titolo,
+        "description": corso.descrizione || "",
+        "url": BASE + "corso.html?c=" + corso.id,
+        "provider": { "@id": BASE + "#accademia" },
+        "inLanguage": "it-IT",
+        "isAccessibleForFree": true,
+        "hasCourseInstance": { "@type": "CourseInstance", "courseMode": "online" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR", "category": "Free" }
+      });
+    } else if (attivi.length) {
+      nodi.push({
+        "@type": "ItemList",
+        "name": "Corsi attivi dell'Accademia Bisesi Gianluca",
+        "numberOfItems": attivi.length,
+        "itemListElement": attivi.map(function (c, i) {
+          return {
+            "@type": "ListItem", "position": i + 1, "name": c.titolo,
+            "url": BASE + "corso.html?c=" + c.id
+          };
+        })
+      });
+    }
+    var sc = document.createElement("script");
+    sc.type = "application/ld+json";
+    sc.textContent = JSON.stringify({ "@context": "https://schema.org", "@graph": nodi });
+    document.head.appendChild(sc);
+  } catch (e) { /* i dati strutturati non devono mai bloccare la pagina */ }
+})();
