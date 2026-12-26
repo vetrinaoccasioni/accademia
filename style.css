@@ -453,3 +453,13 @@ footer a { color: #ffd9ae; }
   #attestato-stampa { position: absolute; left: 0; right: 0; top: 0; margin: 0 auto; }
   .no-print { display: none !important; }
 }
+
+
+/* === Allineamento testi lezioni + video unico (Gianluca, 26/12/2026) === */
+#dettaglio-corso h2, #dettaglio-corso .lez-slide > p, #dettaglio-corso .lez-video-titolo { text-align: center; }
+#dettaglio-corso .lez-corpo, #dettaglio-corso .lez-corpo p, #dettaglio-corso .lez-corpo li { text-align: left; }
+#dettaglio-corso .lez-corpo { max-width: 880px; margin-left: auto; margin-right: auto; }
+#dettaglio-corso video { display: block; margin: 0.6rem auto; width: 100%; max-width: 880px; border-radius: 12px; }
+#dettaglio-corso .lez-slide { text-align: center; }
+#dettaglio-corso .lez-slide .lez-corpo, #dettaglio-corso .lez-slide p { text-align: left; }
+.elenco-lezioni .lezione .lez-testo { text-align: left; }
