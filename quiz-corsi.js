@@ -95,6 +95,7 @@
             "<span class=\"lez-azioni area-gated\" style=\"display:none\"><button type=\"button\" class=\"pulsante pulsante-piccolo lez-toggle\" data-lezione-toggle=\"" + i + "\" aria-expanded=\"false\" aria-controls=\"lez-corpo-" + i + "\">Leggi la lezione</button></span>" +
             registrazione + "</div>" +
             "<div class=\"lez-corpo area-gated\" id=\"lez-corpo-" + i + "\" hidden>" + l.testo +
+            (l.video ? "<p class=\"lez-video\"><strong>Video-lezione di questa lezione</strong> (immagini a tema e voce narrante, creata da noi):</p><video controls preload=\"metadata\" style=\"width:100%;max-width:760px;border-radius:12px;background:#000\" src=\"" + esc(l.video) + "\"></video>" : "") +
             (l.pdf ? "<p class=\"lez-slide\"><a class=\"pulsante pulsante-piccolo pulsante-bordeaux\" href=\"" + esc(l.pdf) + "\" download>Scarica le slide (PDF protetto)</a> <span class=\"nota\">Le slide di questa lezione in un PDF con filigrana, riservato agli iscritti: si scarica solo da qui, dall’area privata.</span></p>" : "") +
             "<p class=\"lez-approfondimento\"><a class=\"pulsante pulsante-piccolo pulsante-secondario\" href=\"" + esc(l.u) + "\" target=\"_blank\" rel=\"noopener\" data-lezione=\"" + i + "\">Guida illustrata completa</a> <span class=\"nota\">Si apre in una nuova scheda: è l’approfondimento illustrato di questa lezione.</span></p></div></li>";
         } else {
