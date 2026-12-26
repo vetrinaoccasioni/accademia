@@ -272,5 +272,16 @@ if ("serviceWorker" in navigator) {
   });
 }
 </script>
+
+<script>
+/* Un solo video alla volta (Gianluca, 26/12/2026): quando parte un video-lezione, tutti gli altri si fermano da soli. */
+document.addEventListener("play", function (e) {
+  if (!e.target || e.target.tagName !== "VIDEO") return;
+  var vs = document.querySelectorAll("video");
+  for (var i = 0; i < vs.length; i++) {
+    if (vs[i] !== e.target && !vs[i].paused) { try { vs[i].pause(); } catch (err) {} }
+  }
+}, true);
+</script>
 </body>
 </html>
