@@ -164,7 +164,7 @@
 .gbv-prev{display:inline-block;background:#1f4e79;color:#fff;font-weight:800;font-size:1.05rem;padding:14px 26px;border-radius:999px;text-decoration:none}
 @keyframes gbvScorri{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @keyframes gbvLamp{0%,100%{opacity:1}50%{opacity:.45}}
-.gbv-gal{overflow:hidden;margin-top:20px}.gbv-gal-in{display:flex;gap:12px;width:max-content;animation:gbvGal 116s linear infinite}.gbv-gal:hover .gbv-gal-in{animation-play-state:paused}.gbv-gal img{height:230px;width:auto;border-radius:12px;cursor:pointer;flex:0 0 auto;box-shadow:0 4px 12px rgba(10,37,71,.18)}@media (max-width:560px){.gbv-gal img{height:160px}}@keyframes gbvGal{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.gbv-gal-in{animation:none}}.gbv-lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99999;cursor:pointer}.gbv-lb.open{display:flex}.gbv-lb img{max-width:94vw;max-height:92vh;border-radius:10px} </style>
+.gbv-gal{overflow:hidden;margin-top:12px}.gbv-gal-in{display:flex;gap:12px;width:max-content;animation:gbvGal 116s linear infinite}.gbv-gal:hover .gbv-gal-in{animation-play-state:paused}.gbv-gal img{height:148px;width:auto;border-radius:12px;cursor:pointer;flex:0 0 auto;box-shadow:0 4px 12px rgba(10,37,71,.18)}@media (max-width:560px){.gbv-gal img{height:108px}}@keyframes gbvGal{from{transform:translateX(0)}to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.gbv-gal-in{animation:none}}.gbv-lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:99999;cursor:pointer}.gbv-lb.open{display:flex}.gbv-lb img{max-width:94vw;max-height:92vh;border-radius:10px} </style>
 <div class="gbv-box">
   <div class="gbv-riga">
     <div class="gbv-foto">
@@ -294,7 +294,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){lb.classLis
 </footer>
 
 <!-- RETE VETRINA -->
-<div class="rete-vetrina" style="background:#111111;color:#eeeeee;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<div class="rete-vetrina rete-strip" style="background:#111111;color:#eeeeee;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
 <strong>La nostra rete</strong><br>
 <a href="https://vetrinaoccasioni.site/" style="color:#ffb400">Vetrina Occasioni</a> &middot;
 <a href="https://vetrinaauto.space/" style="color:#ffb400">Vetrina Auto</a> &middot;
@@ -333,9 +333,9 @@ if ("serviceWorker" in navigator) {
 </script>
 <script>(function(){if(!('IntersectionObserver' in window))return;var targets=document.querySelectorAll('.hero,.passaggio,.riquadro-onesto,.carta-inarrivo,.installa-app');if(!targets.length)return;document.documentElement.classList.add('gfa-anim');targets.forEach(function(el){el.classList.add('gfa-rev');});var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('gfa-in');io.unobserve(e.target);}});},{threshold:.08});targets.forEach(function(el){io.observe(el);});})();</script> <!-- BANNER OPPORTUNITA (approvati da Gianluca il 24/12/2026) -->
 <style>
-.bp-pill{display:flex;align-items:center;justify-content:center;gap:14px;width:92%;max-width:900px;margin:0 auto 12px;padding:13px 26px;border:2px solid #c9a227;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);font-weight:700;font-size:1.06rem;line-height:1.25;text-align:center;font-family:'Poppins',Arial,Helvetica,sans-serif;box-sizing:border-box}
+.bp-pill{display:flex;align-items:center;justify-content:center;gap:10px;width:92%;max-width:500px;margin:0 auto 7px;padding:6px 14px;border:2px solid #c9a227;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);font-weight:700;font-size:.85rem;line-height:1.2;text-align:center;font-family:'Poppins',Arial,Helvetica,sans-serif;box-sizing:border-box}
 .bp-pill .bp-cta{font-weight:900;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
-.bp-chip{flex:0 0 auto;width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem;box-sizing:border-box}
+.bp-chip{flex:0 0 auto;width:26px;height:26px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem;box-sizing:border-box}
 .bp-chip small{font-size:.85rem}
 .bp-satispay{background:linear-gradient(135deg,#ff3d2e,#e01e14);color:#ffffff}
 .bp-satispay .bp-chip{background:#ffffff;color:#e01e14}
@@ -345,7 +345,7 @@ if ("serviceWorker" in navigator) {
 .bp-revbiz .bp-chip{background:#ffffff;color:#0a2a52}
 .bp-duo{background:linear-gradient(135deg,#d9ab2d,#a87f14);color:#2e2100}
 .bp-duo .bp-chip{background:#3a2c05;color:#f2c94c}
-@media (max-width:560px){.bp-pill{font-size:.95rem;padding:12px 16px;gap:10px}.bp-chip{width:32px;height:32px;font-size:1rem}}
+@media (max-width:560px){.bp-pill{font-size:.95rem;padding:12px 16px;gap:10px}.bp-chip{width:26px;height:26px;font-size:.9rem}}
 </style>
 <a class="bp-pill bp-satispay" href="https://web.satispay.com/promocode/289ca38e-bb15-440d-ae0c-bcb210de883a" target="_blank" rel="noopener sponsored"><span class="bp-chip">S</span><span>Non hai ancora Satispay? Per te <b>5€ di benvenuto</b> &nbsp;<span class="bp-cta">Scarica ora</span></span></a>
 
@@ -354,5 +354,6 @@ if ("serviceWorker" in navigator) {
 <a class="bp-pill bp-revbiz" href="https://business.revolut.com/signup?promo=C2B-DEC2-26-AR-H1&ext=bisesig&context=C2B_REFERRAL" target="_blank" rel="noopener sponsored"><span class="bp-chip">R</span><span>Hai un'azienda? <b>Revolut Business</b>, il conto business semplice e veloce &nbsp;<span class="bp-cta">Apri il conto</span></span></a>
 
 <a class="bp-pill bp-duo" href="https://www.vetrina2027.it/vetrina-duo.html"><span class="bp-chip"><small>VD</small></span><span><b>Vetrina Duo</b>: card sconti <b>-50% e 2x1</b> a <b>4,99€/anno</b> &nbsp;<span class="bp-cta">Scopri di più</span></span></a>
+<script src="https://gianlucabisesisocialmediamanager.space/contatore.js" defer></script>
 </body>
 </html>
