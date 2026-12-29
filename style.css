@@ -454,7 +454,6 @@ footer a { color: #ffd9ae; }
   .no-print { display: none !important; }
 }
 
-
 /* === Allineamento testi lezioni + video unico (Gianluca, 26/12/2026) === */
 #dettaglio-corso h2, #dettaglio-corso .lez-slide > p, #dettaglio-corso .lez-video-titolo { text-align: center; }
 #dettaglio-corso .lez-corpo, #dettaglio-corso .lez-corpo p, #dettaglio-corso .lez-corpo li { text-align: left; }
@@ -463,3 +462,13 @@ footer a { color: #ffd9ae; }
 #dettaglio-corso .lez-slide { text-align: center; }
 #dettaglio-corso .lez-slide .lez-corpo, #dettaglio-corso .lez-slide p { text-align: left; }
 .elenco-lezioni .lezione .lez-testo { text-align: left; }
+
+/* Regola ferrea 27/12/2026: dentro l'app installata (standalone) si vede SOLO il materiale dell'app:
+   niente pillole, biglietto, striscia rete, riquadro tester o banner promozionali. Da browser resta tutto. */
+@media (display-mode: standalone) {
+  .bp-pill, .bp-pop, .gbv-box, .rete-strip, .tst-box, .gbv-promo, .rete-vetrina, .banner-gratuito, .installa-app { display: none !important; }
+}
+
+/* Striscia "La nostra rete": rimossa da tutti i siti (decisione Gianluca 29/12/2026) */
+div[style*="background:#111111"][style*="font-family:Arial,sans-serif"]{display:none!important}
+div[style*="background:#122019"][style*="font-family:Arial,sans-serif"]{display:none!important}
