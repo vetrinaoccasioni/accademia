@@ -13,6 +13,7 @@
 // non ha valore legale o riconosciuto da enti terzi.
 
 window.ACC_AREE = [
+  { id: "intelligenza-artificiale", nome: "Intelligenza Artificiale", desc: "Assistenti AI per scrivere, studiare, lavorare e creare, con le regole per usarli in sicurezza." },
   { id: "informatica-pc", nome: "Informatica e PC", desc: "Computer, telefono e strumenti di tutti i giorni, spiegati senza parole difficili." },
   { id: "social-marketing", nome: "Social e Marketing per la tua attività", desc: "Facebook, Instagram, Google e WhatsApp usati bene per portare clienti veri." },
   { id: "patente", nome: "Patente B", desc: "La teoria della patente B con le nostre domande di allenamento e le spiegazioni." },
@@ -695,6 +696,1376 @@ window.ACC_CORSI = [
     { q: "Qual è la differenza tra screenshot e registrazione dello schermo?", opzioni: ["Sono la stessa cosa con nomi diversi", "Lo screenshot è un video, la registrazione una foto", "Lo screenshot fotografa lo schermo, la registrazione lo filma mentre lo usi"], corretta: 2, perche: "Immagine ferma contro piccolo video: la registrazione mostra i passaggi in sequenza." },
     { q: "Cosa non deve mai comparire in uno screenshot o in una registrazione?", opzioni: ["Codici, password e dati bancari visibili", "Il nome del destinatario", "La data del giorno"], corretta: 0, perche: "Chi riceve o intercetta l’immagine potrebbe usare quei dati sensibili contro di te." },
     { q: "Come reagisce meglio l’assistente vocale?", opzioni: ["A discorsi lunghi con tre richieste insieme", "A comandi brevi e chiari, una richiesta per volta", "A frasi sussurrate in ambienti rumorosi"], corretta: 1, perche: "Comandi semplici e singoli riducono i fraintendimenti e rendono l’assistente affidabile." },
+  ]
+},
+{
+  "id": "ai-da-zero",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "Intelligenza artificiale da zero per tutti",
+  "livello": "Base",
+  "descrizione": "Che cos'è davvero l'intelligenza artificiale, come si apre un assistente e come si chiede bene: il primo corso AI del nostro catalogo, pensato per chi parte da zero assoluto, con parole semplici e tanta pratica quotidiana.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-da-zero/lezione-1.mp4", "pdf": "pdf-lezioni/ai-da-zero/lezione-1.pdf", "t": "Che cos'è davvero l'intelligenza artificiale, senza parole difficili",
+      "testo": "<p>L'intelligenza artificiale è un programma che ha letto enormi quantità di testi e ha imparato a rispondere continuando le frasi in modo sensato. Non pensa come una persona e non «sa» le cose come le sappiamo noi: prevede le parole più probabili. Capire questo meccanismo semplice toglie la paura e, soprattutto, insegna a non fidarsi ciecamente delle risposte.</p><p>Per procedere, segui questi passi:</p><ol><li>Pensa all'assistente come a un aiutante velocissimo che ha letto tantissimo, ma che a volte inventa con sicurezza.</li><li>Ricorda che non naviga nella tua testa: sa solo quello che gli scrivi nella conversazione.</li><li>Usalo per bozze, spiegazioni e idee: la decisione finale resta sempre tua.</li><li>Se una risposta ti sembra strana, chiedigli di spiegartela con parole più semplici.</li><li>Prova a fargli la stessa domanda in due modi diversi e confronta le risposte.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Anna, 68 anni, chiede all'assistente di spiegarle la differenza tra bonifico istantaneo e ordinario «come lo spiegherebbe a una vicina di casa». In un minuto ha una spiegazione chiara, senza termini bancari, e la rilegge con calma prima di andare in filiale.</p></div><p><strong>Errori da evitare:</strong> credere che l'assistente «sappia tutto», confonderlo con un motore di ricerca, arrabbiarsi se sbaglia invece di correggere la richiesta.</p><p>Un consiglio in più: Trattalo come un collaboratore brillante ma da controllare: più lo usi con questo spirito, più diventa utile e meno rischi di prendere per buone le sue invenzioni.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'AI prevede parole probabili: non è una persona e non ha certezze.</li><li>È fortissima in bozze, spiegazioni e idee.</li><li>Ogni risposta importante va verificata da te.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-da-zero/lezione-2.mp4", "pdf": "pdf-lezioni/ai-da-zero/lezione-2.pdf", "t": "Aprire un assistente AI: account, app e prime impostazioni",
+      "testo": "<p>Per iniziare serve un account gratuito su un servizio di assistente AI: si entra con email e password, si conferma l'indirizzo e si può usare dal browser o dall'app del telefono. La versione gratuita basta e avanza per imparare: prima di pagare qualsiasi abbonamento, impara a usarla bene per qualche settimana.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli un servizio conosciuto e raggiungi il suo sito ufficiale, mai da link ricevuti per messaggio.</li><li>Registrati con la tua email e una password unica, diversa da tutte le altre.</li><li>Conferma l'email cliccando il messaggio di verifica nella tua casella.</li><li>Imposta la lingua italiana nelle preferenze, se il servizio lo permette.</li><li>Fai subito una prima domanda di prova, per esempio una ricetta o una spiegazione semplice.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Giuseppe crea l'account dal computer di casa, salva l'indirizzo del sito tra i preferiti e installa l'app sul telefono con lo stesso account: la sera stessa chiede all'assistente di riassumergli le istruzioni del nuovo condizionatore.</p></div><p><strong>Errori da evitare:</strong> registrarsi su siti imitati trovati tramite pubblicità, usare la stessa password dell'email, pagare subito un abbonamento «per provare».</p><p>Un consiglio in più: Segna su un quaderno il nome del servizio scelto e l'email usata per l'account: tra sei mesi, quando cambierai telefono, ti risparmierai un bel mal di testa.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Si parte gratis: l'account si crea con email e password unica.</li><li>Entra sempre dal sito ufficiale o dall'app ufficiale.</li><li>Browser e telefono condividono lo stesso account.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-da-zero/lezione-3.mp4", "pdf": "pdf-lezioni/ai-da-zero/lezione-3.pdf", "t": "L'arte di chiedere bene: richieste chiare, risposte utili",
+      "testo": "<p>La qualità della risposta dipende dalla qualità della domanda. Una richiesta buona dice quattro cose: chi sei, cosa ti serve, per chi è e in che forma lo vuoi. «Scrivimi una lettera» dà risultati generici; «Sono il titolare di una panetteria, scrivimi una lettera gentile al fornitore per spostare una consegna, in dieci righe» dà una lettera quasi pronta.</p><p>Per procedere, segui questi passi:</p><ol><li>Inizia dicendo il contesto: chi sei e in che situazione ti trovi.</li><li>Di' esattamente cosa vuoi ottenere: una lettera, un elenco, una spiegazione, un confronto.</li><li>Precisa lunghezza e tono: breve o dettagliato, formale o amichevole.</li><li>Se la risposta non va bene, non ricominciare da zero: chiedi la correzione precisa che vuoi.</li><li>Chiedi esempi quando un concetto non ti è chiaro: «fammi un esempio pratico».</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una segretaria deve avvisare i clienti di un cambio di orario. Prima prova: «scrivi un avviso» e ottiene un testo freddo. Seconda prova, con contesto, tono e lunghezza: ottiene un avviso gentile e completo, pronto da stampare e affiggere.</p></div><p><strong>Errori da evitare:</strong> fare domande di una riga e lamentarsi del risultato, chiedere tutto in un'unica richiesta confusa, non dire mai all'assistente cosa non va nella risposta.</p><p>Un consiglio in più: Tieni una piccola lista delle tue richieste riuscite meglio: sono i tuoi «modelli» personali, da riusare ogni volta cambiando solo i dettagli.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Contesto, obiettivo, forma e tono: quattro ingredienti della richiesta buona.</li><li>Correggere una risposta è più veloce che ricominciare.</li><li>Gli esempi chiariscono più delle definizioni.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-da-zero/lezione-4.mp4", "pdf": "pdf-lezioni/ai-da-zero/lezione-4.pdf", "t": "Scrivere con l'AI: lettere, messaggi e testi difficili",
+      "testo": "<p>Le lettere formali, i reclami, le risposte delicate sono il terreno dove l'assistente rende di più: tu porti i fatti e il tono che desideri, lui mette in ordine le frasi. Il lavoro tuo resta fondamentale: rileggere, togliere ciò che non diresti mai e controllare nomi, date e importi prima di inviare qualsiasi cosa.</p><p>Per procedere, segui questi passi:</p><ol><li>Prepara prima i fatti: date, nomi, importi e cosa vuoi ottenere, in un piccolo elenco.</li><li>Chiedi una prima bozza con tono preciso: gentile ma fermo, breve, senza giri di parole.</li><li>Rileggi e segna le frasi che non diresti: chiedi di riscriverle con parole tue.</li><li>Controlla a mano nomi, date, codici e cifre: sono i punti dove l'assistente può sbagliare.</li><li>Solo alla fine copia il testo dove devi inviarlo e fai l'ultima lettura completa.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Marco deve contestare una bolletta doppia. Detta i fatti all'assistente, ottiene una lettera ordinata con riferimenti e richiesta di rimborso, corregge una data e invia: risposta dell'azienda in una settimana, con lo storno.</p></div><p><strong>Errori da evitare:</strong> inviare la prima bozza senza rileggere, lasciare formule troppo solenni che non useresti mai, dimenticare un allegato citato nel testo.</p><p>Un consiglio in più: Per i testi importanti usa la regola delle due letture: una subito, per i fatti, e una dopo un'ora, per il tono. La seconda lettura trova sempre qualcosa da sistemare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Tu porti i fatti, l'AI mette in ordine le frasi.</li><li>Nomi, date e cifre si controllano sempre a mano.</li><li>Il testo finale deve somigliare a te, non a un ufficio lontano.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-da-zero/lezione-5.mp4", "pdf": "pdf-lezioni/ai-da-zero/lezione-5.pdf", "t": "L'AI e le informazioni: quando fidarsi e come verificare",
+      "testo": "<p>L'assistente può sbagliare con grande sicurezza: inventa date, confonde nomi, attribuisce frasi a chi non le ha dette. Per le cose che contano — salute, soldi, scadenze, leggi — la risposta dell'AI è un punto di partenza, mai una prova. La verifica si fa su fonti ufficiali: siti di enti, documenti originali, professionisti.</p><p>Per procedere, segui questi passi:</p><ol><li>Dividi le risposte in due gruppi: cose senza conseguenze e cose che contano.</li><li>Per ciò che conta, cerca conferma sul sito ufficiale dell'ente o dell'azienda coinvolta.</li><li>Chiedi all'assistente «da dove si può verificare questa cosa?» e segui quel percorso.</li><li>Diffida di numeri precisissimi dati senza fonte: spesso sono inventati di sana pianta.</li><li>Se due risposte dello stesso assistente si contraddicono, fermati e verifica fuori dall'AI.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Rosa l'assistente indica una scadenza sbagliata per un bonus. Prima di muoversi, Rosa controlla sul sito dell'INPS e scopre la data vera, con un mese in più di tempo: dieci minuti di verifica le hanno evitato una corsa inutile.</p></div><p><strong>Errori da evitare:</strong> prendere per buona una data di scadenza senza controllo, chiedere consigli medici definitivi a un assistente, fidarsi di citazioni e leggi riportate a memoria dall'AI.</p><p>Un consiglio in più: Regola pratica: se sbagliare ti costa soldi, tempo o salute, verifica sempre. Se è una curiosità o una bozza, puoi andare più leggero.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'AI può inventare con sicurezza: si chiama «allucinazione».</li><li>Salute, soldi e scadenze si verificano su fonti ufficiali.</li><li>La risposta dell'AI è un inizio, non una prova.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-da-zero/lezione-6.mp4", "pdf": "pdf-lezioni/ai-da-zero/lezione-6.pdf", "t": "Il tuo metodo AI: venti minuti al giorno per diventare bravi",
+      "testo": "<p>Non serve studiare l'AI sui libri: si impara usandola ogni giorno su cose vere. Venti minuti quotidiani con un piccolo piano — un giorno scrivere, un giorno informarsi, un giorno organizzare — trasformano un principiante in un utente sicuro in un mese. L'importante è la regolarità e un quaderno dove annotare ciò che funziona.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli un orario fisso e breve: venti minuti, sempre alla stessa ora.</li><li>Alterna i temi della settimana: scrittura, informazioni, documenti, numeri, svago.</li><li>Annota su un quaderno le richieste che hanno funzionato meglio, con una riga di commento.</li><li>Una volta a settimana, rileggi le annotazioni e scegli una cosa nuova da provare.</li><li>Dopo un mese, ripeti il giro: noterai da solo quanta strada hai fatto.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Due coniugi pensionati dedicano il caffè del mattino all'assistente: lei detta le lettere, lui riassume le notizie e prepara le domande per il medico. Dopo un mese gestiscono da soli pratiche che prima affidavano ai figli.</p></div><p><strong>Errori da evitare:</strong> fare maratone di tre ore e poi non toccare l'AI per un mese, provare dieci servizi diversi invece di impararne uno, scoraggiarsi alla prima risposta sbagliata.</p><p>Un consiglio in più: Coinvolgi una persona di fiducia nel tuo percorso: imparare in due, confrontando richieste e risposte, raddoppia la velocità e dimezza gli errori.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Regolarità batte intensità: venti minuti ogni giorno.</li><li>Un quaderno dei «modelli riusciti» è il tuo manuale personale.</li><li>In un mese di pratica quotidiana diventi autonomo.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come funziona, in parole semplici, un assistente AI?",
+      "opzioni": [
+        "Pensa come una persona, ma più in fretta",
+        "Ha letto moltissimi testi e prevede le parole più probabili per rispondere",
+        "Cerca le risposte in un archivio di frasi già pronte"
+      ],
+      "corretta": 1,
+      "perche": "L'assistente genera risposte prevedendo le parole probabili: per questo è bravo ma può inventare."
+    },
+    {
+      "q": "Qual è l'atteggiamento giusto verso le risposte dell'AI?",
+      "opzioni": [
+        "Fidarsi sempre, è un computer",
+        "Non usarla mai perché sbaglia",
+        "Usarla per bozze e idee, verificando ciò che conta"
+      ],
+      "corretta": 2,
+      "perche": "Bozze, spiegazioni e idee sono il suo forte; le cose importanti vanno verificate."
+    },
+    {
+      "q": "Cosa NON devi fare creando l'account di un assistente AI?",
+      "opzioni": [
+        "Usare la tua email",
+        "Usare la stessa password dell'email",
+        "Iniziare con la versione gratuita"
+      ],
+      "corretta": 1,
+      "perche": "La password dell'account AI deve essere unica, come per ogni servizio importante."
+    },
+    {
+      "q": "Quali sono gli ingredienti di una richiesta ben fatta?",
+      "opzioni": [
+        "Solo una domanda breve",
+        "Contesto, obiettivo, forma e tono desiderati",
+        "Tante domande tutte insieme"
+      ],
+      "corretta": 1,
+      "perche": "Chi sei, cosa vuoi, per chi è e in che forma: con questi elementi la risposta migliora moltissimo."
+    },
+    {
+      "q": "La prima risposta non ti convince. Cosa conviene fare?",
+      "opzioni": [
+        "Ricominciare da zero con un altro assistente",
+        "Chiedere la correzione precisa che desideri",
+        "Rinunciare e fare da solo"
+      ],
+      "corretta": 1,
+      "perche": "Correggere è più veloce che ricominciare: di' cosa non va e cosa vuoi cambiare."
+    },
+    {
+      "q": "In una lettera scritta con l'AI, cosa controlli sempre a mano?",
+      "opzioni": [
+        "La lunghezza delle frasi",
+        "Nomi, date, codici e cifre",
+        "Il numero di paragrafi"
+      ],
+      "corretta": 1,
+      "perche": "Nomi, date e importi sono i punti dove l'assistente può sbagliare con conseguenze reali."
+    },
+    {
+      "q": "Cosa si intende per «allucinazione» dell'AI?",
+      "opzioni": [
+        "Un guasto del computer",
+        "Una risposta inventata ma detta con grande sicurezza",
+        "Un virus nel telefono"
+      ],
+      "corretta": 1,
+      "perche": "L'AI può inventare date, nomi e citazioni presentandoli come certi: per questo si verifica."
+    },
+    {
+      "q": "Per una scadenza di un bonus, dove verifichi la data data dall'AI?",
+      "opzioni": [
+        "Su un gruppo social",
+        "Sul sito ufficiale dell'ente che eroga il bonus",
+        "Chiedendo a un altro assistente AI"
+      ],
+      "corretta": 1,
+      "perche": "Le fonti ufficiali sono l'unica verifica affidabile per scadenze, soldi e salute."
+    },
+    {
+      "q": "Qual è il metodo consigliato per imparare a usare l'AI?",
+      "opzioni": [
+        "Una maratona di tre ore una volta al mese",
+        "Venti minuti al giorno su cose vere, con regolarità",
+        "Studiare prima tutta la teoria"
+      ],
+      "corretta": 1,
+      "perche": "La pratica quotidiana breve, annotando ciò che funziona, costruisce vera competenza."
+    },
+    {
+      "q": "A cosa serve il quaderno dei «modelli riusciti»?",
+      "opzioni": [
+        "A conservare le password",
+        "A raccogliere le richieste che hanno funzionato, da riusare",
+        "A prendere appunti sulle notizie"
+      ],
+      "corretta": 1,
+      "perche": "Le tue richieste migliori diventano modelli personali da riadattare ogni volta."
+    }
+  ]
+},
+{
+  "id": "ai-lavoro-ufficio",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "AI per il lavoro d'ufficio: posta, documenti e riunioni",
+  "livello": "Intermedio",
+  "descrizione": "L'assistente AI come collega instancabile per chi lavora in ufficio o in una piccola attività: email in metà tempo, riassunti di documenti lunghi, verbali di riunione, presentazioni e un metodo per non perdere mai il controllo dei dati dei clienti.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-lavoro-ufficio/lezione-1.mp4", "pdf": "pdf-lezioni/ai-lavoro-ufficio/lezione-1.pdf", "t": "La scrivania prima dell'AI: la regola dei dati",
+      "testo": "<p>Prima di incollare qualsiasi documento in un assistente AI serve una regola chiara: mai dati personali di clienti, codici fiscali, password, estratti conto completi. L'AI d'ufficio lavora benissimo su testi «puliti»: si tolgono i nomi o si sostituiscono con iniziali, e le risposte restano utili senza esporre nessuno.</p><p>Per procedere, segui questi passi:</p><ol><li>Fai l'elenco dei tipi di documenti che tratti ogni giorno: email, preventivi, verbali, listini.</li><li>Segna quali contengono dati personali o riservati: quelli vanno ripuliti prima dell'uso.</li><li>Sostituisci nomi e codici con iniziali o descrizioni generiche quando prepari una richiesta.</li><li>Usa l'account aziendale o personale deciso con il titolare, mai account di sconosciuti.</li><li>Stabilisci cosa l'AI non deve mai ricevere nella tua attività e scrivilo in una riga visibile.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un piccolo studio di amministrazione condominiale prepara un modello di sollecito usando «il condomino del piano 3» invece del nome vero: il testo prodotto dall'AI viene poi personalizzato nel gestionale, dove i dati restano al sicuro.</p></div><p><strong>Errori da evitare:</strong> incollare elenchi di clienti con telefoni ed email, caricare documenti con codici fiscali per «fare prima», usare l'AI su computer condivisi senza uscire dall'account.</p><p>Un consiglio in più: Crea un foglio «regole AI» di cinque righe e appendilo vicino al computer: chiunque lavori con te saprà subito cosa si può e cosa non si può incollare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>La regola dei dati viene prima di qualsiasi utilizzo in ufficio.</li><li>Testi ripuliti dai dati personali: risposte utili, rischi zero.</li><li>Le regole si scrivono e si condividono con chi lavora con te.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-lavoro-ufficio/lezione-2.mp4", "pdf": "pdf-lezioni/ai-lavoro-ufficio/lezione-2.pdf", "t": "Email in metà tempo: bozze, risposte e toni giusti",
+      "testo": "<p>La posta è il lavoro d'ufficio che ruba più tempo. Con l'assistente prepari bozze in pochi secondi: gli dai i punti da toccare e il tono, lui scrive, tu correggi e invii. Funziona per risposte ai clienti, solleciti gentili, conferme d'ordine e anche per le email difficili, dove serve fermezza senza scortesia.</p><p>Per procedere, segui questi passi:</p><ol><li>Scrivi prima i punti della risposta in forma di elenco grezzo, anche sgrammaticato.</li><li>Chiedi la bozza indicando tono e lunghezza: «gentile, ferma, massimo otto righe».</li><li>Per le risposte delicate, chiedi due versioni: una morbida e una più decisa, poi scegli.</li><li>Rileggi sempre controllando importi, date e nomi prima di inviare.</li><li>Salva come modelli le email che mandi spesso: preventivi, conferme, promemoria.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>La titolare di un negozio di elettrodomestici risponde a un reclamo per una consegna in ritardo usando una bozza preparata con l'AI: tono calmo, scuse, nuova data precisa. Il cliente ringrazia e conferma l'acquisto.</p></div><p><strong>Errori da evitare:</strong> inviare bozze senza rileggere, lasciare formule di cortesia esagerate che suonano finte, chiedere all'AI di decidere sconti o condizioni al posto tuo.</p><p>Un consiglio in più: Costruisci una cartella «modelli email» con i testi approvati da te: l'AI li adatta caso per caso, ma la base resta quella che hai scelto tu.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Punti grezzi tuoi, bozza dell'AI, correzione tua: il ciclo vincente.</li><li>Il tono si chiede in modo esplicito, anche in due versioni.</li><li>Importi, date e nomi si controllano sempre prima dell'invio.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-lavoro-ufficio/lezione-3.mp4", "pdf": "pdf-lezioni/ai-lavoro-ufficio/lezione-3.pdf", "t": "Documenti lunghi in cinque minuti: riassunti e punti chiave",
+      "testo": "<p>Contratti, circolari, manuali e capitolati sono lunghi e noiosi, ma spesso nascondono tre informazioni che contano davvero: scadenze, costi e obblighi. L'assistente li riassume e li trasforma in elenchi di punti chiave, a patto di guidarlo con domande precise e di verificare sui paragrafi originali ciò che userai davvero.</p><p>Per procedere, segui questi passi:</p><ol><li>Incolla il testo a pezzi se è molto lungo, un capitolo per volta.</li><li>Chiedi prima la mappa: «elencami gli argomenti trattati, senza riassumere».</li><li>Poi chiedi il riassunto mirato: scadenze, costi, obblighi, penali, se presenti.</li><li>Fatti indicare in quale punto del documento si trova ogni informazione importante.</li><li>Verifica sul testo originale almeno le tre informazioni che userai per decidere.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un artigiano riceve un capitolato di 40 pagine per un appalto. Con l'AI ne ricava in dieci minuti scadenze e documenti richiesti, poi legge con attenzione solo le sei pagine che lo riguardano davvero.</p></div><p><strong>Errori da evitare:</strong> fidarsi del riassunto per firmare un contratto, incollare documenti con dati personali senza ripulirli, non chiedere mai dove si trova un'informazione nel testo.</p><p>Un consiglio in più: Usa sempre la stessa sequenza di richieste — mappa, punti chiave, dove si trova — e salvala tra i tuoi modelli: in tre documenti diventerà un'abitudine rapidissima.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Prima la mappa del documento, poi i punti che contano.</li><li>Scadenze, costi e obblighi: le tre cose da estrarre sempre.</li><li>Ciò che userai per decidere si verifica sul testo originale.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-lavoro-ufficio/lezione-4.mp4", "pdf": "pdf-lezioni/ai-lavoro-ufficio/lezione-4.pdf", "t": "Riunioni senza mal di testa: ordini del giorno e verbali",
+      "testo": "<p>Le riunioni migliorano quando qualcuno prepara e qualcuno riassume: l'assistente può fare entrambe le cose. Prima, trasforma i tuoi appunti sparsi in un ordine del giorno chiaro; dopo, trasforma gli appunti della riunione — o la trascrizione di una registrazione — in un verbale con decisioni e compiti assegnati.</p><p>Per procedere, segui questi passi:</p><ol><li>Prima della riunione, dai all'AI i temi in ordine sparso e chiedi un ordine del giorno con tempi.</li><li>Durante la riunione prendi appunti brevi: decisioni, nomi, scadenze.</li><li>Dopo, incolla gli appunti e chiedi un verbale con tre sezioni: deciso, da fare, entro quando.</li><li>Controlla nomi e date nel verbale prima di condividerlo.</li><li>Invia il verbale entro il giorno stesso: la memoria fresca corregge gli errori.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un'associazione di commercianti usa l'AI per i verbali delle riunioni mensili: decisioni e compiti in una pagina, inviata a tutti la sera stessa. Le discussioni «ma avevamo detto...» spariscono in due mesi.</p></div><p><strong>Errori da evitare:</strong> registrare riunioni senza avvisare i presenti, lasciare nel verbale decisioni mai prese davvero, non assegnare mai un nome e una data a ogni compito.</p><p>Un consiglio in più: Chiudi ogni verbale con la data della prossima riunione e i tre compiti più urgenti in cima: chi legge in fretta capisce subito cosa lo riguarda.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ordine del giorno prima, verbale strutturato dopo.</li><li>Ogni compito ha un nome e una scadenza, o non esiste.</li><li>Il verbale si invia il giorno stesso, da correggere a memoria fresca.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-lavoro-ufficio/lezione-5.mp4", "pdf": "pdf-lezioni/ai-lavoro-ufficio/lezione-5.pdf", "t": "Presentazioni e relazioni: dalla scaletta alle slide",
+      "testo": "<p>Una presentazione buona nasce da una scaletta buona. L'assistente ti aiuta a ordinare le idee, a scrivere titoli che si capiscono e testi brevi per ogni slide, e a preparare le risposte alle domande prevedibili. Le immagini e l'impaginazione restano veloci se il testo è già chiaro e corto.</p><p>Per procedere, segui questi passi:</p><ol><li>Parti dalla frase chiave: cosa deve ricordare chi ascolta, in una sola frase.</li><li>Chiedi una scaletta di 6-8 punti che porti a quella conclusione.</li><li>Per ogni punto, fatti scrivere un titolo chiaro e tre righe di testo al massimo.</li><li>Chiedi le tre domande più probabili del pubblico e prepara le risposte.</li><li>Prova la presentazione ad alta voce: se una slide non si spiega in 30 secondi, accorciala.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un giovane geometra prepara con l'AI la presentazione di un progetto di ristrutturazione per un'assemblea di condominio: scaletta chiara, slide brevi, risposte pronte sulle obiezioni più comuni. Il progetto viene approvato senza discussioni infinite.</p></div><p><strong>Errori da evitare:</strong> riempire le slide di testo da leggere parola per parola, usare grafici inventati o numeri non verificati, improvvisare le risposte alle domande difficili.</p><p>Un consiglio in più: Prepara sempre una slide finale «in sintesi» con i tre punti da ricordare: è quella che i presenti fotograferanno e porteranno via.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Prima la frase chiave, poi la scaletta, poi le slide.</li><li>Testi brevi: le slide si ascoltano, non si leggono.</li><li>Le domande difficili si preparano prima, non si improvvisano.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-lavoro-ufficio/lezione-6.mp4", "pdf": "pdf-lezioni/ai-lavoro-ufficio/lezione-6.pdf", "t": "Lavori ripetitivi: modelli e piccole automazioni quotidiane",
+      "testo": "<p>Il vero risparmio arriva quando smetti di chiedere la stessa cosa ogni giorno. Ogni richiesta che fai più di tre volte merita di diventare un modello salvato: la richiesta-tipo, con spazi da riempire, che incolli e completi in un minuto. In un mese, un ufficio piccolo costruisce una piccola biblioteca di modelli che vale ore di lavoro.</p><p>Per procedere, segui questi passi:</p><ol><li>Per una settimana, segna ogni richiesta che fai all'AI su un foglio.</li><li>Evidenzia quelle ripetute almeno tre volte: sono le candidate ai modelli.</li><li>Riscrivi ciascuna come modello con parti variabili tra parentesi quadre.</li><li>Salva i modelli in un unico documento, ordinati per tipo di lavoro.</li><li>Ogni mese, aggiorna i modelli: togli quelli inutili, migliora quelli usati.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>La segretaria di uno studio dentistico crea cinque modelli — conferma appuntamento, promemoria, preventivo, sollecito gentile, auguri — e li usa ogni giorno: il tempo dedicato ai messaggi si dimezza in due settimane.</p></div><p><strong>Errori da evitare:</strong> creare modelli troppo rigidi che suonano robotici, non aggiornare mai i modelli quando cambiano prezzi o orari, conservare modelli con dati veri di clienti dentro.</p><p>Un consiglio in più: Dai a ogni modello un nome breve e chiaro, come faresti con le cartelle del computer: tra sei mesi i modelli saranno decine e ritrovarli subito farà la differenza.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ciò che chiedi più di tre volte diventa un modello.</li><li>I modelli hanno spazi variabili, non dati veri di clienti.</li><li>Una biblioteca di modelli vale ore di lavoro ogni mese.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Qual è la prima regola per usare l'AI in ufficio?",
+      "opzioni": [
+        "Incollare tutto per fare prima",
+        "Non farle mai ricevere dati personali e riservati non ripuliti",
+        "Usare solo account gratuiti di altri"
+      ],
+      "corretta": 1,
+      "perche": "Dati personali, codici e documenti sensibili si ripuliscono o non si incollano affatto."
+    },
+    {
+      "q": "Come si ripulisce un testo prima di darlo all'AI?",
+      "opzioni": [
+        "Si cancella metà documento",
+        "Si sostituiscono nomi e codici con iniziali o descrizioni generiche",
+        "Si cambia la lingua del testo"
+      ],
+      "corretta": 1,
+      "perche": "Iniziali e descrizioni generiche mantengono il testo utile senza esporre nessuno."
+    },
+    {
+      "q": "Qual è il ciclo giusto per le email con l'AI?",
+      "opzioni": [
+        "L'AI scrive e invia da sola",
+        "Punti tuoi, bozza dell'AI, tua correzione e controllo",
+        "Copiare la prima bozza senza leggere"
+      ],
+      "corretta": 1,
+      "perche": "Tu dai i punti e correggi, l'AI scrive la bozza: importi, date e nomi li controlli tu."
+    },
+    {
+      "q": "Per un'email delicata, cosa conviene chiedere?",
+      "opzioni": [
+        "Una sola versione molto lunga",
+        "Due versioni, morbida e decisa, tra cui scegliere",
+        "Di non scrivere nulla"
+      ],
+      "corretta": 1,
+      "perche": "Due toni a confronto ti lasciano la scelta, che resta sempre tua."
+    },
+    {
+      "q": "Come si affronta un documento lungo con l'AI?",
+      "opzioni": [
+        "Si chiede subito il riassunto di tutto",
+        "Prima la mappa degli argomenti, poi i punti chiave mirati",
+        "Si legge solo l'ultima pagina"
+      ],
+      "corretta": 1,
+      "perche": "Mappa, poi scadenze, costi e obblighi: e ciò che conta si verifica sull'originale."
+    },
+    {
+      "q": "Quali tre informazioni cercare sempre in un contratto riassunto dall'AI?",
+      "opzioni": [
+        "Autore, anno e numero di pagine",
+        "Scadenze, costi e obblighi",
+        "Solo il prezzo finale"
+      ],
+      "corretta": 1,
+      "perche": "Scadenze, costi e obblighi sono ciò che decide se e come impegnarsi."
+    },
+    {
+      "q": "Un buon verbale prodotto con l'AI deve contenere...",
+      "opzioni": [
+        "Solo l'elenco dei presenti",
+        "Decisioni, compiti con nome e scadenza",
+        "La trascrizione parola per parola"
+      ],
+      "corretta": 1,
+      "perche": "Senza nome e scadenza, un compito assegnato in riunione semplicemente non esiste."
+    },
+    {
+      "q": "Cosa va fatto prima di registrare una riunione?",
+      "opzioni": [
+        "Nulla, si registra e basta",
+        "Avvisare tutti i presenti",
+        "Spegnere i telefoni dei partecipanti"
+      ],
+      "corretta": 1,
+      "perche": "Registrare senza avvisare è scorretto e può creare problemi: si avvisa sempre."
+    },
+    {
+      "q": "Da dove nasce una buona presentazione?",
+      "opzioni": [
+        "Dalle immagini più belle",
+        "Da una frase chiave e da una scaletta ordinata",
+        "Da slide piene di testo"
+      ],
+      "corretta": 1,
+      "perche": "Frase chiave, scaletta, testi brevi: le slide si ascoltano, non si leggono."
+    },
+    {
+      "q": "Quando una richiesta all'AI merita di diventare un modello?",
+      "opzioni": [
+        "Quando è molto lunga",
+        "Quando la ripeti almeno tre volte",
+        "Mai, meglio riscrivere sempre"
+      ],
+      "corretta": 1,
+      "perche": "Le richieste ripetute diventano modelli con spazi variabili: ore risparmiate ogni mese."
+    }
+  ]
+},
+{
+  "id": "ai-negozio-bottega",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "AI in negozio e in bottega: clienti, post e risposte",
+  "livello": "Base",
+  "descrizione": "Per negozi, artigiani e piccole attività: descrizioni dei prodotti, post per i social, risposte alle recensioni, messaggi ai clienti e idee per le vetrine, preparati con l'assistente AI e corretti con la tua voce, quella che i clienti riconoscono.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-negozio-bottega/lezione-1.mp4", "pdf": "pdf-lezioni/ai-negozio-bottega/lezione-1.pdf", "t": "Descrizioni dei prodotti che fanno venire voglia di entrare",
+      "testo": "<p>Una descrizione buona non elenca caratteristiche: fa immaginare l'uso. Con l'assistente trasformi le schede tecniche fredde in testi brevi e concreti per vetrina, social e volantini: tu dai le informazioni vere sul prodotto, lui le mette in un ordine che si legge volentieri.</p><p>Per procedere, segui questi passi:</p><ol><li>Raccogli i dati veri: materiale, misure, uso, prezzo, a chi è adatto.</li><li>Chiedi una descrizione breve (tre righe) e una lunga (otto righe) dello stesso prodotto.</li><li>Chiedi di iniziare dal beneficio per il cliente, non dalla caratteristica tecnica.</li><li>Togli le esagerazioni: niente «il migliore del mondo», sì a fatti verificabili.</li><li>Chiudi con l'invito pratico: «passa a provarlo in negozio» o «scrivici per la disponibilità».</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una cartoleria descrive uno zaino scolastico partendo dal problema dei genitori — schiene dei bambini e cerniere che si rompono — invece che dall'elenco dei materiali: le richieste in negozio aumentano già dalla prima settimana.</p></div><p><strong>Errori da evitare:</strong> copiare descrizioni di altri negozi, lasciare superlativi inventati, dimenticare prezzo o disponibilità quando servono al cliente.</p><p>Un consiglio in più: Prepara una scheda-tipo per i tuoi prodotti con le stesse voci ogni volta: l'AI lavorerà più in fretta e le descrizioni avranno uno stile unico e riconoscibile.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Dal beneficio per il cliente, non dalla scheda tecnica.</li><li>Due lunghezze pronte: breve per i social, lunga per la vetrina.</li><li>Fatti veri e invito pratico, mai esagerazioni.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-negozio-bottega/lezione-2.mp4", "pdf": "pdf-lezioni/ai-negozio-bottega/lezione-2.pdf", "t": "Post per i social senza restare a corto di idee",
+      "testo": "<p>Il blocco non è scrivere il post: è decidere di cosa parlare. L'assistente è un ottimo generatore di idee e di prime bozze: tu gli dai il tema della settimana — un arrivo, una stagione, una domanda dei clienti — e lui propone titoli e testi che tu accorci e rendi tuoi.</p><p>Per procedere, segui questi passi:</p><ol><li>Parti sempre da qualcosa di vero: un arrivo, un lavoro finito, una stagione, una festa.</li><li>Chiedi cinque idee di post sul tema e scegli le due migliori.</li><li>Per il post scelto, chiedi una bozza breve e una frase di apertura che catturi.</li><li>Riscrivi l'inizio con parole tue: i clienti riconoscono la tua voce.</li><li>Chiudi ogni post con una sola azione: passare, chiamare, scrivere, prenotare.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un fioraio a corto di idee chiede cinque spunti per la settimana di San Valentino e ne sceglie due: «il mazzo per chi si dichiara all'ultimo minuto» e «i fiori che durano più di una settimana». Due post semplici, ordini veri.</p></div><p><strong>Errori da evitare:</strong> pubblicare la bozza così com'è, riconoscibile come scritta da una macchina, mettere tre inviti diversi nello stesso post, copiare i post dei concorrenti.</p><p>Un consiglio in più: Tieni un taccuino delle domande che i clienti fanno in negozio: sono i post migliori del mese, perché rispondono a dubbi veri.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Le idee nascono da fatti veri della tua attività.</li><li>La bozza è dell'AI, la voce finale è la tua.</li><li>Un post, un solo invito all'azione.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-negozio-bottega/lezione-3.mp4", "pdf": "pdf-lezioni/ai-negozio-bottega/lezione-3.pdf", "t": "Rispondere alle recensioni con calma e stile",
+      "testo": "<p>Le recensioni si leggono in pubblico: la risposta parla a tutti i futuri clienti, non solo a chi ha scritto. L'assistente aiuta a trovare il tono giusto soprattutto nelle recensioni cattive, quando si rischia di rispondere di pancia. Bozza fredda dell'AI, controllo tuo, risposta breve e signorile.</p><p>Per procedere, segui questi passi:</p><ol><li>Leggi la recensione due volte prima di rispondere, mai a caldo.</li><li>Chiedi all'AI una bozza che ringrazi, riconosca il problema e inviti a parlarne in privato.</li><li>Togli ogni ironia o frecciata: in pubblico vince chi resta calmo.</li><li>Se la critica è vera, ammettilo e di' cosa hai cambiato.</li><li>Per le recensioni positive, rispondi breve e personale, citando un dettaglio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un B&B riceve una recensione dura sulla colazione. La risposta preparata con l'AI ringrazia, spiega il cambiamento già fatto e invita l'ospite a tornare: nelle settimane dopo, due prenotazioni citano «le risposte educate del titolare».</p></div><p><strong>Errori da evitare:</strong> rispondere la sera stessa con rabbia, accusare il cliente di mentire in pubblico, usare la stessa risposta copiata per tutte le recensioni.</p><p>Un consiglio in più: Rispondi entro 24-48 ore: abbastanza in fretta da mostrare attenzione, abbastanza dopo da aver ritrovato la calma.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>La risposta parla ai futuri clienti, non solo al recensore.</li><li>Calma, fatti, invito a parlarne in privato.</li><li>Critica vera? Ammetterla e mostrare il cambiamento.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-negozio-bottega/lezione-4.mp4", "pdf": "pdf-lezioni/ai-negozio-bottega/lezione-4.pdf", "t": "Messaggi ai clienti: conferme, promemoria e auguri",
+      "testo": "<p>I messaggi di servizio — conferme, promemoria, avvisi di ritardo, auguri — sono brevi ma si scrivono ogni giorno. Con pochi modelli preparati con l'AI e personalizzati con nome e dettaglio, il cliente si sente seguito e tu non riscrivi mai lo stesso testo due volte.</p><p>Per procedere, segui questi passi:</p><ol><li>Elenca i messaggi che mandi ogni settimana: conferme, promemoria, ritardi, ringraziamenti.</li><li>Per ciascuno, fai preparare dall'AI un modello breve con spazi per nome e dettaglio.</li><li>Personalizza sempre con almeno un elemento vero: nome, prodotto, data.</li><li>Tieni i modelli in un'unica nota sul telefono, pronti da copiare.</li><li>Rileggi i modelli ogni stagione: orari e condizioni cambiano, i testi devono seguirli.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un parrucchiere manda promemoria personalizzati il giorno prima degli appuntamenti usando tre modelli preparati una volta sola: le mancate presentazioni senza avviso si dimezzano in un mese.</p></div><p><strong>Errori da evitare:</strong> mandare lo stesso messaggio identico a tutti senza nemmeno il nome, lasciare nei modelli prezzi vecchi, esagerare con gli auguri a ogni festa comandata.</p><p>Un consiglio in più: Il messaggio perfetto è corto, ha il nome del cliente e dice una cosa sola. Se devi dire due cose, manda due messaggi in momenti diversi.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Pochi modelli buoni coprono quasi tutti i messaggi di servizio.</li><li>Sempre almeno un dettaglio personale vero.</li><li>Modelli da rileggere a ogni cambio di stagione o di listino.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-negozio-bottega/lezione-5.mp4", "pdf": "pdf-lezioni/ai-negozio-bottega/lezione-5.pdf", "t": "Preventivi e proposte spiegati in parole semplici",
+      "testo": "<p>Molti preventivi non vengono accettati perché non vengono capiti. L'assistente può riscrivere la parte descrittiva del preventivo in linguaggio semplice: cosa è incluso, cosa è escluso, quanto dura, cosa succede dopo. I numeri restano quelli del tuo listino: li metti e li controlli tu.</p><p>Per procedere, segui questi passi:</p><ol><li>Prepara l'elenco tecnico delle voci, come fai di solito.</li><li>Chiedi all'AI una versione «spiegata al cliente» di ogni voce, in una riga.</li><li>Aggiungi le tre sezioni che evitano i malintesi: incluso, escluso, tempi.</li><li>Inserisci tu prezzi e totali e ricontrollali due volte.</li><li>Chiudi con il passo successivo chiaro: come confermare e entro quando vale l'offerta.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un elettricista riscrive con l'AI le descrizioni dei suoi preventivi: meno telefonate di chiarimento e, a suo dire, più conferme, perché i clienti «finalmente capiscono cosa comprano».</p></div><p><strong>Errori da evitare:</strong> far calcolare prezzi e sconti all'AI senza controllo, promettere nei testi cose non incluse davvero, usare parole tecniche senza spiegarle.</p><p>Un consiglio in più: Conserva le descrizioni approvate dei tuoi lavori più frequenti: diventeranno la tua biblioteca di preventivi, da assemblare in pochi minuti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il cliente accetta ciò che capisce.</li><li>Incluso, escluso, tempi: le tre sezioni anti-malinteso.</li><li>Prezzi e totali li inserisci e li controlli tu, sempre.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-negozio-bottega/lezione-6.mp4", "pdf": "pdf-lezioni/ai-negozio-bottega/lezione-6.pdf", "t": "Idee per vetrine, stagioni e piccole campagne",
+      "testo": "<p>L'assistente è un buon compagno di brainstorming per chi ha un'attività: gli racconti stagione, budget e tipo di clienti e lui propone idee per vetrina, iniziative e piccole campagne. Non tutte saranno buone: il tuo lavoro è scegliere quelle fattibili e scartare il resto senza pietà.</p><p>Per procedere, segui questi passi:</p><ol><li>Descrivi la tua attività, i clienti tipici e il budget massimo disponibile.</li><li>Chiedi dieci idee per l'occasione: stagione, festa, saldi, ricorrenza locale.</li><li>Per ogni idea chiedi: cosa serve, quanto costa indicativamente, quanto tempo richiede.</li><li>Scegli al massimo due idee: meglio poche fatte bene.</li><li>Dopo l'iniziativa, annota cosa ha funzionato: servirà l'anno dopo.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una merceria chiede idee economiche per settembre e sceglie «il kit rientro a scuola pronto in busta»: costi bassi, vetrina semplice, e il kit diventa il prodotto più venduto del mese.</p></div><p><strong>Errori da evitare:</strong> scegliere idee che richiedono personale o budget che non hai, copiare le campagne delle grandi catene, non misurare mai com'è andata un'iniziativa.</p><p>Un consiglio in più: Collega le idee alle ricorrenze del tuo territorio — feste locali, sagre, inizio scuola — non solo a quelle nazionali: è lì che i clienti si riconoscono.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Dieci idee dall'AI, due scelte da te: la selezione è il tuo mestiere.</li><li>Ogni idea si valuta in costo, tempo e personale.</li><li>Annotare gli esiti trasforma le idee in esperienza.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Da cosa deve partire una buona descrizione di prodotto?",
+      "opzioni": [
+        "Dall'elenco tecnico completo",
+        "Dal beneficio concreto per il cliente",
+        "Dal confronto con i concorrenti"
+      ],
+      "corretta": 1,
+      "perche": "Il cliente si immagina nell'uso: benefici prima, caratteristiche dopo."
+    },
+    {
+      "q": "Cosa non deve mai contenere una descrizione preparata con l'AI?",
+      "opzioni": [
+        "Il prezzo quando serve",
+        "Superlativi inventati e non verificabili",
+        "L'invito a passare in negozio"
+      ],
+      "corretta": 1,
+      "perche": "«Il migliore del mondo» non convince nessuno e può essere falso: contano i fatti veri."
+    },
+    {
+      "q": "Come si usa bene l'AI per i post social?",
+      "opzioni": [
+        "Pubblica da sola i post generati",
+        "Propone idee e bozze, tu scegli e metti la tua voce",
+        "Copia i post dei concorrenti"
+      ],
+      "corretta": 1,
+      "perche": "Idee e bozze dall'AI, scelta e voce finale tue: i clienti devono riconoscerti."
+    },
+    {
+      "q": "Quanti inviti all'azione deve avere un post?",
+      "opzioni": [
+        "Tre, per dare scelta",
+        "Uno solo, chiaro",
+        "Nessuno, i post non vendono"
+      ],
+      "corretta": 1,
+      "perche": "Un solo invito chiaro: passare, chiamare, scrivere o prenotare."
+    },
+    {
+      "q": "A chi parla davvero la risposta a una recensione negativa?",
+      "opzioni": [
+        "Solo a chi l'ha scritta",
+        "A tutti i futuri clienti che la leggeranno",
+        "Ai concorrenti"
+      ],
+      "corretta": 1,
+      "perche": "La risposta è pubblica: calma e stile convincono chi sta decidendo dove andare."
+    },
+    {
+      "q": "Se una critica in una recensione è vera, cosa conviene fare?",
+      "opzioni": [
+        "Negarla in pubblico",
+        "Ammetterla e dire cosa si è cambiato",
+        "Non rispondere mai"
+      ],
+      "corretta": 1,
+      "perche": "Ammettere e mostrare il cambiamento trasforma una critica in una prova di serietà."
+    },
+    {
+      "q": "Cosa rende personale un messaggio di servizio al cliente?",
+      "opzioni": [
+        "La lunghezza del testo",
+        "Almeno un dettaglio vero: nome, prodotto o data",
+        "Le emoticon"
+      ],
+      "corretta": 1,
+      "perche": "Nome e dettaglio vero distinguono un messaggio curato da uno automatico."
+    },
+    {
+      "q": "Nei preventivi riscritti con l'AI, chi inserisce e controlla i prezzi?",
+      "opzioni": [
+        "L'AI, che li calcola da sola",
+        "Tu, sempre, con doppio controllo",
+        "Il cliente in fase di conferma"
+      ],
+      "corretta": 1,
+      "perche": "Numeri e totali sono responsabilità tua: l'AI aiuta solo a spiegare le voci."
+    },
+    {
+      "q": "Quali tre sezioni evitano i malintesi in un preventivo?",
+      "opzioni": [
+        "Foto, colori e loghi",
+        "Incluso, escluso e tempi",
+        "Firma, data e timbro"
+      ],
+      "corretta": 1,
+      "perche": "Sapere cosa è incluso, cosa è escluso e in che tempi previene quasi tutte le discussioni."
+    },
+    {
+      "q": "Come si scelgono le idee proposte dall'AI per una campagna?",
+      "opzioni": [
+        "Si fanno tutte, per sicurezza",
+        "Si valutano costo, tempo e personale e se ne scelgono al massimo due",
+        "Si sceglie sempre la prima della lista"
+      ],
+      "corretta": 1,
+      "perche": "La selezione è il mestiere del titolare: poche idee, fattibili e fatte bene."
+    }
+  ]
+},
+{
+  "id": "ai-scrivere-bene",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "Scrivere con l'AI: lettere, email e messaggi che funzionano",
+  "livello": "Base",
+  "descrizione": "Dalla lettera al comune al messaggio delicato a un familiare: usare l'assistente per scrivere meglio senza perdere la propria voce. Tono, chiarezza, correzioni e riscritture, con esempi pratici e le regole per restare sempre gli autori dei propri testi.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-scrivere-bene/lezione-1.mp4", "pdf": "pdf-lezioni/ai-scrivere-bene/lezione-1.pdf", "t": "Dire all'AI che testo vuoi: scopo, lettore e tono",
+      "testo": "<p>Ogni testo riuscito nasce da tre decisioni: cosa voglio ottenere, chi lo leggerà, con che tono. Se le dici all'assistente prima di farlo scrivere, la bozza nasce già vicina al risultato. Se le salti, ottieni il classico testo «da ufficio generico» che non convince nessuno.</p><p>Per procedere, segui questi passi:</p><ol><li>Scrivi in una frase lo scopo: informare, chiedere, convincere, scusarti, ringraziare.</li><li>Descrivi il lettore: un ufficio pubblico, un cliente, un familiare, un fornitore.</li><li>Scegli il tono con due aggettivi: gentile e breve, formale e preciso, caldo e personale.</li><li>Di' la lunghezza massima: in righe o in minuti di lettura.</li><li>Chiedi la bozza e preparati a correggerla: è una bozza, non il testo finale.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Per chiedere un rimborso a un corriere, una cliente indica: scopo rimborso, lettore ufficio reclami, tono fermo e cortese, massimo dieci righe. La bozza arriva quasi pronta: deve solo inserire numero di spedizione e data.</p></div><p><strong>Errori da evitare:</strong> chiedere «scrivimi una lettera» senza altre indicazioni, cambiare scopo a metà conversazione, pretendere la perfezione al primo tentativo.</p><p>Un consiglio in più: Prima di ogni richiesta, completa mentalmente la frase: «Voglio che chi legge...» — faccia, capisca o senta qualcosa. Quella frase è lo scopo: dalla all'AI per prima.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Scopo, lettore e tono si decidono prima di scrivere.</li><li>La lunghezza massima evita testi infiniti.</li><li>La bozza è un punto di partenza, sempre.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-scrivere-bene/lezione-2.mp4", "pdf": "pdf-lezioni/ai-scrivere-bene/lezione-2.pdf", "t": "Dal pensiero confuso al testo chiaro: il metodo dei punti",
+      "testo": "<p>Il modo più rapido per ottenere un buon testo è dare all'assistente i tuoi punti in ordine sparso, anche scritti male, e farglieli mettere in ordine logico. Tu pensi ai contenuti — che sono tuoi e nessun altro li conosce — e l'AI costruisce le frasi e i collegamenti.</p><p>Per procedere, segui questi passi:</p><ol><li>Butta giù i punti come ti vengono, uno per riga, senza curare la forma.</li><li>Numerali nell'ordine che ti sembra giusto, anche a intuito.</li><li>Chiedi all'AI di trasformarli in un testo scorrevole, senza aggiungere contenuti nuovi.</li><li>Controlla che non abbia aggiunto promesse o dati che non avevi dato.</li><li>Accorcia: chiedi di tagliare il testo di un terzo mantenendo tutti i punti.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un amministratore di condominio trasforma otto punti sparsi — lavori, date, costi, disagi — in una circolare chiara per i condomini. La parte difficile, decidere cosa dire, l'ha fatta lui; l'AI ha solo cucito le frasi.</p></div><p><strong>Errori da evitare:</strong> dettare i punti a voce alta in una richiesta unica e confusa, accettare contenuti aggiunti dall'AI senza accorgersene, lasciare il testo lungo il doppio del necessario.</p><p>Un consiglio in più: La frase d'oro da aggiungere a ogni richiesta di questo tipo è: «Non aggiungere informazioni che non ti ho dato». Ripetila sempre: è la tua garanzia.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>I contenuti sono tuoi, la cucitura delle frasi è dell'AI.</li><li>«Non aggiungere informazioni» è la clausola di sicurezza.</li><li>Un testo accorciato di un terzo si legge il doppio volentieri.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-scrivere-bene/lezione-3.mp4", "pdf": "pdf-lezioni/ai-scrivere-bene/lezione-3.pdf", "t": "Correggere e migliorare i tuoi testi con l'AI",
+      "testo": "<p>L'assistente è anche un correttore paziente: gli dai un testo tuo e gli chiedi di segnalare errori, frasi contorte e ripetizioni, spiegandoti il perché. Usato così, non scrive al posto tuo: ti insegna, testo dopo testo, a scrivere meglio da solo.</p><p>Per procedere, segui questi passi:</p><ol><li>Incolla il tuo testo e chiedi prima solo la lista degli errori, senza correzioni.</li><li>Chiedi la spiegazione di ogni errore in parole semplici.</li><li>Fai correggere un paragrafo per volta e confronta prima e dopo.</li><li>Chiedi di segnalare le frasi troppo lunghe e di proporre la divisione in due.</li><li>Alla fine chiedi una versione «pulita» da confrontare con la tua corretta a mano.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una studentessa lavoratrice prepara le email di candidatura correggendo con l'AI i suoi testi: dopo un mese, gli errori segnalati sono la metà, perché ha imparato dai propri sbagli ricorrenti.</p></div><p><strong>Errori da evitare:</strong> far correggere senza leggere le spiegazioni, accettare cambiamenti che alterano il senso, correggere testi con dati personali di altri.</p><p>Un consiglio in più: Tieni nota dei tuoi tre errori più frequenti: sono la tua palestra personale. Chiedi all'AI di controllarli per primi in ogni testo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Correzione con spiegazione: impari mentre sistemi.</li><li>Un paragrafo per volta, confrontando prima e dopo.</li><li>I tuoi errori ricorrenti sono la lista da controllare sempre.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-scrivere-bene/lezione-4.mp4", "pdf": "pdf-lezioni/ai-scrivere-bene/lezione-4.pdf", "t": "Messaggi delicati: condoglianze, scuse e ringraziamenti",
+      "testo": "<p>Ci sono messaggi dove le parole contano più che altrove: condoglianze, scuse sincere, ringraziamenti veri. L'assistente può aiutare a trovare una struttura e a evitare frasi fatte, ma il cuore del messaggio deve venire da te: un ricordo concreto, un dettaglio personale che nessuna macchina può inventare.</p><p>Per procedere, segui questi passi:</p><ol><li>Decidi cosa vuoi far sentire a chi legge: vicinanza, gratitudine, dispiacere sincero.</li><li>Scrivi tu, anche in forma grezza, il ricordo o il fatto concreto da citare.</li><li>Chiedi all'AI due o tre aperture possibili, brevi e senza frasi fatte.</li><li>Componi il messaggio corto: nei testi delicati, meno parole pesano di più.</li><li>Rileggi ad alta voce: se suona come un telegramma ufficiale, riscrivilo più semplice.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Per le condoglianze a un amico, un uomo parte dal suo ricordo — le domeniche a pescare insieme — e usa l'AI solo per ordinare le frasi. Il messaggio arriva dritto, perché il ricordo è vero e le parole sono le sue.</p></div><p><strong>Errori da evitare:</strong> copiare formule di circostanza generiche, far inventare all'AI ricordi mai vissuti, scrivere messaggi lunghissimi in momenti di dolore.</p><p>Un consiglio in più: Nei messaggi delicati usa l'AI al contrario: prima scrivi tutto tu, poi chiedi solo «togli ciò che suona falso o troppo formale». Il resto resta tuo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il cuore del messaggio — ricordi e dettagli — è solo tuo.</li><li>Corto e vero batte lungo e solenne.</li><li>L'AI ripulisce, non sostituisce il sentimento.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-scrivere-bene/lezione-5.mp4", "pdf": "pdf-lezioni/ai-scrivere-bene/lezione-5.pdf", "t": "Riscrivere lo stesso testo per canali diversi",
+      "testo": "<p>Lo stesso contenuto deve cambiare forma secondo dove va: un avviso in vetrina, un post social, un messaggio WhatsApp e un'email non possono essere lo stesso testo. L'assistente riscrive in pochi secondi la stessa sostanza in quattro lunghezze e toni diversi: tu controlli che i fatti restino identici.</p><p>Per procedere, segui questi passi:</p><ol><li>Scrivi prima la versione «madre»: il testo completo con tutti i fatti, una volta sola.</li><li>Chiedi la versione breve per WhatsApp: solo essenziali e un'azione chiara.</li><li>Chiedi la versione social: apertura vivace, testo medio, invito finale.</li><li>Chiedi la versione formale per email o lettera: saluti, corpo ordinato, firma.</li><li>Confronta le versioni: date, orari e prezzi devono essere identici ovunque.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una palestra annuncia il nuovo orario estivo: dalla versione madre nascono cartello in bacheca, messaggio ai soci, post e email. Fatti identici, quattro forme diverse, venti minuti di lavoro in tutto.</p></div><p><strong>Errori da evitare:</strong> riscrivere ogni versione da zero con fatti che cambiano, usare il tono social in una comunicazione ufficiale, dimenticare la versione breve che è quella letta da tutti.</p><p>Un consiglio in più: Conserva la versione madre di ogni comunicazione importante: è la fonte unica da cui far derivare tutto, anche mesi dopo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Una versione madre, tante versioni figlie.</li><li>I fatti non cambiano mai, cambiano forma e tono.</li><li>La versione breve è la più letta: curala per prima.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-scrivere-bene/lezione-6.mp4", "pdf": "pdf-lezioni/ai-scrivere-bene/lezione-6.pdf", "t": "La tua voce resta tua: regole per non sembrare un robot",
+      "testo": "<p>Chi ti conosce deve riconoscerti anche nei testi aiutati dall'AI. Il segreto è semplice: parti sempre da qualcosa di tuo — un punto elenco, un inizio di frase, un'espressione che usi davvero — e alla fine sostituisci le formule generiche dell'assistente con le tue parole abituali.</p><p>Per procedere, segui questi passi:</p><ol><li>Annota tre espressioni che usi spesso e inseriscile nei testi finali.</li><li>Togli le aperture solenni tipo «con la presente» se nella vita non le diresti mai.</li><li>Sostituisci gli elenchi perfetti con frasi come le diresti a voce.</li><li>Leggi il testo ad alta voce: dove inciampi, non è la tua voce.</li><li>Firma solo testi che diresti identici a una persona davanti a te.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il titolare di un bar nota che le risposte alle recensioni «dell'AI» suonano tutte uguali. Comincia a inserire il suo modo di dire — e un riferimento al caffè del mattino — e i clienti tornano a scrivere «si vede che è lui».</p></div><p><strong>Errori da evitare:</strong> pubblicare testi che non rileggi, usare parole che non conosci per sembrare più colto, far scrivere all'AI anche i messaggi personali agli amici.</p><p>Un consiglio in più: Costruisci la tua «lista di stile»: cinque frasi che usi, cinque che non useresti mai. Dalla all'AI a inizio conversazione: i testi nasceranno già più tuoi.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Parti da qualcosa di tuo e finisci con parole tue.</li><li>La lettura ad alta voce smaschera i testi non tuoi.</li><li>Una lista di stile personale guida l'AI meglio di mille correzioni.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Quali tre decisioni precedono un buon testo scritto con l'AI?",
+      "opzioni": [
+        "Font, colore e lunghezza",
+        "Scopo, lettore e tono",
+        "Data, ora e firma"
+      ],
+      "corretta": 1,
+      "perche": "Cosa vuoi ottenere, chi leggerà e con che tono: dichiarati prima, salvano la bozza."
+    },
+    {
+      "q": "Nel metodo dei punti, qual è il tuo compito principale?",
+      "opzioni": [
+        "Curare la grammatica dei punti",
+        "Decidere i contenuti e darli all'AI anche in ordine sparso",
+        "Scrivere subito il testo finale"
+      ],
+      "corretta": 1,
+      "perche": "I contenuti sono tuoi; l'AI li ordina e cuce le frasi, senza aggiungere nulla."
+    },
+    {
+      "q": "Quale frase di sicurezza va aggiunta alle richieste di riscrittura?",
+      "opzioni": [
+        "«Rendi tutto più lungo»",
+        "«Non aggiungere informazioni che non ti ho dato»",
+        "«Usa parole difficili»"
+      ],
+      "corretta": 1,
+      "perche": "È la clausola che impedisce all'AI di inserire dati o promesse inventate."
+    },
+    {
+      "q": "Come si usa l'AI per migliorare la propria scrittura nel tempo?",
+      "opzioni": [
+        "Facendosi scrivere tutto",
+        "Chiedendo correzioni con spiegazione degli errori",
+        "Copiando testi di altri"
+      ],
+      "corretta": 1,
+      "perche": "Correzioni spiegate insegnano: gli errori ricorrenti diminuiscono testo dopo testo."
+    },
+    {
+      "q": "Nei messaggi delicati, cosa deve venire necessariamente da te?",
+      "opzioni": [
+        "La struttura del testo",
+        "Il ricordo concreto e il dettaglio personale",
+        "La punteggiatura"
+      ],
+      "corretta": 1,
+      "perche": "Ricordi e dettagli veri non si inventano: sono il cuore di condoglianze e ringraziamenti."
+    },
+    {
+      "q": "Come devono essere i messaggi di condoglianze aiutati dall'AI?",
+      "opzioni": [
+        "Lunghi e solenni",
+        "Corti, veri e senza frasi fatte",
+        "Pieni di citazioni famose"
+      ],
+      "corretta": 1,
+      "perche": "Nei momenti delicati poche parole vere pesano più di formule solenni."
+    },
+    {
+      "q": "Cos'è la «versione madre» di una comunicazione?",
+      "opzioni": [
+        "La versione più lunga in assoluto",
+        "Il testo completo con tutti i fatti, da cui derivano le altre versioni",
+        "La versione social"
+      ],
+      "corretta": 1,
+      "perche": "Dalla madre nascono vetrina, WhatsApp, social ed email: fatti identici, forme diverse."
+    },
+    {
+      "q": "Cosa deve restare identico in tutte le versioni di un avviso?",
+      "opzioni": [
+        "Il tono",
+        "Date, orari e prezzi",
+        "La lunghezza"
+      ],
+      "corretta": 1,
+      "perche": "Cambiano forma e tono, mai i fatti: discrepanze tra canali creano confusione e reclami."
+    },
+    {
+      "q": "Qual è il test per capire se un testo suona come te?",
+      "opzioni": [
+        "Contare le parole",
+        "Leggerlo ad alta voce: dove inciampi, non è la tua voce",
+        "Farlos leggere a un collega"
+      ],
+      "corretta": 1,
+      "perche": "La lettura ad alta voce rivela subito formule estranee al tuo modo di parlare."
+    },
+    {
+      "q": "A cosa serve la «lista di stile» personale?",
+      "opzioni": [
+        "A decorare i testi",
+        "A dire all'AI le frasi che usi e quelle che non useresti mai",
+        "A sostituire il correttore"
+      ],
+      "corretta": 1,
+      "perche": "Cinque frasi tue e cinque mai: l'AI scriverà testi già più somiglianti a te."
+    }
+  ]
+},
+{
+  "id": "ai-studiare-informarsi",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "Studiare e informarsi con l'AI senza farsi ingannare",
+  "livello": "Base",
+  "descrizione": "Usare l'assistente come tutor paziente per imparare cose nuove e riassumere le notizie, con il metodo delle verifiche incrociate: domande giuste, spiegazioni a livelli, quiz fatti in casa e le difese contro le notizie false generate o diffuse con l'AI.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-studiare-informarsi/lezione-1.mp4", "pdf": "pdf-lezioni/ai-studiare-informarsi/lezione-1.pdf", "t": "L'AI come tutor: spiegazioni al tuo livello, sempre",
+      "testo": "<p>La cosa più bella dell'assistente è che non si stanca e non giudica: puoi chiedere la stessa spiegazione tre volte, ogni volta più semplice, con esempi diversi. Usalo come un tutor privato: dichiara il tuo livello di partenza e fatti guidare un passo alla volta, con verifiche lungo il percorso.</p><p>Per procedere, segui questi passi:</p><ol><li>Di' sempre da dove parti: «non so nulla di questo argomento, parti dalle basi».</li><li>Chiedi una spiegazione breve prima, i dettagli dopo: mai tutto insieme.</li><li>Fatti fare esempi legati alla tua vita: lavoro, casa, famiglia, territorio.</li><li>Quando non capisci un passaggio, chiedi: «spiegami solo questo punto con un esempio».</li><li>Chiudi ogni sessione facendoti fare tre domande per verificare se hai capito.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un operaio in pensione studia con l'AI come funziona la pensione integrativa: spiegazioni in tre livelli di semplicità, esempi sui suoi importi reali (senza dati sensibili) e quiz finale. All'appuntamento con il consulente arriva preparato e sicuro.</p></div><p><strong>Errori da evitare:</strong> saltare le basi e chiedere subito gli argomenti difficili, vergognarsi di chiedere spiegazioni più semplici, accettare spiegazioni lunghe senza mai verificare di aver capito.</p><p>Un consiglio in più: Usa la formula magica: «spiegamelo come a un ragazzo di 12 anni» per sbloccare qualsiasi argomento, poi sali di livello una domanda alla volta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Dichiara il livello di partenza: la spiegazione si adatta.</li><li>Poco alla volta, con esempi della tua vita.</li><li>Ogni sessione si chiude con domande di verifica.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-studiare-informarsi/lezione-2.mp4", "pdf": "pdf-lezioni/ai-studiare-informarsi/lezione-2.pdf", "t": "Riassumere notizie e articoli: cosa chiedere e cosa controllare",
+      "testo": "<p>Davanti a un articolo lungo, l'assistente può estrarre i fatti essenziali: chi, cosa, quando, dove e perché. Ma il riassunto è un filtro: può perdere sfumature e, se l'articolo di partenza è falso o di parte, il riassunto lo ripete. Il metodo giusto combina riassunto AI e lettura diretta dei passaggi chiave.</p><p>Per procedere, segui questi passi:</p><ol><li>Copia nell'AI il testo dell'articolo, non solo il titolo o il link.</li><li>Chiedi i fatti in elenco: chi, cosa, quando, dove, perché dichiarato.</li><li>Chiedi di separare fatti e opinioni presenti nell'articolo.</li><li>Confronta il riassunto con almeno un altro articolo di una testata diversa sullo stesso fatto.</li><li>Se il tema ti riguarda da vicino, leggi per intero almeno l'articolo più affidabile.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Durante una discussione su un nuovo bonus, un gruppo di vicini confronta i riassunti di due articoli diversi: scoprono che concordano sui fatti ma non sulle opinioni, e che la scadenza vera è scritta solo nel testo ufficiale dell'ente.</p></div><p><strong>Errori da evitare:</strong> riassumere articoli letti solo nel titolo, condividere il riassunto senza aver mai aperto la fonte, fidarsi di articoli che nessun'altra testata riporta.</p><p>Un consiglio in più: Se un fatto importante compare in un solo articolo e in nessun altro posto, consideralo non confermato finché una seconda fonte indipendente non lo riporta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Riassunto dai testi completi, mai dai soli titoli.</li><li>Fatti separati dalle opinioni, sempre.</li><li>Due fonti indipendenti per i fatti che contano.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-studiare-informarsi/lezione-3.mp4", "pdf": "pdf-lezioni/ai-studiare-informarsi/lezione-3.pdf", "t": "Quiz fatti in casa: farsi interrogare dall'AI",
+      "testo": "<p>Per fissare ciò che hai studiato, niente funziona come farsi interrogare. L'assistente genera domande su un testo o un argomento, aspetta le tue risposte e corregge con spiegazioni. È il metodo che usano gli studenti bravi, disponibile gratis per qualsiasi argomento: dalla patente alla storia dei nipoti.</p><p>Per procedere, segui questi passi:</p><ol><li>Dai all'AI il testo o l'argomento su cui vuoi essere interrogato.</li><li>Chiedi cinque domande alla volta, una per messaggio, senza risposte visibili.</li><li>Rispondi con parole tue, anche in modo imperfetto: è così che si impara.</li><li>Fatti correggere subito, con la spiegazione del perché.</li><li>A fine sessione, fatti ripetere le domande che hai sbagliato: sono il ripasso mirato.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una nonna aiuta il nipote con la storia romana facendosi prima interrogare lei dall'AI sullo stesso capitolo: la sera, le domande al nipote le fa lei, sicura delle risposte e delle spiegazioni.</p></div><p><strong>Errori da evitare:</strong> chiedere le domande con le risposte già incluse e leggerle soltanto, farsi interrogare su argomenti mai letti prima, scoraggiarsi per gli errori invece di usarli come mappa del ripasso.</p><p>Un consiglio in più: Conserva le domande sbagliate in un elenco: ripassare solo quelle, a distanza di due giorni, vale più di rileggere tutto il capitolo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Domande una alla volta, risposte tue, correzione immediata.</li><li>Gli errori indicano esattamente cosa ripassare.</li><li>Il ripasso mirato batte la rilettura completa.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-studiare-informarsi/lezione-4.mp4", "pdf": "pdf-lezioni/ai-studiare-informarsi/lezione-4.pdf", "t": "Notizie false e contenuti generati: riconoscerli",
+      "testo": "<p>Oggi foto, voci e video possono essere generati dall'AI in modo molto convincente. Le difese non sono tecniche ma di metodo: diffidare delle emozioni forti, cercare la fonte originale, verificare se testate affidabili riportano la stessa notizia. Chi verifica prima di condividere protegge tutta la sua rete di contatti.</p><p>Per procedere, segui questi passi:</p><ol><li>Fermati davanti a contenuti che provocano rabbia o paura immediata: è il segnale classico.</li><li>Cerca la notizia su due testate giornalistiche conosciute: se non c'è, è sospetta.</li><li>Controlla la data: molti contenuti «incredibili» sono vecchi e riciclati.</li><li>Per foto e video, cerca descrizioni del contenuto: spesso i fact-checker li hanno già analizzati.</li><li>Se resta il dubbio, non condividere: condividere è come firmare.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un video commovente su un salvataggio in mare gira nei gruppi di famiglia. Uno dei nipoti lo cerca e scopre che è un video generato, smentito da due siti di verifica: il gruppo impara la regola del «prima controllo, poi inoltro».</p></div><p><strong>Errori da evitare:</strong> fidarsi perché «lo hanno mandato in tanti», giudicare una foto vera perché è nitida, condividere per primo per fare bella figura.</p><p>Un consiglio in più: Applica la regola dei tre minuti: qualsiasi contenuto straordinario aspetta tre minuti di verifica prima di qualsiasi inoltro. La fretta è la migliore amica delle bufale.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Emozione forte immediata = segnale di allarme.</li><li>Fonte originale e due testate: la verifica minima.</li><li>Nel dubbio non si condivide: inoltrare è firmare.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-studiare-informarsi/lezione-5.mp4", "pdf": "pdf-lezioni/ai-studiare-informarsi/lezione-5.pdf", "t": "Imparare una lingua o una materia con sessioni brevi",
+      "testo": "<p>Per lingue e materie nuove, l'assistente brilla nelle sessioni brevi e regolari: dieci nuove parole al giorno con frasi d'esempio, una regola spiegata con calma, conversazioni simulate senza imbarazzo. La costanza quotidiana, anche di soli quindici minuti, batte qualsiasi corso intensivo abbandonato dopo una settimana.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli un obiettivo piccolo e misurabile: dieci parole, una regola, un dialogo.</li><li>Fatti proporre lezioni brevi da 15 minuti, sempre alla stessa ora.</li><li>Chiedi frasi legate alla tua vita reale, non esempi da libro lontani da te.</li><li>Alterna: un giorno cose nuove, un giorno ripasso con quiz delle cose vecchie.</li><li>Ogni settimana fatti fare una mini-verifica completa e segna i progressi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un cameriere stagionale studia spagnolo con l'AI per un mese, quindici minuti prima del turno: frasi da sala, domande dei clienti, correzioni gentili. A inizio stagione accoglie i turisti spagnoli senza traduttore.</p></div><p><strong>Errori da evitare:</strong> studiare due ore la domenica e nulla in settimana, imparare elenchi di parole senza frasi, saltare i ripassi perché «tanto mi ricordo».</p><p>Un consiglio in più: Collega ogni parola o regola nuova a un'immagine o a un episodio tuo: la memoria trattiene ciò che ha una storia, non gli elenchi.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Sessioni brevi e quotidiane battono le maratone rare.</li><li>Frasi della tua vita reale, non esempi astratti.</li><li>Ripasso e verifiche settimanali rendono i progressi visibili.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-studiare-informarsi/lezione-6.mp4", "pdf": "pdf-lezioni/ai-studiare-informarsi/lezione-6.pdf", "t": "Aiutare figli e nipoti a studiare con l'AI (senza fare i compiti al posto loro)",
+      "testo": "<p>L'AI può essere un aiuto prezioso per lo studio dei ragazzi o un modo per non imparare nulla: la differenza sta nel metodo. Le regole buone sono tre: l'AI spiega e interroga ma non svolge, le risposte si riscrivono sempre con parole proprie, e l'adulto resta il controllore del processo, non un semplice spettatore.</p><p>Per procedere, segui questi passi:</p><ol><li>Stabilisci la regola: l'AI spiega e fa domande, non consegna compiti pronti.</li><li>Fai chiedere al ragazzo la spiegazione dell'argomento prima di qualsiasi esercizio.</li><li>Dopo l'esercizio, fai interrogare il ragazzo dall'AI per verificare.</li><li>Controlla che i testi finali siano riscritti con parole sue.</li><li>Ogni tanto, verifica tu stesso con due domande a voce: se sa rispondere, il metodo funziona.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una madre imposta con la figlia questa regola per la matematica: l'AI può spiegare il procedimento con un esempio diverso, mai risolvere l'esercizio assegnato. I voti salgono lentamente, ma restano anche all'interrogazione senza AI.</p></div><p><strong>Errori da evitare:</strong> lasciare che il ragazzo copi soluzioni complete, usare l'AI per scrivere temi interi da consegnare, non verificare mai se ha davvero capito.</p><p>Un consiglio in più: La domanda da fare sempre al ragazzo è: «spiegami tu cosa hai capito». Se lo sa spiegare a te, lo ha imparato; altrimenti era solo copia.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'AI spiega e interroga, non svolge i compiti.</li><li>Le risposte si riscrivono sempre con parole proprie.</li><li>Chi sa spiegare a voce, ha imparato davvero.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come va usato l'AI come tutor?",
+      "opzioni": [
+        "Chiedendo tutto insieme e in fretta",
+        "Dichiarando il livello di partenza e procedendo un passo alla volta",
+        "Solo per argomenti facili"
+      ],
+      "corretta": 1,
+      "perche": "Livello dichiarato, spiegazioni graduali ed esempi concreti: così l'AI insegna davvero."
+    },
+    {
+      "q": "Qual è la formula per sbloccare una spiegazione troppo difficile?",
+      "opzioni": [
+        "«Ripeti tutto da capo»",
+        "«Spiegamelo come a un ragazzo di 12 anni»",
+        "«Usa termini tecnici»"
+      ],
+      "corretta": 1,
+      "perche": "Chiedere semplicità non è vergogna: è il modo più rapido per poi salire di livello."
+    },
+    {
+      "q": "Cosa chiedere all'AI per riassumere una notizia?",
+      "opzioni": [
+        "Solo un giudizio sull'articolo",
+        "I fatti in elenco (chi, cosa, quando, dove, perché) separati dalle opinioni",
+        "Un titolo più accattivante"
+      ],
+      "corretta": 1,
+      "perche": "Fatti e opinioni separati: è la base per informarsi senza essere manipolati."
+    },
+    {
+      "q": "Quando un fatto va considerato non confermato?",
+      "opzioni": [
+        "Quando è scritto in modo complicato",
+        "Quando lo riporta una sola fonte e nessun'altra indipendente",
+        "Quando non ti piace"
+      ],
+      "corretta": 1,
+      "perche": "Una sola fonte non basta per i fatti importanti: serve una conferma indipendente."
+    },
+    {
+      "q": "Nel metodo dei quiz fatti in casa, come devono arrivare le domande?",
+      "opzioni": [
+        "Tutte insieme con le risposte",
+        "Una alla volta, senza risposte visibili",
+        "Solo a risposta multipla già risolte"
+      ],
+      "corretta": 1,
+      "perche": "Rispondere prima di vedere la soluzione è ciò che trasforma la lettura in apprendimento."
+    },
+    {
+      "q": "A cosa servono gli errori in un quiz di ripasso?",
+      "opzioni": [
+        "A scoraggiarsi",
+        "A indicare esattamente cosa ripassare",
+        "A nulla, vanno ignorati"
+      ],
+      "corretta": 1,
+      "perche": "Le domande sbagliate sono la mappa del ripasso mirato, il più efficace."
+    },
+    {
+      "q": "Qual è il segnale classico di un contenuto falso o manipolato?",
+      "opzioni": [
+        "È scritto in italiano corretto",
+        "Provoca subito rabbia o paura forte",
+        "È stato pubblicato di mattina"
+      ],
+      "corretta": 1,
+      "perche": "Le emozioni forti immediate servono a farti condividere senza pensare: fermati e verifica."
+    },
+    {
+      "q": "Qual è la regola dei tre minuti?",
+      "opzioni": [
+        "Aspettare tre minuti prima di accendere il telefono",
+        "Ogni contenuto straordinario aspetta tre minuti di verifica prima dell'inoltro",
+        "Leggere ogni articolo in tre minuti"
+      ],
+      "corretta": 1,
+      "perche": "La fretta è l'alleata delle bufale: tre minuti di verifica proteggono te e i tuoi contatti."
+    },
+    {
+      "q": "Per imparare una lingua con l'AI, cosa funziona meglio?",
+      "opzioni": [
+        "Due ore una volta a settimana",
+        "Sessioni brevi quotidiane con ripassi e verifiche",
+        "Solo elenchi di parole"
+      ],
+      "corretta": 1,
+      "perche": "Quindici minuti ogni giorno, con frasi reali e ripassi, battono le maratone settimanali."
+    },
+    {
+      "q": "Qual è la regola d'oro per i ragazzi che studiano con l'AI?",
+      "opzioni": [
+        "L'AI svolge, il ragazzo copia bene",
+        "L'AI spiega e interroga, i compiti li fa il ragazzo",
+        "L'AI non va mai usata per studiare"
+      ],
+      "corretta": 1,
+      "perche": "Spiegare e interrogare sì, svolgere al posto loro no: e tutto si riscrive con parole proprie."
+    }
+  ]
+},
+{
+  "id": "ai-immagini-foto",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "Creare immagini con l'AI: idee, locandine e foto ritoccate",
+  "livello": "Base",
+  "descrizione": "Generare immagini da una descrizione, migliorare le proprie foto e preparare grafiche semplici per social e vetrine. Con le regole oneste del mestiere: dichiarare quando un'immagine è generata, non usare volti di persone reali senza consenso e non spacciare per vere foto che non lo sono.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-immagini-foto/lezione-1.mp4", "pdf": "pdf-lezioni/ai-immagini-foto/lezione-1.pdf", "t": "Descrivere un'immagine a parole: il prompt visivo",
+      "testo": "<p>Per creare un'immagine con l'AI devi descriverla come la descriveresti a un disegnatore che non vede la scena: soggetto, ambientazione, luce, stile e formato. Più la descrizione è concreta, più il risultato somiglia a ciò che hai in mente; le prime prove servono a imparare il linguaggio giusto.</p><p>Per procedere, segui questi passi:</p><ol><li>Inizia dal soggetto: chi o cosa deve stare al centro dell'immagine.</li><li>Aggiungi ambientazione e momento: dove, quando, con che luce.</li><li>Indica lo stile: fotografia realistica, illustrazione, disegno, acquerello.</li><li>Precisa il formato: orizzontale per il computer, verticale per le storie social.</li><li>Genera, guarda il risultato e correggi un elemento alla volta.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>La titolare di un negozio di dolci descrive «torta al limone su tavolo di legno chiaro, luce del mattino da una finestra, fotografia realistica, formato orizzontale» e ottiene in tre tentativi l'immagine giusta per la locandina della domenica.</p></div><p><strong>Errori da evitare:</strong> descrizioni di tre parole aspettandosi miracoli, chiedere dieci cambiamenti insieme senza capire cosa funziona, usare nomi di artisti viventi come «stile».</p><p>Un consiglio in più: Salva le descrizioni che hanno funzionato: sono le tue ricette visive. Cambiando un solo ingrediente alla volta impari cosa produce ogni parola.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Soggetto, ambientazione, luce, stile, formato: la descrizione completa.</li><li>Si corregge un elemento alla volta.</li><li>Le descrizioni riuscite si conservano come ricette.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-immagini-foto/lezione-2.mp4", "pdf": "pdf-lezioni/ai-immagini-foto/lezione-2.pdf", "t": "Locandine e grafiche semplici per l'attività",
+      "testo": "<p>Per una locandina servono immagine d'impatto e testo leggibile: l'AI genera bene la prima, il secondo va aggiunto con un'app di grafica semplice, dove controlli tu parole e prezzi. Il flusso giusto separa le due fasi e ti lascia il controllo totale su ciò che è scritto.</p><p>Per procedere, segui questi passi:</p><ol><li>Decidi prima il testo completo della locandina: titolo, informazioni, invito.</li><li>Genera con l'AI solo l'immagine di sfondo o il soggetto, senza testo dentro.</li><li>Apri un'app di grafica semplice e aggiungi il testo con caratteri grandi e pochi colori.</li><li>Controlla leggibilità da lontano: titolo leggibile a tre metri, dettagli a un metro.</li><li>Esporta nel formato del canale: stampa, post quadrato, storia verticale.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un fruttivendolo crea lo sfondo con l'AI — cassetta di arance al sole del mattino — e aggiunge con l'app il testo «Arance di stagione, 2,50 al chilo». Locandina pronta in quindici minuti, senza fotografo e senza grafici.</p></div><p><strong>Errori da evitare:</strong> far scrivere prezzi e date all'AI dentro l'immagine (li sbaglia spesso), usare testi minuscoli illeggibili, mettere troppe informazioni in una sola locandina.</p><p>Un consiglio in più: Regola delle tre informazioni: una locandina comunica al massimo tre cose. Tutto il resto va in un secondo materiale o detto a voce in negozio.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Immagine dall'AI, testo tuo con l'app di grafica.</li><li>Mai prezzi e date generati dentro l'immagine.</li><li>Tre informazioni al massimo per locandina.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-immagini-foto/lezione-3.mp4", "pdf": "pdf-lezioni/ai-immagini-foto/lezione-3.pdf", "t": "Migliorare le proprie foto con l'aiuto dell'AI",
+      "testo": "<p>Molte app di foto includono funzioni AI oneste e utilissime: schiarire una foto buia, raddrizzare, tagliare bene, togliere un elemento di disturbo sullo sfondo. Sono ritocchi che migliorano la foto senza falsarla: il prodotto e il luogo restano quelli veri, e questo per un'attività è un confine da non superare.</p><p>Per procedere, segui questi passi:</p><ol><li>Parti sempre dalla foto migliore che hai: luce naturale, soggetto a fuoco.</li><li>Usa la correzione automatica come base, poi regola a mano luce e colori con misura.</li><li>Ritaglia per dare importanza al soggetto, togliendo bordi inutili.</li><li>Usa la rimozione elementi solo per disturbi sullo sfondo, mai per cambiare il prodotto.</li><li>Confronta prima e dopo: se sembra un altro prodotto, hai esagerato.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una proprietaria di B&B sistema le foto delle camere: luce corretta, letti raddrizzati inquadrando meglio, un cestino rimosso dall'angolo. Le foto restano oneste — gli ospiti trovano esattamente ciò che hanno visto — ma molto più invitanti.</p></div><p><strong>Errori da evitare:</strong> filtrare le foto fino a renderle finte, allargare stanze e modificare prodotti con l'AI, ritoccare le foto delle recensioni dei clienti.</p><p>Un consiglio in più: Per le attività vale una regola semplice: il cliente che entra deve riconoscere ciò che ha visto in foto. Se non lo riconosce, il ritocco era una bugia.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ritocco sì, falsificazione no: il prodotto resta quello vero.</li><li>Luce, taglio e pulizia dello sfondo sono i ritocchi onesti.</li><li>Il test finale: il cliente riconosce ciò che ha visto in foto?</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-immagini-foto/lezione-4.mp4", "pdf": "pdf-lezioni/ai-immagini-foto/lezione-4.pdf", "t": "Immagini generate e persone: consenso e buon senso",
+      "testo": "<p>L'AI può generare volti di persone che non esistono e modificare foto di persone vere. Qui servono regole chiare: mai creare immagini di persone reali senza il loro consenso, mai usare volti generati per fingere clienti o testimonianze, e attenzione speciale alle foto dei minori, che non si trasformano né si diffondono con leggerezza.</p><p>Per procedere, segui questi passi:</p><ol><li>Usa volti generati solo per illustrazioni generiche, mai come «clienti» o «testimoni».</li><li>Non modificare foto di persone vere senza il loro permesso esplicito.</li><li>Evita del tutto di generare o ritoccare immagini di minori per pubblicazioni.</li><li>Se un'immagine generata mostra persone, valuta se dichiararlo nella didascalia.</li><li>Davanti a un dubbio, scegli la soluzione che rispetta di più le persone coinvolte.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un'associazione vuole la foto di «una volontaria sorridente» per un volantino. Invece di generarla con un volto inventato spacciato per reale, usa una foto vera di una volontaria consenziente: più onesto e, alla fine, più credibile.</p></div><p><strong>Errori da evitare:</strong> creare recensioni finte con volti generati, mettere la faccia di una persona vera su altri corpi o contesti, pubblicare immagini generate di minori.</p><p>Un consiglio in più: Domanda di controllo prima di pubblicare: «Se la persona in questa immagine esistesse e la vedesse, sarebbe d'accordo?» Se la risposta non è un sì chiaro, non pubblicare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Volti generati mai spacciati per clienti o testimoni veri.</li><li>Foto di persone reali: solo con consenso.</li><li>Minori: massima cautela, niente trasformazioni per pubblicazioni.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-immagini-foto/lezione-5.mp4", "pdf": "pdf-lezioni/ai-immagini-foto/lezione-5.pdf", "t": "Dichiarare le immagini generate: onestà che paga",
+      "testo": "<p>Dire «immagine creata con l'intelligenza artificiale» quando è così non indebolisce un contenuto: lo rende onesto e spesso suscita curiosità. L'inganno invece — spacciare per fotografato ciò che è generato, specie per prodotti, cibi e luoghi — distrugge la fiducia appena viene scoperto, e viene quasi sempre scoperto.</p><p>Per procedere, segui questi passi:</p><ol><li>Dichiara le immagini generate quando mostrano soggetti che sembrano foto reali.</li><li>Usa una formula breve e chiara nella didascalia o sulla locandina.</li><li>Per i prodotti in vendita, usa solo foto vere dei prodotti veri.</li><li>Per sfondi e illustrazioni decorative, la dichiarazione può essere discreta ma presente.</li><li>Rispondi con semplicità se qualcuno chiede: la trasparenza chiude ogni polemica.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un piccolo hotel dichiara nelle storie che l'immagine del «tramonto ideale» è un'illustrazione AI, mentre le foto delle camere sono tutte reali. Nei commenti, gli ospiti apprezzano la chiarezza e chiedono come distinguere le due cose: fiducia guadagnata.</p></div><p><strong>Errori da evitare:</strong> nascondere la natura generata di immagini che sembrano foto, usare cibi generati per mostrare i propri piatti, negare anche davanti all'evidenza.</p><p>Un consiglio in più: Pensa alla dichiarazione come a un'etichetta di qualità: chi la mette non ha nulla da nascondere, e i clienti lo capiscono al volo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Immagine generata che sembra foto: si dichiara.</li><li>Prodotti, piatti e luoghi in vendita: solo foto vere.</li><li>L'onestà sulle immagini costruisce fiducia duratura.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-immagini-foto/lezione-6.mp4", "pdf": "pdf-lezioni/ai-immagini-foto/lezione-6.pdf", "t": "Organizzare le immagini: cartelle, nomi e copie di sicurezza",
+      "testo": "<p>Chi crea molte immagini le perde in fretta nel caos del telefono. Un sistema semplice — cartelle per argomento, nomi con data e soggetto, una copia di sicurezza — fa la differenza tra un archivio utile e mille immagini introvabili. L'AI può anche aiutare a descrivere e catalogare le immagini vecchie.</p><p>Per procedere, segui questi passi:</p><ol><li>Crea poche cartelle chiare: Attività, Famiglia, Locandine, Da pubblicare.</li><li>Rinomina le immagini importanti con data e soggetto: 2026-12-vetrina-natale.</li><li>Sposta le immagini generate in una sottocartella «AI» per riconoscerle sempre.</li><li>Fai una copia dell'archivio su un secondo supporto almeno una volta al mese.</li><li>Cancella senza pietà le prove riuscite male: l'archivio snello si consulta volentieri.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una fiorista ritrova in pochi secondi la foto della composizione dell'anno prima perché l'aveva rinominata e archiviata nella cartella giusta: il cliente la riordina identica e lei non deve reinventare nulla.</p></div><p><strong>Errori da evitare:</strong> lasciare tutto nel rullino senza nomi né cartelle, tenere solo la copia sul telefono, mescolare immagini generate e foto vere senza distinzione.</p><p>Un consiglio in più: La sottocartella «AI» è un piccolo gesto con un grande valore: tra un anno, saprai sempre quali immagini sono generate e quali sono foto vere.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Poche cartelle, nomi con data e soggetto.</li><li>Immagini generate separate e riconoscibili per sempre.</li><li>Copia di sicurezza mensile su un secondo supporto.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Quali elementi compongono una buona descrizione per generare un'immagine?",
+      "opzioni": [
+        "Solo il soggetto",
+        "Soggetto, ambientazione, luce, stile e formato",
+        "Il nome del programma da usare"
+      ],
+      "corretta": 1,
+      "perche": "Al «disegnatore» AI serve la scena completa: cosa, dove, luce, stile e formato."
+    },
+    {
+      "q": "Come si migliora un'immagine generata che non convince?",
+      "opzioni": [
+        "Cambiando dieci cose insieme",
+        "Correggendo un elemento alla volta",
+        "Ricomprando un altro servizio"
+      ],
+      "corretta": 1,
+      "perche": "Un cambiamento alla volta insegna cosa produce ogni parola della descrizione."
+    },
+    {
+      "q": "In una locandina, chi deve scrivere prezzi e testi?",
+      "opzioni": [
+        "L'AI dentro l'immagine",
+        "Tu, con un'app di grafica, sopra l'immagine generata",
+        "Non servono testi"
+      ],
+      "corretta": 1,
+      "perche": "L'AI sbaglia spesso lettere e numeri nelle immagini: il testo lo aggiungi e controlli tu."
+    },
+    {
+      "q": "Quante informazioni deve comunicare una locandina?",
+      "opzioni": [
+        "Il più possibile",
+        "Al massimo tre",
+        "Solo una parola"
+      ],
+      "corretta": 1,
+      "perche": "Tre informazioni chiare si ricordano; dieci si ignorano tutte."
+    },
+    {
+      "q": "Quale ritocco fotografico è onesto per un'attività?",
+      "opzioni": [
+        "Allargare le stanze con l'AI",
+        "Correggere luce e tagliare i bordi inutili",
+        "Cambiare il colore del prodotto"
+      ],
+      "corretta": 1,
+      "perche": "Luce e taglio migliorano; modificare prodotto o luoghi è falsificazione."
+    },
+    {
+      "q": "Qual è il test di onestà per una foto ritoccata?",
+      "opzioni": [
+        "Se piace ai colleghi",
+        "Se il cliente riconosce ciò che ha visto in foto",
+        "Se sembra professionale"
+      ],
+      "corretta": 1,
+      "perche": "Se chi entra non riconosce ciò che la foto mostrava, il ritocco era una bugia."
+    },
+    {
+      "q": "Si può usare un volto generato come «cliente soddisfatto» in una pubblicità?",
+      "opzioni": [
+        "Sì, tanto non è una persona vera",
+        "No: sarebbe una testimonianza falsa",
+        "Sì, se il volto è simpatico"
+      ],
+      "corretta": 1,
+      "perche": "Un volto inventato spacciato per cliente è una testimonianza falsa, anche se la persona non esiste."
+    },
+    {
+      "q": "Quando va dichiarata un'immagine generata con l'AI?",
+      "opzioni": [
+        "Mai, rovina l'effetto",
+        "Quando sembra una fotografia reale",
+        "Solo se qualcuno lo chiede in tribunale"
+      ],
+      "corretta": 1,
+      "perche": "Se sembra una foto vera, dichiararla è onestà di base verso chi guarda."
+    },
+    {
+      "q": "Per i piatti e i prodotti in vendita, quali immagini usare?",
+      "opzioni": [
+        "Quelle generate, più belle",
+        "Solo foto vere dei prodotti veri",
+        "Immagini prese da altri siti"
+      ],
+      "corretta": 1,
+      "perche": "Ciò che vendi si mostra com'è: foto vere, eventualmente ben ritoccate nella luce."
+    },
+    {
+      "q": "Perché separare le immagini generate in una cartella «AI»?",
+      "opzioni": [
+        "Per nasconderle",
+        "Per riconoscerle sempre, anche a distanza di anni",
+        "Per occupare meno spazio"
+      ],
+      "corretta": 1,
+      "perche": "Tra un anno saprai quali immagini sono generate e quali sono fotografie vere."
+    }
+  ]
+},
+{
+  "id": "ai-voce-trascrizioni",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "Voce, dettatura e trascrizioni con l'AI",
+  "livello": "Base",
+  "descrizione": "Parlare invece di scrivere e trasformare registrazioni in testi: dettatura sul telefono, trascrizione di riunioni e vocali lunghi, riassunti parlati e lettura ad alta voce dei documenti. Per chi ha le mani occupate, gli occhi stanchi o semplicemente poco tempo.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-voce-trascrizioni/lezione-1.mp4", "pdf": "pdf-lezioni/ai-voce-trascrizioni/lezione-1.pdf", "t": "Dettare invece di scrivere: messaggi e testi a voce",
+      "testo": "<p>La dettatura vocale è già nel tuo telefono: tocchi il microfono sulla tastiera e parli, il testo si scrive da solo. Con frasi brevi, punteggiatura dettata e una rilettura finale, si scrivono messaggi lunghi in un terzo del tempo, anche con le mani sporche o impegnate.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri la tastiera nel campo di testo e tocca l'icona del microfono.</li><li>Parla a ritmo normale, in ambiente il più possibile silenzioso.</li><li>Detta la punteggiatura: «virgola», «punto», «a capo», «punto interrogativo».</li><li>Detta una o due frasi per volta, facendo piccole pause.</li><li>Rileggi sempre prima di inviare e correggi a mano nomi e numeri.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un idraulico detta dal furgone il preventivo parlato al cliente: materiali, tempi e prezzo totale in un messaggio ordinato, scritto in due minuti senza togliersi i guanti da lavoro dalle mani sporche.</p></div><p><strong>Errori da evitare:</strong> inviare senza rileggere, dettare in mezzo al rumore di un cantiere, dettare dati sensibili in luoghi pieni di gente.</p><p>Un consiglio in più: Per i messaggi importanti detta in due tempi: prima tutto il contenuto, poi una seconda dettatura solo per le correzioni, invece di toccare ogni parola.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Microfono sulla tastiera: la dettatura è già nel telefono.</li><li>Punteggiatura dettata e frasi brevi riducono gli errori.</li><li>Rilettura obbligatoria per nomi e numeri.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-voce-trascrizioni/lezione-2.mp4", "pdf": "pdf-lezioni/ai-voce-trascrizioni/lezione-2.pdf", "t": "Trascrivere registrazioni e vocali lunghi",
+      "testo": "<p>Le app di trascrizione trasformano audio in testo: riunioni, lezioni, interviste e anche quei vocali di dieci minuti che nessuno ha tempo di riascoltare. Il testo trascritto si può riassumere, cercare e archiviare: un'ora di parlato diventa una pagina da leggere in tre minuti.</p><p>Per procedere, segui questi passi:</p><ol><li>Registra con il telefono vicino a chi parla e in ambiente poco rumoroso.</li><li>Carica l'audio in un'app o servizio di trascrizione e attendi il testo.</li><li>Correggi i nomi propri e i termini tecnici, i punti deboli di ogni trascrizione.</li><li>Chiedi all'AI un riassunto del testo con decisioni e punti aperti evidenziati.</li><li>Archivia testo e audio insieme, con data e argomento nel nome del file.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il segretario di un'associazione trascrive l'assemblea di due ore e ne ricava verbale e riassunto in un pomeriggio: prima gli servivano tre sere di riascolto e scrittura.</p></div><p><strong>Errori da evitare:</strong> trascrivere registrazioni fatte senza che i presenti lo sapessero, fidarsi della trascrizione per citazioni testuali senza riascoltare, lasciare audio di altri in servizi sconosciuti.</p><p>Un consiglio in più: Prima di registrare qualsiasi riunione, avvisa e chiedi accordo ai presenti: è correttezza e, in molti casi, un dovere. La trascrizione migliore è quella che nessuno contesta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Audio vicino e ambiente silenzioso: trascrizioni migliori.</li><li>Nomi e termini tecnici si correggono a mano.</li><li>Si registra solo avvisando i presenti.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-voce-trascrizioni/lezione-3.mp4", "pdf": "pdf-lezioni/ai-voce-trascrizioni/lezione-3.pdf", "t": "Riassunti parlati: farti leggere documenti e notizie",
+      "testo": "<p>Quando gli occhi sono stanchi o stai guidando, i documenti possono arrivare alle orecchie: molte app leggono ad alta voce testi e articoli, e l'assistente può preparare versioni brevi pensate per l'ascolto, con frasi corte e niente tabelle. È il modo per usare i tempi morti senza affaticare la vista.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli testi adatti all'ascolto: articoli, lettere, riassunti senza tabelle complesse.</li><li>Se il testo è tecnico, fatti preparare dall'AI una versione parlata, con frasi brevi.</li><li>Usa la lettura automatica del telefono o dell'app che preferisci.</li><li>Ascolta a velocità normale: la fretta fa perdere i passaggi importanti.</li><li>Per i documenti che contano, l'ascolto prepara ma non sostituisce la lettura dei punti chiave.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un rappresentante usa i viaggi tra un cliente e l'altro per ascoltare i riassunti parlati delle circolari aziendali: arriva agli appuntamenti già informato, senza aver sottratto tempo alla scrivania.</p></div><p><strong>Errori da evitare:</strong> ascoltare documenti importanti solo a voce e firmarli senza leggerli, usare l'ascolto in cuffia in situazioni dove serve attenzione all'ambiente, confondere la versione parlata semplificata con il testo ufficiale.</p><p>Un consiglio in più: La versione parlata è una mappa, il documento è il territorio: ascolta per orientarti, leggi per decidere.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Frasi brevi e niente tabelle: così un testo si ascolta bene.</li><li>L'ascolto usa i tempi morti senza affaticare gli occhi.</li><li>Per decidere serve la lettura dei punti chiave originali.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-voce-trascrizioni/lezione-4.mp4", "pdf": "pdf-lezioni/ai-voce-trascrizioni/lezione-4.pdf", "t": "Vocali lunghi: trasformarli in testi utili",
+      "testo": "<p>I messaggi vocali lunghi sono comodi per chi li manda e pesanti per chi li riceve. Con trascrizione e riassunto, un vocale di otto minuti diventa cinque righe con le richieste in elenco. Vale per il lavoro — clienti e colleghi — e per la famiglia, dove i vocali sono spesso tesori da conservare.</p><p>Per procedere, segui questi passi:</p><ol><li>Salva il vocale importante prima che si perda nella conversazione.</li><li>Trascrivilo con un'app di trascrizione o la funzione integrata del telefono, se presente.</li><li>Chiedi all'AI di estrarre: richieste, date, decisioni, in un elenco breve.</li><li>Rispondi per punti, citando l'elenco: chi ha mandato il vocale si sente ascoltato davvero.</li><li>Per i vocali di famiglia significativi, archivia audio e testo insieme, con data e nome.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una figlia che vive lontano trascrive i vocali della madre con le ricette di famiglia e li archivia con le date: nasce, vocale dopo vocale, il ricettario scritto della nonna, con la sua voce conservata accanto.</p></div><p><strong>Errori da evitare:</strong> ignorare i vocali lunghi dei clienti perché «non ho tempo», trascrivere e diffondere vocali privati di altri, fidarsi del riassunto per importi e date senza riascoltare quel passaggio.</p><p>Un consiglio in più: Importi, date e indirizzi citati in un vocale si verificano riascoltando i dieci secondi esatti: la trascrizione aiuta, l'orecchio conferma.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Trascrizione più elenco: il vocale lungo diventa gestibile.</li><li>Rispondere per punti fa sentire ascoltato chi ha parlato.</li><li>Date e importi si confermano riascoltando il passaggio.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-voce-trascrizioni/lezione-5.mp4", "pdf": "pdf-lezioni/ai-voce-trascrizioni/lezione-5.pdf", "t": "Interviste e storie di famiglia: registrare e trascrivere i ricordi",
+      "testo": "<p>Le storie dei nonni e dei genitori sono un patrimonio che sparisce con loro. Con un telefono, un elenco di domande preparato con l'AI e la trascrizione automatica, puoi raccoglierle in pomeriggi tranquilli e trasformarle in un libretto di famiglia, con la voce originale conservata per sempre.</p><p>Per procedere, segui questi passi:</p><ol><li>Prepara con l'AI dieci domande dolci: infanzia, lavoro, paese, feste, ricette, persone care.</li><li>Siediti in un luogo tranquillo, telefono al centro del tavolo, e avvisa che registrerai.</li><li>Lascia parlare senza interrompere: le digressioni sono spesso i ricordi migliori.</li><li>Trascrivi la registrazione e correggi nomi di persone e luoghi con l'aiuto di chi ha parlato.</li><li>Rileggete insieme la trascrizione: spesso fa nascere nuovi ricordi da registrare.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un nipote registra tre pomeriggi di racconti del nonno sulla vita in campagna e ne ricava un libretto trascritto, regalato a tutta la famiglia a Natale: il nonno, riascoltandosi, aggiunge storie che non aveva mai raccontato.</p></div><p><strong>Errori da evitare:</strong> interrompere di continuo per correggere, registrare di nascosto «per non metterlo in imbarazzo», rimandare per anni aspettando l'occasione perfetta.</p><p>Un consiglio in più: Non aspettare l'attrezzatura giusta: il telefono che hai in tasca basta. L'occasione perfetta è un pomeriggio qualsiasi, prima che i ricordi si perdano.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Domande preparate, registrazione dichiarata, ascolto paziente.</li><li>La trascrizione si corregge insieme a chi ha raccontato.</li><li>Voce originale e testo scritto: il doppio tesoro di famiglia.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-voce-trascrizioni/lezione-6.mp4", "pdf": "pdf-lezioni/ai-voce-trascrizioni/lezione-6.pdf", "t": "Voce sintetica e clonazione della voce: opportunità e rischi",
+      "testo": "<p>Oggi un programma può leggere qualsiasi testo con voce umana e persino imitare la voce di una persona da pochi secondi di registrazione. È utile per chi ha difficoltà a parlare o a leggere, ma è anche lo strumento di una truffa nota: la falsa telefonata del familiare in difficoltà. Conoscere la tecnologia è la prima difesa.</p><p>Per procedere, segui questi passi:</p><ol><li>Riconosci gli usi buoni: lettura per ipovedenti, voci per video e lezioni, messaggi per chi non può parlare.</li><li>Stabilisci in famiglia una parola di sicurezza per le richieste urgenti di denaro al telefono.</li><li>Davanti a una chiamata di emergenza con voce familiare, chiudi e richiama tu il numero vero.</li><li>Non pubblicare lunghe registrazioni della tua voce in contesti dove chiunque possa usarle.</li><li>Spiega la truffa della voce clonata a genitori e nonni: la consapevolezza li protegge.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una famiglia concorda la parola di sicurezza dopo aver sentito al telegiornale della truffa della voce clonata. Mesi dopo, una chiamata strana arriva alla nonna: manca la parola, la nonna chiude e richiama la figlia. Truffa sventata in un minuto.</p></div><p><strong>Errori da evitare:</strong> inviare denaro sulla base di una sola chiamata emotiva, pensare «a noi non capita», condividere audio lunghi dei familiari in gruppi pubblici.</p><p>Un consiglio in più: La parola di sicurezza familiare è piccola e potentissima: sceglietela oggi, ditela solo a voce in famiglia, non scrivetela in chat.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>La voce si può imitare: la tecnologia va conosciuta.</li><li>Parola di sicurezza familiare contro le false emergenze.</li><li>Emergenza al telefono? Chiudi e richiama tu il numero vero.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Cosa rende più accurata una dettatura vocale?",
+      "opzioni": [
+        "Parlare velocissimo",
+        "Frasi brevi, punteggiatura dettata e ambiente silenzioso",
+        "Urlare al microfono"
+      ],
+      "corretta": 1,
+      "perche": "Ritmo normale, ambiente quieto e punteggiatura detta a voce: errori dimezzati."
+    },
+    {
+      "q": "Cosa va sempre riletto e corretto dopo una dettatura?",
+      "opzioni": [
+        "Le parole più lunghe",
+        "Nomi propri e numeri",
+        "Le vocali accentate"
+      ],
+      "corretta": 1,
+      "perche": "Nomi e numeri sono i punti deboli di ogni trascrizione automatica."
+    },
+    {
+      "q": "Qual è la prima regola prima di registrare una riunione?",
+      "opzioni": [
+        "Comprare un microfono professionale",
+        "Avvisare i presenti e avere il loro accordo",
+        "Registrare di nascosto per non disturbare"
+      ],
+      "corretta": 1,
+      "perche": "Registrare senza avvisare è scorretto: la correttezza viene prima della comodità."
+    },
+    {
+      "q": "A cosa serve trascrivere una registrazione lunga?",
+      "opzioni": [
+        "A cancellare l'audio",
+        "A poter riassumere, cercare e archiviare il contenuto",
+        "A renderla più lunga"
+      ],
+      "corretta": 1,
+      "perche": "Il testo si riassume, si cerca e si conserva: un'ora di parlato diventa minuti di lettura."
+    },
+    {
+      "q": "Per i documenti importanti, l'ascolto con voce sintetica...",
+      "opzioni": [
+        "Sostituisce del tutto la lettura",
+        "Orienta, ma le decisioni richiedono la lettura dei punti chiave",
+        "È vietato"
+      ],
+      "corretta": 1,
+      "perche": "La versione parlata è una mappa: per decidere si leggono i passaggi originali."
+    },
+    {
+      "q": "Come si rende utile un vocale di otto minuti?",
+      "opzioni": [
+        "Ascoltandolo dieci volte",
+        "Trascrivendolo ed estraendo richieste, date e decisioni in elenco",
+        "Inoltrandolo a tutti"
+      ],
+      "corretta": 1,
+      "perche": "Trascrizione ed elenco trasformano il vocale in uno strumento di lavoro."
+    },
+    {
+      "q": "Per raccogliere le storie di famiglia, cosa è essenziale?",
+      "opzioni": [
+        "Un'attrezzatura da studio",
+        "Domande preparate, registrazione dichiarata e ascolto paziente",
+        "Interrompere spesso per correggere"
+      ],
+      "corretta": 1,
+      "perche": "Telefono, domande dolci e tempo: le digressioni sono spesso i ricordi migliori."
+    },
+    {
+      "q": "Qual è la difesa familiare contro la truffa della voce clonata?",
+      "opzioni": [
+        "Non rispondere mai al telefono",
+        "Una parola di sicurezza conosciuta solo in famiglia",
+        "Cambiare numero ogni mese"
+      ],
+      "corretta": 1,
+      "perche": "Se nella chiamata di emergenza manca la parola di sicurezza, è una truffa: si chiude e si richiama."
+    },
+    {
+      "q": "Davanti a una chiamata di emergenza con la voce di un familiare che chiede denaro, cosa fai?",
+      "opzioni": [
+        "Invii subito il denaro",
+        "Chiudi e richiami tu il numero vero del familiare",
+        "Chiedi di parlare più forte"
+      ],
+      "corretta": 1,
+      "perche": "Chiudere e richiamare il numero salvato è la verifica che smonta la truffa."
+    },
+    {
+      "q": "Perché correggere le trascrizioni insieme a chi ha raccontato?",
+      "opzioni": [
+        "Per accorciarle",
+        "Perché nomi di persone e luoghi vengono spesso trascritti male",
+        "Per cambiare le storie"
+      ],
+      "corretta": 1,
+      "perche": "Chi ha vissuto i fatti riconosce e corregge nomi e luoghi che la macchina sbaglia."
+    }
+  ]
+},
+{
+  "id": "ai-numeri-tabelle",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "Numeri e tabelle con l'AI: conti chiari senza mal di testa",
+  "livello": "Intermedio",
+  "descrizione": "Usare l'assistente per capire conti, preventivi, bollette e tabelle: spiegazioni dei numeri in parole semplici, controlli di coerenza, preparazione di fogli di calcolo e le verifiche indispensabili prima di fidarsi di qualsiasi totale calcolato da una macchina.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-numeri-tabelle/lezione-1.mp4", "pdf": "pdf-lezioni/ai-numeri-tabelle/lezione-1.pdf", "t": "Farsi spiegare i numeri: bollette, preventivi e contratti",
+      "testo": "<p>Dietro ogni documento pieno di cifre c'è una storia semplice: cosa paghi, per cosa, entro quando. L'assistente è bravo a tradurre le voci tecniche in parole comuni e a indicare quali numeri meritano attenzione. I documenti si ripuliscono dai dati sensibili e le decisioni si prendono sui documenti originali, non sulle spiegazioni.</p><p>Per procedere, segui questi passi:</p><ol><li>Prepara il documento ripulito: via nomi, codici fiscali e numeri di conto completi.</li><li>Chiedi la spiegazione voce per voce, in parole semplici, una voce alla volta.</li><li>Fatti indicare le tre voci che pesano di più sul totale.</li><li>Chiedi cosa succede se cambi una condizione: durata, quantità, servizio extra.</li><li>Annota le domande da fare all'azienda e falle prima di firmare o pagare.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un pensionato si fa spiegare la bolletta del gas voce per voce e scopre che una voce «servizi aggiuntivi» mai chiesta pesa 9 euro al mese: una telefonata all'azienda e la voce sparisce dalle bollette successive.</p></div><p><strong>Errori da evitare:</strong> incollare documenti con dati bancari completi, prendere decisioni solo sulla spiegazione dell'AI, confrontare offerte guardando solo il prezzo mensile e mai i costi una tantum.</p><p>Un consiglio in più: La domanda chiave per ogni documento è: «quanto pago in totale in un anno, tutto compreso?» Falla all'AI per orientarti e all'azienda per avere la risposta che conta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni voce si può spiegare in parole semplici: pretendilo.</li><li>Le tre voci più pesanti meritano le tue domande.</li><li>Il confronto vero è sul totale annuo, tutto compreso.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-numeri-tabelle/lezione-2.mp4", "pdf": "pdf-lezioni/ai-numeri-tabelle/lezione-2.pdf", "t": "Controlli di coerenza: quando i conti non tornano",
+      "testo": "<p>L'AI è un ottimo controllore di coerenza: le dai un elenco di voci e un totale e lei verifica somme, percentuali e corrispondenze, segnalando cosa non quadra. Non sostituisce il commercialista, ma trova in pochi secondi gli errori materiali che a occhio sfuggono dopo ore di lavoro.</p><p>Per procedere, segui questi passi:</p><ol><li>Copia i numeri in modo ordinato: una voce per riga, importo sempre nella stessa forma.</li><li>Chiedi la verifica delle somme e delle percentuali, con i passaggi mostrati.</li><li>Fatti segnalare valori fuori scala rispetto agli altri: spesso sono errori di battitura.</li><li>Per ogni anomalia, torna al documento originale e controlla la cifra vera.</li><li>Correggi alla fonte e ripeti il controllo: un giro solo non basta.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>La tesoriera di un'associazione fa controllare all'AI il rendiconto annuale: salta fuori una cifra con uno zero di troppo in una riga secondaria, invisibile nelle letture precedenti. Corretta prima dell'assemblea, senza brutte figure.</p></div><p><strong>Errori da evitare:</strong> chiedere solo «è giusto?» senza mostrare i passaggi, correggere i documenti sulla base delle segnalazioni senza verificare l'originale, dare all'AI dati contabili completi di clienti o soci.</p><p>Un consiglio in più: Chiedi sempre «mostrami i passaggi del calcolo»: un risultato senza passaggi non si può verificare, e ciò che non si verifica non si usa.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Numeri ordinati in ingresso, controlli affidabili in uscita.</li><li>I passaggi del calcolo si pretendono sempre visibili.</li><li>Ogni anomalia si verifica sul documento originale.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-numeri-tabelle/lezione-3.mp4", "pdf": "pdf-lezioni/ai-numeri-tabelle/lezione-3.pdf", "t": "Preparare un foglio di calcolo con l'aiuto dell'AI",
+      "testo": "<p>Non serve essere esperti di Excel o Fogli: descrivi all'assistente cosa vuoi tenere sotto controllo — spese di casa, magazzino, ore di lavoro — e lui propone colonne, formule spiegate in italiano e persino i passaggi per inserirle. Tu impari lo strumento mentre lo costruisci, sul tuo caso vero.</p><p>Per procedere, segui questi passi:</p><ol><li>Descrivi cosa vuoi controllare e con quale frequenza lo aggiornerai.</li><li>Chiedi la proposta delle colonne, spiegate una per una.</li><li>Fatti dare le formule in italiano, con un esempio numerico già svolto.</li><li>Inserisci formule e dati di prova e verifica che i risultati siano quelli attesi.</li><li>Salva il foglio con un nome chiaro e fai subito una copia di sicurezza.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il titolare di una piccola officina costruisce con l'AI un foglio per le ore di lavoro dei due dipendenti: colonne semplici, totali automatici, e a fine mese la busta paga si prepara in metà tempo, con i conteggi già pronti per il consulente.</p></div><p><strong>Errori da evitare:</strong> copiare formule senza capirle né provarle con dati di esempio, mettere dati sensibili dei dipendenti in fogli condivisi con chiunque, non salvare copie e perdere mesi di dati.</p><p>Un consiglio in più: Prova ogni formula con tre numeri facili di cui conosci già il risultato: se il foglio li calcola bene, puoi fidarti anche sui numeri veri.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Descrivi il bisogno, l'AI propone struttura e formule spiegate.</li><li>Ogni formula si prova con esempi di cui sai già il risultato.</li><li>Nome chiaro e copia di sicurezza dal primo giorno.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-numeri-tabelle/lezione-4.mp4", "pdf": "pdf-lezioni/ai-numeri-tabelle/lezione-4.pdf", "t": "Bilancio di famiglia e di bottega: categorie e riepiloghi",
+      "testo": "<p>Capire dove vanno i soldi è il primo passo per governarli. Con l'assistente trasformi elenchi disordinati di spese in categorie sensate e riepiloghi mensili leggibili: non serve precisione da ragioniere, serve una fotografia onesta delle abitudini, ripetuta ogni mese per vedere i cambiamenti.</p><p>Per procedere, segui questi passi:</p><ol><li>Raccogli le spese del mese da estratti e scontrini, ripulite dai dati sensibili.</li><li>Proponi le tue categorie o fattele suggerire: casa, cibo, trasporti, attività, extra.</li><li>Chiedi totali per categoria e la classifica delle cinque spese più grandi.</li><li>Confronta con il mese precedente: cosa è cresciuto, cosa è sparito, perché.</li><li>Scegli una sola voce su cui intervenire il mese dopo: una alla volta si riesce.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una famiglia scopre dal riepilogo che le «piccole spese» di consegne a domicilio valgono come una rata: decidono di limitarle al fine settimana e il risparmio mensile si vede già dal secondo mese.</p></div><p><strong>Errori da evitare:</strong> buttare nel bilancio dati bancari completi, creare venti categorie ingestibili, fissarsi su ogni centesimo perdendo la visione d'insieme.</p><p>Un consiglio in più: Il bilancio utile si guarda in dieci minuti al mese, sempre lo stesso giorno: la regolarità delle fotografie conta più della precisione di una singola foto.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Categorie poche e tue: la fotografia deve essere leggibile.</li><li>Confronto mese su mese: è lì che si impara.</li><li>Un solo intervento alla volta, scelto dalla classifica delle spese.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-numeri-tabelle/lezione-5.mp4", "pdf": "pdf-lezioni/ai-numeri-tabelle/lezione-5.pdf", "t": "Grafici e confronti: vedere i numeri per decidere",
+      "testo": "<p>Un grafico giusto vale più di dieci tabelle: mostra andamenti e differenze al primo sguardo. L'assistente aiuta a scegliere il tipo di grafico adatto e a scrivere le didascalie oneste, quelle che spiegano senza ingannare. Perché un grafico può anche mentire, se le scale sono truccate.</p><p>Per procedere, segui questi passi:</p><ol><li>Decidi cosa vuoi mostrare: un andamento nel tempo o un confronto tra voci.</li><li>Per gli andamenti usa linee o colonne in ordine di tempo; per le parti di un tutto, usa la torta con poche fette.</li><li>Chiedi all'AI titoli e didascalie chiare, con periodo e unità di misura.</li><li>Controlla che gli assi partano da zero, salvo motivi dichiarati.</li><li>Mostra il grafico a una persona estranea: se capisce in dieci secondi, funziona.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negoziante confronta le vendite dei trimestri con un grafico a colonne onesto e capisce che il calo non è generale ma concentrato in due mesi: interviene lì, con un'iniziativa mirata, invece di tagliare tutto.</p></div><p><strong>Errori da evitare:</strong> usare grafici con assi tagliati per esagerare le differenze, confrontare periodi diversi senza dirlo, mettere dieci serie nello stesso grafico illeggibile.</p><p>Un consiglio in più: Titolo del grafico = la conclusione in una frase: «Le vendite calano a febbraio e settembre». Se non sai scrivere il titolo, forse il grafico non ha ancora nulla da dire.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Tipo di grafico secondo il messaggio: andamento o confronto.</li><li>Assi onesti e didascalie con periodo e unità.</li><li>Il titolo del grafico è la sua conclusione.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-numeri-tabelle/lezione-6.mp4", "pdf": "pdf-lezioni/ai-numeri-tabelle/lezione-6.pdf", "t": "I limiti dell'AI con i numeri: verifiche obbligatorie",
+      "testo": "<p>Gli assistenti AI sbagliano i calcoli più spesso di quanto ammettano: inventano risultati, perdono cifre nei calcoli lunghi e confondono le percentuali. La regola professionale è semplice: l'AI spiega, propone e controlla la coerenza; i calcoli che contano si fanno o si verificano con calcolatrice, foglio di calcolo o professionista.</p><p>Per procedere, segui questi passi:</p><ol><li>Usa l'AI per capire e impostare, mai come unica calcolatrice.</li><li>Rifai con la calcolatrice ogni totale che userai in un documento o pagamento.</li><li>Per le percentuali, verifica con un caso semplice: il 10% di 200 deve dare 20.</li><li>Diffida di risultati troppo precisi su dati approssimati in partenza.</li><li>Per fisco, contributi e finanziamenti, la parola finale è del professionista o degli strumenti ufficiali.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un commerciante riceve dall'AI un calcolo sbagliato dello sconto su una fornitura: la verifica con la calcolatrice — trenta secondi — gli evita un errore da diverse centinaia di euro su un ordine stagionale.</p></div><p><strong>Errori da evitare:</strong> copiare totali dell'AI in preventivi e fatture senza verifica, chiedere all'AI calcoli fiscali definitivi, fidarsi di medie e percentuali senza mai rifarle.</p><p>Un consiglio in più: Trenta secondi di calcolatrice sono l'assicurazione più economica che esista: sui numeri che contano, non è tempo perso, è il lavoro vero.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'AI spiega e imposta; la calcolatrice conferma.</li><li>Ogni totale usato in documenti va rifatto a mano o col foglio.</li><li>Fisco e finanziamenti: parola finale a professionisti e strumenti ufficiali.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Qual è la domanda chiave per confrontare offerte e contratti?",
+      "opzioni": [
+        "Qual è la marca migliore?",
+        "Quanto pago in totale in un anno, tutto compreso?",
+        "Quanto pago il primo mese?"
+      ],
+      "corretta": 1,
+      "perche": "Prezzi mensili e costi nascosti si confrontano solo sul totale annuo completo."
+    },
+    {
+      "q": "Prima di dare un documento con numeri all'AI, cosa fai?",
+      "opzioni": [
+        "Lo fotografi soltanto",
+        "Lo ripulisci da dati sensibili come codici fiscali e conti completi",
+        "Lo accorci a metà"
+      ],
+      "corretta": 1,
+      "perche": "Spiegazioni utili non richiedono dati sensibili: si tolgono sempre prima."
+    },
+    {
+      "q": "Cosa devi pretendere quando l'AI fa un calcolo?",
+      "opzioni": [
+        "Solo il risultato finale",
+        "I passaggi del calcolo, visibili e verificabili",
+        "Un risultato con molti decimali"
+      ],
+      "corretta": 1,
+      "perche": "Senza passaggi non puoi verificare: ciò che non si verifica non si usa."
+    },
+    {
+      "q": "A cosa serve il controllo di coerenza dell'AI su un rendiconto?",
+      "opzioni": [
+        "A sostituire il commercialista",
+        "A trovare somme sbagliate e valori fuori scala da verificare sull'originale",
+        "A firmare il documento"
+      ],
+      "corretta": 1,
+      "perche": "L'AI segnala anomalie; la verifica vera avviene sempre sul documento originale."
+    },
+    {
+      "q": "Come si prova una formula suggerita dall'AI per un foglio di calcolo?",
+      "opzioni": [
+        "Usandola subito sui dati veri",
+        "Con tre numeri facili di cui conosci già il risultato",
+        "Chiedendo all'AI se è giusta"
+      ],
+      "corretta": 1,
+      "perche": "Se il foglio calcola bene i casi noti, puoi fidarti anche sui dati veri."
+    },
+    {
+      "q": "Qual è il modo giusto di usare il bilancio mensile costruito con l'AI?",
+      "opzioni": [
+        "Una volta all'anno, in modo perfetto",
+        "Dieci minuti ogni mese, confrontando le categorie nel tempo",
+        "Solo quando i conti non tornano"
+      ],
+      "corretta": 1,
+      "perche": "Fotografie regolari e confrontabili insegnano più di un'analisi perfetta e unica."
+    },
+    {
+      "q": "Nel bilancio, su quante voci conviene intervenire alla volta?",
+      "opzioni": [
+        "Su tutte insieme",
+        "Su una sola, scelta dalla classifica delle spese più grandi",
+        "Su nessuna"
+      ],
+      "corretta": 1,
+      "perche": "Un intervento mirato alla volta si realizza; dieci insieme si abbandonano."
+    },
+    {
+      "q": "Quale grafico mostra meglio un andamento nel tempo?",
+      "opzioni": [
+        "La torta con molte fette",
+        "Linee o colonne in ordine di tempo",
+        "Un grafico senza date"
+      ],
+      "corretta": 1,
+      "perche": "Andamenti nel tempo: linee o colonne ordinate. La torta serve per le parti di un tutto."
+    },
+    {
+      "q": "Cosa rende un grafico disonesto?",
+      "opzioni": [
+        "I colori vivaci",
+        "Assi che non partano da zero per esagerare le differenze, senza dichiararlo",
+        "Il titolo troppo chiaro"
+      ],
+      "corretta": 1,
+      "perche": "Scale truccate fanno sembrare enormi differenze piccole: gli assi onesti partono da zero."
+    },
+    {
+      "q": "Qual è la regola professionale sui calcoli dell'AI?",
+      "opzioni": [
+        "L'AI calcola meglio della calcolatrice",
+        "L'AI spiega e imposta, i calcoli che contano si verificano con calcolatrice o foglio",
+        "I calcoli dell'AI non si possono mai usare"
+      ],
+      "corretta": 1,
+      "perche": "Spiegazione e impostazione dall'AI, conferma con strumenti di calcolo veri."
+    }
+  ]
+},
+{
+  "id": "ai-sicurezza-regole",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "AI sicura: privacy, truffe e regole da conoscere",
+  "livello": "Intermedio",
+  "descrizione": "Usare l'intelligenza artificiale senza regalare dati, cadere nelle nuove truffe o violare diritti degli altri: cosa non scrivere mai in un assistente, come riconoscere contenuti falsi generati, cosa dice in sintesi la legge europea e le regole di casa per tutta la famiglia.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-sicurezza-regole/lezione-1.mp4", "pdf": "pdf-lezioni/ai-sicurezza-regole/lezione-1.pdf", "t": "Cosa non scrivere mai in un assistente AI",
+      "testo": "<p>Ogni cosa scritta in un assistente può essere conservata sui server del servizio: la regola d'oro è non scrivere nulla che non diresti a uno sconosciuto competente ma estraneo. Password, codici, dati bancari, documenti completi e informazioni di altre persone restano fuori, sempre e senza eccezioni.</p><p>Per procedere, segui questi passi:</p><ol><li>Mai password, PIN, codici di accesso o codici ricevuti per SMS.</li><li>Mai numeri completi di carte, conti correnti o documenti di identità.</li><li>Mai dati di altre persone: clienti, pazienti, colleghi, familiari.</li><li>Per i documenti tuoi, ripulisci nomi e codici prima di incollare i testi.</li><li>Se hai già incollato qualcosa di sensibile, cancellalo dalla conversazione e cambia le credenziali coinvolte.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un impiegato sta per incollare nell'AI l'elenco clienti per farsi aiutare con una circolare. Si ferma, sostituisce i nomi con «Cliente 1, Cliente 2» e ottiene lo stesso aiuto senza esporre nessuno: la circolare finale la personalizza nel suo gestionale.</p></div><p><strong>Errori da evitare:</strong> pensare «tanto è solo un programma», incollare contratti completi di clienti per risparmiare due minuti, usare assistenti sconosciuti trovati tramite pubblicità con documenti delicati.</p><p>Un consiglio in più: Usa servizi noti e raggiunti dai siti ufficiali: gran parte dei rischi nasce da imitazioni e app farlocche che raccolgono ciò che scrivi.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Nella chat dell'AI non entra nulla che non diresti a un estraneo.</li><li>Password, codici e dati bancari: mai, senza eccezioni.</li><li>I dati degli altri si proteggono come i propri.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-sicurezza-regole/lezione-2.mp4", "pdf": "pdf-lezioni/ai-sicurezza-regole/lezione-2.pdf", "t": "Truffe con l'AI: voce clonata, video falsi e messaggi perfetti",
+      "testo": "<p>L'AI ha reso le truffe più credibili: messaggi senza errori di grammatica, voci clonate di familiari, video di personaggi famosi che «consigliano» investimenti. Le difese restano quelle di sempre, rafforzate: verifica fuori dal canale, parola di sicurezza in famiglia e mai denaro in fretta.</p><p>Per procedere, segui questi passi:</p><ol><li>Diffida di messaggi urgenti che chiedono denaro, codici o clic immediati.</li><li>Per le voci di familiari in emergenza, applica la parola di sicurezza e richiama il numero vero.</li><li>Video di famosi che promettono guadagni: sono falsi, sempre, senza eccezioni da cercare.</li><li>Verifica le richieste di pagamento sui canali ufficiali dell'azienda o dell'ente.</li><li>Racconta le truffe che incontri a familiari e amici: la conoscenza condivisa protegge tutti.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A un pensionato arriva un messaggio impeccabile della «sua banca» che chiede di confermare un pagamento cliccando un link. Lui entra invece dall'app ufficiale: nessun avviso, nessun pagamento. Il messaggio perfetto era la truffa.</p></div><p><strong>Errori da evitare:</strong> pensare che i messaggi truffa si riconoscano dagli errori di italiano (non più), cliccare per «vedere cosa succede», vergognarsi di chiedere conferma a qualcuno.</p><p>Un consiglio in più: La grammatica perfetta non è più una prova di autenticità: le prove vere sono il canale ufficiale e la verifica indipendente.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Messaggi perfetti possono essere truffe perfette: verifica il canale.</li><li>Voci clonate: parola di sicurezza e richiamata al numero vero.</li><li>Guadagni promessi da video di famosi: falsi sempre.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-sicurezza-regole/lezione-3.mp4", "pdf": "pdf-lezioni/ai-sicurezza-regole/lezione-3.pdf", "t": "Diritti degli altri: testi, immagini e musiche create con l'AI",
+      "testo": "<p>Ciò che generi con l'AI può assomigliare a opere di altri, usare marchi o ritrarre persone: per uso personale il rischio è basso, ma per pubblicare e vendere servono cautele. Niente testi copiati da libri o corsi altrui, niente loghi e personaggi famosi nelle tue grafiche commerciali, niente volti di persone reali senza consenso.</p><p>Per procedere, segui questi passi:</p><ol><li>Per i contenuti commerciali, parti da descrizioni tue e controlla il risultato.</li><li>Non chiedere all'AI di imitare lo stile di un autore o artista vivente per prodotti in vendita.</li><li>Non usare marchi, loghi e personaggi noti nelle immagini per la tua attività.</li><li>Dichiara la natura generata dove può trarre in inganno, specie foto realistiche.</li><li>Per usi commerciali importanti, un parere legale preventivo costa meno di una contestazione.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una piccola casa editrice amatoriale usa l'AI per le bozze delle copertine ma le fa ridisegnare da un'illustratrice per i libri in vendita: velocità in preparazione, diritti puliti in pubblicazione.</p></div><p><strong>Errori da evitare:</strong> vendere magliette con personaggi famosi generati dall'AI, pubblicare testi dell'AI spacciandoli per scritti rari o antichi, copiare con l'AI i materiali di corsi a pagamento altrui.</p><p>Un consiglio in più: Regola pratica: più un contenuto si avvicina al guadagno e alla pubblicazione, più deve essere originale, controllato e — se serve — validato da un professionista.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Uso personale e uso commerciale hanno rischi diversi.</li><li>Marchi, personaggi e volti altrui restano fuori dai tuoi prodotti.</li><li>L'AI accelera le bozze; la pubblicazione richiede originalità vera.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-sicurezza-regole/lezione-4.mp4", "pdf": "pdf-lezioni/ai-sicurezza-regole/lezione-4.pdf", "t": "La legge europea sull'AI in parole semplici",
+      "testo": "<p>L'Unione Europea ha approvato la prima legge completa sull'intelligenza artificiale (AI Act): classifica i sistemi per rischio, vieta gli usi più pericolosi — come la manipolazione ingannevole — e chiede trasparenza sui contenuti generati. Per l'utente comune conta soprattutto questo: hai diritto di sapere quando stai parlando con una macchina e quando un contenuto è generato.</p><p>Per procedere, segui questi passi:</p><ol><li>Ricorda la logica: più un uso è rischioso per le persone, più regole lo stringono.</li><li>I contenuti generati che imitano la realtà devono poter essere riconosciuti come tali.</li><li>Le aziende devono dichiarare quando un servizio usa l'AI per parlare con i clienti.</li><li>Per il tuo lavoro quotidiano, le regole pratiche restano: trasparenza, consenso, verifica.</li><li>Per obblighi precisi sulla tua attività, la fonte sono le pagine ufficiali UE e il tuo consulente.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un centro estetico aggiunge sul sito la frase «Risponde la nostra assistente virtuale» accanto alla chat automatica: piccola trasparenza che la legge apprezza e che i clienti, intervistati, dicono di preferire.</p></div><p><strong>Errori da evitare:</strong> citare la legge a memoria per fare bella figura in una trattativa, pensare che la legge vieti di usare l'AI in generale, ignorare del tutto gli obblighi di trasparenza nei propri servizi ai clienti.</p><p>Un consiglio in più: La sintesi da tenere a mente è una sola: l'Europa non vieta l'AI, vieta l'inganno con l'AI. Se non inganni nessuno, sei già dalla parte giusta della legge.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'AI Act classifica gli usi per rischio e vieta i più pericolosi.</li><li>Trasparenza: contenuti generati e assistenti automatici si dichiarano.</li><li>Non vieta l'AI: vieta l'inganno con l'AI.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-sicurezza-regole/lezione-5.mp4", "pdf": "pdf-lezioni/ai-sicurezza-regole/lezione-5.pdf", "t": "Account e impostazioni: proteggere il tuo assistente",
+      "testo": "<p>L'account dell'assistente contiene le tue conversazioni, con idee, documenti e abitudini: va protetto come l'email. Password unica, verifica in due passaggi dove disponibile, controllo dei dispositivi collegati e una pulizia periodica delle conversazioni vecchie sono le quattro abitudini che tengono al sicuro il tuo spazio AI.</p><p>Per procedere, segui questi passi:</p><ol><li>Usa una password unica e lunga anche per l'assistente AI.</li><li>Attiva la verifica in due passaggi se il servizio la offre.</li><li>Controlla ogni tanto l'elenco dei dispositivi e delle sessioni attive.</li><li>Cancella le conversazioni con contenuti sensibili dopo averne salvato ciò che serve.</li><li>Esci dall'account quando usi computer di altri o condivisi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un libero professionista scopre, controllando le sessioni, un accesso vecchio dal computer di un ex collaboratore: lo chiude e cambia password in cinque minuti, prima che diventasse un problema.</p></div><p><strong>Errori da evitare:</strong> usare la stessa password dell'email, lasciare l'account aperto su computer condivisi, non controllare mai le sessioni attive.</p><p>Un consiglio in più: Metti in agenda un «controllo account» trimestrale per email e assistente AI: dieci minuti, quattro verifiche, un anno di sonni tranquilli.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'account AI contiene la tua storia: proteggilo come l'email.</li><li>Password unica e verifica in due passaggi dove possibile.</li><li>Sessioni attive e conversazioni vecchie: controllo periodico.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-sicurezza-regole/lezione-6.mp4", "pdf": "pdf-lezioni/ai-sicurezza-regole/lezione-6.pdf", "t": "Regole di casa per l'AI: famiglia e attività",
+      "testo": "<p>Le buone regole funzionano quando sono poche, scritte e condivise. In famiglia e nelle piccole attività bastano cinque regole decise insieme: cosa non si scrive, quando si verifica, come si dichiara, chi può usare l'account e cosa fare davanti a un sospetto. Scriverle trasforma le buone intenzioni in abitudini.</p><p>Per procedere, segui questi passi:</p><ol><li>Scrivete le vostre cinque regole in linguaggio semplice, su un unico foglio.</li><li>Includete sempre: dati vietati, verifica delle urgenze, parola di sicurezza.</li><li>Decidete chi usa l'account dell'attività e con quali limiti.</li><li>Appendete il foglio dove si lavora e fotografatelo per averlo sul telefono.</li><li>Rivedete le regole ogni sei mesi: strumenti e truffe cambiano, le regole devono seguirli.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una famiglia con un piccolo negozio scrive le sue cinque regole sul retro della porta del magazzino: in un anno, due tentativi di truffa vengono riconosciuti dai figli adolescenti prima che arrivino ai genitori.</p></div><p><strong>Errori da evitare:</strong> regole solo verbali che ognuno ricorda a modo suo, regole troppo lunghe che nessuno legge, pensare che le regole servano solo «agli anziani».</p><p>Un consiglio in più: Coinvolgi i più giovani nella scrittura delle regole: chi partecipa le rispetta, e spesso sono loro a riconoscere per primi le truffe nuove.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Poche regole, scritte, condivise: così diventano abitudini.</li><li>Dati vietati, verifiche e parola di sicurezza non possono mancare.</li><li>Revisione ogni sei mesi: le truffe evolvono, le regole pure.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Qual è la regola d'oro su cosa scrivere in un assistente AI?",
+      "opzioni": [
+        "Si può scrivere tutto, è solo un programma",
+        "Nulla che non diresti a uno sconosciuto competente ma estraneo",
+        "Solo testi in italiano"
+      ],
+      "corretta": 1,
+      "perche": "Ciò che scrivi può restare sui server del servizio: trattalo come una conversazione con un estraneo."
+    },
+    {
+      "q": "Quali dati non devono mai entrare in una chat AI?",
+      "opzioni": [
+        "Le ricette di cucina",
+        "Password, codici, dati bancari completi e dati di altre persone",
+        "Le domande sulla storia"
+      ],
+      "corretta": 1,
+      "perche": "Credenziali, denaro e dati altrui restano fuori, sempre e senza eccezioni."
+    },
+    {
+      "q": "Perché oggi i messaggi di truffa sono più pericolosi?",
+      "opzioni": [
+        "Sono più lunghi",
+        "L'AI li scrive senza errori e può clonare voci e video",
+        "Arrivano solo di notte"
+      ],
+      "corretta": 1,
+      "perche": "La grammatica perfetta non è più una prova: contano canale ufficiale e verifica indipendente."
+    },
+    {
+      "q": "Un video mostra un personaggio famoso che consiglia un investimento. Cosa pensi?",
+      "opzioni": [
+        "È un'occasione rara",
+        "È un falso: quei video sono truffe",
+        "Va verificato dal numero di visualizzazioni"
+      ],
+      "corretta": 1,
+      "perche": "Video di famosi che promettono guadagni sono falsi sempre: la verifica è già fatta."
+    },
+    {
+      "q": "Per usare l'AI in contenuti commerciali, quale cautela è fondamentale?",
+      "opzioni": [
+        "Usare marchi famosi per attirare",
+        "Non usare marchi, personaggi e volti altrui senza diritti e consensi",
+        "Non dichiarare mai nulla"
+      ],
+      "corretta": 1,
+      "perche": "Pubblicazione e vendita richiedono originalità e rispetto dei diritti degli altri."
+    },
+    {
+      "q": "Cosa chiede in sintesi la legge europea sull'AI?",
+      "opzioni": [
+        "Di non usare mai l'AI",
+        "Trasparenza: contenuti generati e assistenti automatici vanno dichiarati",
+        "Di pagare una licenza per ogni uso"
+      ],
+      "corretta": 1,
+      "perche": "L'AI Act non vieta l'AI: vieta l'inganno e impone trasparenza secondo il rischio."
+    },
+    {
+      "q": "Come proteggi l'account del tuo assistente AI?",
+      "opzioni": [
+        "Con la stessa password di tutto",
+        "Password unica, verifica in due passaggi e controllo delle sessioni",
+        "Non serve proteggerlo"
+      ],
+      "corretta": 1,
+      "perche": "L'account contiene le tue conversazioni: merita le stesse difese dell'email."
+    },
+    {
+      "q": "Ogni quanto vanno controllate le sessioni attive degli account importanti?",
+      "opzioni": [
+        "Mai",
+        "Periodicamente, per esempio ogni tre mesi",
+        "Solo quando c'è un problema evidente"
+      ],
+      "corretta": 1,
+      "perche": "Un controllo trimestrale chiude accessi dimenticati prima che diventino problemi."
+    },
+    {
+      "q": "Cosa rende efficaci le regole di casa sull'AI?",
+      "opzioni": [
+        "Essere lunghissime e dettagliate",
+        "Essere poche, scritte e condivise da tutti",
+        "Essere tenute segrete"
+      ],
+      "corretta": 1,
+      "perche": "Cinque regole scritte e condivise diventano abitudini; quelle solo dette si dimenticano."
+    },
+    {
+      "q": "Se hai incollato per errore un dato sensibile in una chat AI, cosa fai?",
+      "opzioni": [
+        "Nulla, tanto è passato",
+        "Cancelli la conversazione e cambi le credenziali coinvolte",
+        "Lo incolli di nuovo corretto"
+      ],
+      "corretta": 1,
+      "perche": "Cancellazione e cambio credenziali: la reazione rapida riduce il danno."
+    }
+  ]
+},
+{
+  "id": "ai-metodo-quotidiano",
+  "area": "intelligenza-artificiale",
+  "stato": "attivo",
+  "titolo": "Il tuo metodo AI: usarla ogni giorno, bene e in poco tempo",
+  "livello": "Base",
+  "descrizione": "Il corso che trasforma le nozioni in abitudine: una routine quotidiana con l'assistente, la biblioteca personale delle richieste riuscite, il passaggio ordinato tra telefono e computer e il piano di 30 giorni per diventare autonomi e veloci, senza dipendere dall'AI per pensare.",
+  "lezioni": [
+    {
+      "video": "video-lezioni/ai-metodo-quotidiano/lezione-1.mp4", "pdf": "pdf-lezioni/ai-metodo-quotidiano/lezione-1.pdf", "t": "La routine del mattino: agenda, priorità e notizie in 10 minuti",
+      "testo": "<p>Dieci minuti al mattino con l'assistente possono ordinare l'intera giornata: riepilogo degli impegni che gli racconti, tre priorità scelte con il suo aiuto e un giro di notizie riassunte e verificate. La routine funziona perché è breve, sempre uguale e costruita sulle tue informazioni, non su dati presi chissà dove.</p><p>Per procedere, segui questi passi:</p><ol><li>Scrivi all'AI gli impegni del giorno così come li hai in agenda o in testa.</li><li>Chiedi di ordinarli per orario e di segnalare sovrapposizioni e tempi stretti.</li><li>Scegli insieme le tre priorità vere della giornata: il resto è contorno.</li><li>Chiedi un riassunto breve delle notizie che ti interessano, da verificare sulle fonti.</li><li>Chiudi la routine rileggendo le tre priorità: sono il tuo faro fino a sera.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un artigiano inizia la giornata dettando impegni e cantieri all'assistente mentre fa colazione: in dieci minuti ha ordine del giorno, priorità e persino l'elenco dei materiali da caricare sul furgone, senza dimenticanze.</p></div><p><strong>Errori da evitare:</strong> far decidere all'AI le priorità senza il tuo giudizio, saltare la verifica delle notizie riassunte, allungare la routine fino a farla diventare un peso.</p><p>Un consiglio in più: La routine deve restare sotto i dieci minuti: se si allunga, taglia. Una routine breve si mantiene per anni; una perfetta e lunga si abbandona in una settimana.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Impegni, ordine, tre priorità: il cuore della routine.</li><li>Le notizie riassunte si verificano sulle fonti.</li><li>Breve e sempre uguale: così una routine dura.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-metodo-quotidiano/lezione-2.mp4", "pdf": "pdf-lezioni/ai-metodo-quotidiano/lezione-2.pdf", "t": "La biblioteca delle richieste: i tuoi modelli personali",
+      "testo": "<p>Ogni utente esperto ha un tesoro: l'elenco delle proprie richieste riuscite, salvate e riutilizzabili. Costruirla è semplice: ogni volta che una risposta ti soddisfa davvero, salvi la richiesta che l'ha prodotta, con una riga di titolo. In pochi mesi la biblioteca diventa il tuo manuale personale di AI.</p><p>Per procedere, segui questi passi:</p><ol><li>Crea un documento unico chiamato «Le mie richieste AI» sul telefono o sul computer.</li><li>Ogni richiesta riuscita si salva con: titolo breve, testo della richiesta, data.</li><li>Lascia spazi variabili tra parentesi quadre per nomi, date e importi.</li><li>Ordina la biblioteca per temi: scrivere, riassumere, studiare, lavoro, famiglia.</li><li>Ogni mese rileggi e pota: i modelli che non usi più si cancellano.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un'insegnante in pensione che segue i nipoti ha raccolto in tre mesi ventidue modelli: dalla lettera alla scuola al quiz di storia. Oggi prepara in minuti ciò che all'inizio le richiedeva un pomeriggio di tentativi.</p></div><p><strong>Errori da evitare:</strong> salvare anche le risposte oltre alle richieste (è la richiesta il valore), tenere modelli con dati veri di persone, non rileggere mai la biblioteca che cresce disordinata.</p><p>Un consiglio in più: Quando un modello funziona tre volte di fila, promuovilo: mettilo in cima alla sua sezione e condividilo con chi, in famiglia o al lavoro, fa lo stesso compito.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Si salvano le richieste riuscite, non le risposte.</li><li>Spazi variabili al posto dei dati veri.</li><li>Potatura mensile: la biblioteca resta utile perché resta snella.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-metodo-quotidiano/lezione-3.mp4", "pdf": "pdf-lezioni/ai-metodo-quotidiano/lezione-3.pdf", "t": "Telefono e computer insieme: continuare il lavoro tra i dispositivi",
+      "testo": "<p>Con lo stesso account, le conversazioni con l'assistente si ritrovano su telefono e computer: inizi una bozza in cucina e la rifinisci alla scrivania. Usare bene questa continuità richiede solo due accortezze: nomi chiari alle conversazioni importanti e la chiusura delle sessioni sui dispositivi che non usi più.</p><p>Per procedere, segui questi passi:</p><ol><li>Accedi su tutti i tuoi dispositivi con lo stesso account personale.</li><li>Rinomina le conversazioni importanti con titoli riconoscibili: data e argomento.</li><li>Usa il telefono per dettare e raccogliere, il computer per rifinire e stampare.</li><li>Chiudi le sessioni sui dispositivi che vendi, regali o non usi più.</li><li>Non accedere dal telefono o dal computer di altre persone per le tue cose importanti.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una commerciante detta in negozio, tra un cliente e l'altro, le idee per la lettera a un fornitore; la sera, al computer di casa, ritrova tutto nella stessa conversazione e spedisce la lettera rifinita in dieci minuti.</p></div><p><strong>Errori da evitare:</strong> usare account diversi su ogni dispositivo e perdere le conversazioni, accedere da dispositivi altrui lasciando la sessione aperta, titoli generici che rendono introvabili le conversazioni.</p><p>Un consiglio in più: La sera, dedica due minuti a rinominare le conversazioni del giorno: è il gesto piccolo che tra un mese ti farà ritrovare tutto in pochi secondi.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Stesso account ovunque: le conversazioni ti seguono.</li><li>Telefono raccoglie e detta, computer rifinisce e stampa.</li><li>Titoli chiari alle conversazioni importanti.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-metodo-quotidiano/lezione-4.mp4", "pdf": "pdf-lezioni/ai-metodo-quotidiano/lezione-4.pdf", "t": "Quando NON usare l'AI: il valore di far da sé",
+      "testo": "<p>Un metodo maturo include i momenti in cui l'assistente resta spento: i messaggi alle persone care che meritano le tue parole imperfette, le decisioni che richiedono il tuo giudizio e la tua responsabilità, i conti che firma un professionista. Usare l'AI bene significa anche saperla lasciare fuori, a proposito.</p><p>Per procedere, segui questi passi:</p><ol><li>Messaggi personali importanti: scrivili tu, l'AI al massimo corregge i refusi.</li><li>Decisioni su salute, soldi e lavoro: l'AI informa, tu decidi, il professionista conferma.</li><li>Testi in cui la tua esperienza è il valore: racconti, testimonianze, pareri veri.</li><li>Momenti di studio dei ragazzi: prima il loro sforzo, poi l'aiuto dell'AI.</li><li>Ogni tanto, una giornata senza AI: mantiene allenata la testa e il giudizio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un nonno scrive a mano, con parole sue e qualche errore, la lettera per la cresima della nipote. La lettera — imperfetta e vera — viene conservata dalla ragazza come un tesoro, cosa che nessuna bozza perfetta avrebbe ottenuto.</p></div><p><strong>Errori da evitare:</strong> delegare all'AI anche i sentimenti, decidere solo in base alle risposte dell'assistente, non saper più scrivere due righe senza aiuto.</p><p>Un consiglio in più: La domanda guida è: «Qui il valore sono io o è la velocità?» Se il valore sei tu — la tua voce, il tuo giudizio, la tua firma — l'AI resta in panchina.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Sentimenti e giudizio non si delegano.</li><li>L'AI informa le decisioni, non le prende.</li><li>Ogni tanto senza AI: il giudizio si allena usandolo.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-metodo-quotidiano/lezione-5.mp4", "pdf": "pdf-lezioni/ai-metodo-quotidiano/lezione-5.pdf", "t": "Il piano di 30 giorni per diventare autonomi",
+      "testo": "<p>Trenta giorni, un piccolo compito al giorno: è il piano che trasforma le lezioni di tutti i corsi AI in competenza vera. Ogni settimana ha un tema — scrivere, informarsi, organizzare, creare — e ogni giorno un esercizio di quindici minuti su cose reali della tua vita, mai esercizi finti.</p><p>Per procedere, segui questi passi:</p><ol><li>Settimana 1, scrivere: lettere, messaggi, riscritture e correzioni dei tuoi testi.</li><li>Settimana 2, informarsi: riassunti verificati, quiz di studio, spiegazioni di documenti.</li><li>Settimana 3, organizzare: routine del mattino, modelli, fogli e riepiloghi.</li><li>Settimana 4, creare: immagini dichiarate, trascrizioni, un piccolo progetto completo.</li><li>Giorno 30: rileggi il quaderno del mese e scrivi le tue cinque regole personali definitive.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Due sorelle seguono il piano insieme, un esercizio al giorno scambiandosi i risultati la sera: al giorno 30 gestiscono posta, documenti e social di famiglia con una sicurezza che a inizio mese sembrava lontanissima.</p></div><p><strong>Errori da evitare:</strong> saltare giorni e voler recuperare tutto in una domenica, fare esercizi astratti invece di compiti veri, abbandonare al primo esercizio riuscito male.</p><p>Un consiglio in più: Fai il piano con un'altra persona, anche a distanza: l'impegno preso in due si mantiene il doppio, e confrontare le soluzioni insegna più degli esercizi stessi.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Quattro settimane, quattro temi, quindici minuti al giorno.</li><li>Esercizi veri sulla tua vita, mai compiti finti.</li><li>Il giorno 30 nascono le tue regole personali definitive.</li></ul></div>"
+    },
+    {
+      "video": "video-lezioni/ai-metodo-quotidiano/lezione-6.mp4", "pdf": "pdf-lezioni/ai-metodo-quotidiano/lezione-6.pdf", "t": "Restare aggiornati senza rincorrere ogni novità",
+      "testo": "<p>Gli strumenti AI cambiano ogni mese e inseguire tutto è impossibile e inutile. Il metodo giusto è opposto: uno strumento principale imparato bene, un'occhiata mensile alle novità da una fonte affidabile e l'adozione di una novità alla volta, solo se risolve un problema che hai davvero.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli un assistente principale e imparalo a fondo: la profondità batte la varietà.</li><li>Una volta al mese, leggi un riepilogo delle novità da una fonte che stimi.</li><li>Prova al massimo una novità al mese, su un compito vero e per una settimana.</li><li>Se la novità non migliora quel compito, abbandona senza rimpianti e torna al tuo metodo.</li><li>Aggiorna le tue regole personali quando cambi strumento, non a ogni annuncio pubblicitario.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un fotografo amatoriale ignora per mesi le decine di nuove app AI e approfondisce solo gli strumenti di ritocco del suo programma abituale: quando esce una funzione davvero utile per il suo lavoro, la riconosce subito e la impara in un giorno.</p></div><p><strong>Errori da evitare:</strong> cambiare assistente ogni settimana, pagare abbonamenti per funzioni mai usate, sentirsi «indietro» per non aver provato l'ultima novità.</p><p>Un consiglio in più: Chi sa fare bene dieci cose con uno strumento è più avanti di chi ne sfiora cento: l'aggiornamento vero è approfondire, non accumulare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Uno strumento principale, imparato a fondo.</li><li>Una novità al mese, provata su un compito vero.</li><li>Approfondire batte accumulare: sempre.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Quali sono i tre elementi della routine del mattino con l'AI?",
+      "opzioni": [
+        "Email, giochi e video",
+        "Impegni ordinati, tre priorità e notizie riassunte da verificare",
+        "Solo le notizie del giorno"
+      ],
+      "corretta": 1,
+      "perche": "Ordine degli impegni, tre priorità tue e notizie verificate: dieci minuti che ordinano la giornata."
+    },
+    {
+      "q": "Perché la routine quotidiana deve restare breve?",
+      "opzioni": [
+        "Perché l'AI si stanca",
+        "Perché una routine breve si mantiene negli anni, una lunga si abbandona",
+        "Perché al mattino non si può usare il telefono"
+      ],
+      "corretta": 1,
+      "perche": "Sotto i dieci minuti la routine è sostenibile: la costanza vale più della perfezione."
+    },
+    {
+      "q": "Nella biblioteca personale, cosa si salva di ogni successo?",
+      "opzioni": [
+        "La risposta completa dell'AI",
+        "La richiesta che ha prodotto la buona risposta, con titolo e spazi variabili",
+        "Solo la data"
+      ],
+      "corretta": 1,
+      "perche": "Il valore è la richiesta riutilizzabile: le risposte cambiano, i modelli restano."
+    },
+    {
+      "q": "Perché i modelli salvati non devono contenere dati veri di persone?",
+      "opzioni": [
+        "Occupano troppo spazio",
+        "Per proteggere la privacy: al loro posto vanno spazi variabili",
+        "Perché l'AI non li capisce"
+      ],
+      "corretta": 1,
+      "perche": "Parentesi quadre con [Nome] e [Data]: il modello resta utile senza esporre nessuno."
+    },
+    {
+      "q": "Qual è il vantaggio dello stesso account AI su telefono e computer?",
+      "opzioni": [
+        "Pagare una sola volta i giochi",
+        "Ritrovare le stesse conversazioni e continuare il lavoro tra dispositivi",
+        "Avere due assistenti diversi"
+      ],
+      "corretta": 1,
+      "perche": "Detti sul telefono in negozio e rifinisci al computer a casa: la conversazione è la stessa."
+    },
+    {
+      "q": "Quale gesto serale rende ritrovabili le conversazioni?",
+      "opzioni": [
+        "Cancellarle tutte",
+        "Rinominare quelle importanti con data e argomento",
+        "Condividerle con gli amici"
+      ],
+      "corretta": 1,
+      "perche": "Due minuti per rinominare oggi fanno risparmiare mezz'ora di ricerche tra un mese."
+    },
+    {
+      "q": "Quando l'AI deve restare fuori, secondo il metodo maturo?",
+      "opzioni": [
+        "Quando piove",
+        "Nei messaggi personali importanti e nelle decisioni di giudizio e responsabilità",
+        "Mai, va usata sempre"
+      ],
+      "corretta": 1,
+      "perche": "Sentimenti, giudizio e firme non si delegano: l'AI informa, la persona decide."
+    },
+    {
+      "q": "Com'è strutturato il piano di 30 giorni?",
+      "opzioni": [
+        "Un tema al mese per un anno",
+        "Quattro settimane tematiche con un esercizio vero al giorno da 15 minuti",
+        "Solo teoria per 30 giorni"
+      ],
+      "corretta": 1,
+      "perche": "Scrivere, informarsi, organizzare, creare: esercizi reali e brevi costruiscono l'autonomia."
+    },
+    {
+      "q": "Come si resta aggiornati sull'AI senza stress?",
+      "opzioni": [
+        "Provando ogni novità appena esce",
+        "Uno strumento principale a fondo e una novità al mese provata su un compito vero",
+        "Ignorando tutto per sempre"
+      ],
+      "corretta": 1,
+      "perche": "Profondità su uno strumento e novità selezionate: l'accumulo disperde, l'approfondimento rende bravi."
+    },
+    {
+      "q": "Qual è la domanda guida per decidere se usare l'AI in un compito?",
+      "opzioni": [
+        "«L'AI è più veloce?»",
+        "«Qui il valore sono io o è la velocità?»",
+        "«Cosa direbbero gli altri?»"
+      ],
+      "corretta": 1,
+      "perche": "Se il valore sei tu — voce, giudizio, firma — l'AI resta in panchina; altrimenti accelera pure."
+    }
   ]
 }
 ];
