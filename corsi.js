@@ -13,6 +13,9 @@
 // non ha valore legale o riconosciuto da enti terzi.
 
 window.ACC_AREE = [
+  { id: "amministrazione", nome: "Amministrazione e ufficio", desc: "Contabilità semplice, buste paga e segreteria: il lavoro amministrativo spiegato in pratica." },
+  { id: "haccp-sicurezza-alimentare", nome: "HACCP e sicurezza alimentare", desc: "Igiene e sistema HACCP per chi produce, vende e serve alimenti: formazione generale che non sostituisce i corsi obbligatori regionali." },
+  { id: "ecommerce-web", nome: "E-commerce e strumenti web", desc: "Vendere online con metodo e usare gli strumenti digitali del lavoro quotidiano." },
   { id: "intelligenza-artificiale", nome: "Intelligenza Artificiale", desc: "Assistenti AI per scrivere, studiare, lavorare e creare, con le regole per usarli in sicurezza." },
   { id: "informatica-pc", nome: "Informatica e PC", desc: "Computer, telefono e strumenti di tutti i giorni, spiegati senza parole difficili." },
   { id: "social-marketing", nome: "Social e Marketing per la tua attività", desc: "Facebook, Instagram, Google e WhatsApp usati bene per portare clienti veri." },
@@ -207,19 +210,19 @@ window.ACC_CORSI = [
   livello: "Base",
   descrizione: "Tutti e dodici gli argomenti della teoria della patente B, con le nostre domande di allenamento Vero/Falso e le spiegazioni: le lezioni ti portano sul sito Quiz Patente B, argomento per argomento, e l'esame finale qui sotto pesca quindici domande dalla stessa banca. Sono domande di allenamento scritte da noi sul Codice della Strada: non sono i quiz ministeriali ufficiali.",
   lezioni: [
-    { t: "Argomento 1 — Definizioni e strada: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 2 — Segnali di pericolo: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 3 — Segnali di divieto: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 4 — Segnali di obbligo: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 5 — Precedenza: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 6 — Velocità e distanza di sicurezza: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 7 — Sorpasso, svolta e cambio corsia: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 8 — Fermata, sosta e parcheggio: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 9 — Patente, documenti e revisione: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 10 — Sicurezza, cinture e primo soccorso: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 11 — Ambiente e guida ecologica: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Argomento 12 — Comportamenti, alcol e sanzioni: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" },
-    { t: "Le affermazioni vere: l'elenco di studio da ripassare e stampare", u: "https://vetrinaoccasioni.site/quiz-patente/affermazioni.html" }
+    { video: "video-lezioni/teoria-patente-b/lezione-1.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-1.pdf", t: "Argomento 1 — Definizioni e strada: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>Ogni esame di teoria parte dalle definizioni: strada, carreggiata, corsia, banchina, marciapiede. Sembrano parole di tutti i giorni, ma nel Codice della Strada ognuna ha un significato preciso, e le domande Vero/Falso giocano proprio sulle differenze minime tra una definizione e l'altra. Chi padroneggia le definizioni parte con un vantaggio enorme su tutto il resto del programma.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara le definizioni a gruppi: prima gli elementi della strada (carreggiata, corsia, banchina), poi gli utenti e i veicoli.</li><li>Per ogni termine chiediti: dove si trova, chi lo può usare, cosa lo distingue dal termine vicino.</li><li>Attenzione alle parole assolute nelle domande — «sempre», «solo», «mai»: spesso rendono falsa un'affermazione quasi giusta.</li><li>Ripassa le coppie che si confondono: fermata e sosta, carreggiata e corsia, banchina e marciapiede.</li><li>Allenati con le domande Vero/Falso dell'argomento e rileggi la spiegazione di ogni errore, non solo il punteggio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Domanda tipica: «La banchina fa parte della carreggiata». È falsa: la banchina è ai margini della strada, fuori dalla carreggiata destinata ai veicoli. Se hai chiaro il disegno della strada — marciapiede, banchina, carreggiata con le sue corsie — domande come questa si risolvono in tre secondi.</p></div><p><strong>Errori da evitare:</strong> memorizzare le definizioni a pappagallo senza visualizzare la strada, confondere banchina e marciapiede, sottovalutare le domande con «sempre» e «solo».</p><p>Un consiglio in più: Disegna una strada su un foglio e colloca ogni elemento al suo posto: un disegno fatto da te vale più di dieci riletture, perché all'esame «vedrai» la risposta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni termine del Codice ha un significato preciso e diverso dall'uso comune.</li><li>Le parole assolute («sempre», «solo») sono il campanello d'allarme delle domande trabocchetto.</li><li>Visualizzare la strada aiuta più della memoria a pappagallo.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-2.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-2.pdf", t: "Argomento 2 — Segnali di pericolo: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>I segnali di pericolo avvisano in anticipo di una situazione a cui prestare attenzione: sono triangolari, con bordo rosso e fondo bianco, e si incontrano di norma 150 metri prima del pericolo fuori dai centri abitati. Riconoscerli al volo — forma, distanza, significato di ogni pittogramma — è uno degli argomenti più presenti all'esame.</p><p>Per procedere, segui questi passi:</p><ol><li>Associa ogni segnale alla sua forma: triangolo con la punta in alto e bordo rosso significa pericolo, sempre.</li><li>Studia i pittogrammi a famiglie: curve, incroci, passaggi a livello, utenti deboli (bambini, pedoni, ciclisti).</li><li>Ricorda la distanza di installazione fuori centro abitato: 150 metri prima del pericolo.</li><li>Per i segnali che sembrano simili (curva a destra/sinistra, doppia curva) guarda la direzione del disegno.</li><li>Quando incontri un segnale di pericolo, il comportamento giusto è uno solo: moderare la velocità ed essere pronti a fermarsi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il segnale «passaggio a livello con barriere» e quello «senza barriere» si distinguono per il disegno del cancelletto contro le rotaie stilizzate: all'esame la domanda gioca su questo dettaglio. Guardare il pittogramma per intero, e non solo la forma del cartello, evita l'errore.</p></div><p><strong>Errori da evitare:</strong> confondere i segnali di pericolo con quelli di prescrizione (rotondi), pensare che il pericolo sia nel punto esatto del segnale e non più avanti, ignorare i pannelli integrativi che precisano distanza o lunghezza del tratto pericoloso.</p><p>Un consiglio in più: Crea una galleria mentale: per ogni segnale immagina la scena reale che troverai 150 metri dopo. Il segnale smette di essere un disegno e diventa un film che conosci già.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Pericolo = triangolo, bordo rosso, fondo bianco.</li><li>Fuori dai centri abitati i segnali di pericolo stanno 150 metri prima del punto pericoloso.</li><li>Davanti a un pericolo: velocità moderata e piede pronto sul freno.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-3.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-3.pdf", t: "Argomento 3 — Segnali di divieto: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>I segnali di divieto vietano un comportamento o l'accesso a una categoria di veicoli: sono rotondi, in genere con bordo rosso. Divieto di transito, divieto di sosta, divieto di sorpasso, limiti di velocità e di massa: ognuno ha regole precise su dove inizia, dove finisce e per chi vale. È un argomento da studiare con la tabella alla mano e tanta pratica Vero/Falso.</p><p>Per procedere, segui questi passi:</p><ol><li>Parti dalla forma: cerchio con bordo rosso = divieto; cerchio con fondo blu e simbolo bianco = obbligo, non confonderli.</li><li>Per ogni divieto chiediti: vale per tutti o solo per alcune categorie? I pannelli con le sagome dei veicoli lo precisano.</li><li>Ricorda che il divieto di sosta e quello di fermata hanno segnali e significati diversi: la sosta è la sospensione lunga, la fermata è breve con conducente presente.</li><li>Il limite massimo di velocità imposto da un segnale finisce dopo l'incrocio o al segnale di fine prescrizione, non «quando ci sembra».</li><li>Allenati sulle domande che combinano segnale e pannello integrativo: è lì che si nascondono gli errori.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Domanda classica: «Il segnale di divieto di sosta vieta anche la fermata». Falsa: dove è vietata la sosta la fermata resta consentita, mentre dove è vietata la fermata è vietata automaticamente anche la sosta. Imparare queste relazioni «a cascata» fa vincere molte domande.</p></div><p><strong>Errori da evitare:</strong> credere che il divieto di transito vieti anche ai pedoni (invece vieta ai veicoli, salvo pannelli diversi), confondere sosta e fermata, dimenticare che alcuni divieti valgono solo in certe fasce orarie indicate dal pannello.</p><p>Un consiglio in più: Per ogni segnale di divieto scrivi su un quaderno tre righe: cosa vieta, a chi, dove finisce. Trenta segnali diventano trenta schede chiare, e il ripasso finale dura dieci minuti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Divieto = segnale rotondo, in genere con bordo rosso.</li><li>Sosta e fermata sono due cose diverse, con divieti diversi.</li><li>Pannelli integrativi e categorie di veicoli decidono per chi vale il divieto.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-4.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-4.pdf", t: "Argomento 4 — Segnali di obbligo: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>I segnali di obbligo impongono un comportamento: direzione obbligatoria, passaggio obbligatorio, rotatoria, pista ciclabile, percorso pedonale. Sono rotondi con fondo blu e simbolo bianco. L'esame li mette spesso a confronto con i divieti: stessa forma rotonda, colore e significato opposti. Chi li distingue dal colore ha già risolto metà delle domande.</p><p>Per procedere, segui questi passi:</p><ol><li>Fissa la regola del colore: fondo blu = obbligo, bordo rosso = divieto.</li><li>Studia le direzioni obbligatorie guardando dove punta la freccia: il passaggio è consentito solo in quel senso o da quel lato.</li><li>Ricorda il segnale di rotatoria: frecce bianche circolari su fondo blu, e la precedenza a chi è già dentro, salvo segnaletica diversa.</li><li>I segnali di percorso riservato (pedoni, ciclisti, animali) obbligano quelle categorie a usare quel percorso e vietano l'accesso agli altri.</li><li>Il segnale di «fine prescrizione» chiude obblighi e divieti: riconoscilo, perché molte domande chiedono dove finisce una prescrizione.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>All'incrocio trovi «passaggio obbligatorio a destra»: il segnale non parla dell'incrocio in generale, ma ti dice che l'ostacolo (per esempio un'isola di traffico) va superato passandogli a destra. Leggere il segnale come un'istruzione pratica, e non come un simbolo astratto, è il modo giusto di studiarli tutti.</p></div><p><strong>Errori da evitare:</strong> scambiare obbligo e divieto quando si studia in fretta, ignorare i segnali di fine prescrizione, pensare che la pista ciclabile obbligatoria sia solo «consigliata» ai ciclisti.</p><p>Un consiglio in più: Studia divieti e obblighi in coppia, uno di fronte all'altro sulla stessa pagina: il confronto diretto fissa le differenze meglio di due capitoli separati.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Obbligo = rotondo, fondo blu, simbolo bianco.</li><li>Le frecce indicano il passaggio o la direzione imposta: si leggono come istruzioni.</li><li>Il segnale di fine prescrizione chiude divieti e obblighi.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-5.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-5.pdf", t: "Argomento 5 — Precedenza: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>La precedenza decide chi passa prima agli incroci ed è l'argomento più importante per la sicurezza reale, oltre che per l'esame. La regola madre è semplice — a parità di condizioni, precedenza a chi viene da destra — ma segnali, tram, veicoli di emergenza e rotatorie creano le eccezioni che l'esame adora. Si studia con gli incroci disegnati, non con le frasi.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara prima la regola generale: negli incroci senza segnaletica, precedenza ai veicoli che provengono da destra.</li><li>Poi le eccezioni in ordine: i segnali di dare precedenza e stop, i tram (che hanno quasi sempre la precedenza), i veicoli di emergenza con sirena e lampeggianti.</li><li>Nelle rotatorie moderne la precedenza è di chi circola già dentro, se i segnali lo indicano: cerca sempre il «dare precedenza» all'ingresso.</li><li>Ricorda i casi particolari: chi esce da un luogo privato o da una strada sterrata deve dare precedenza a tutti; in retromarcia e nelle inversioni si dà sempre precedenza.</li><li>Davanti a ogni incrocio disegnato chiediti in sequenza: ci sono segnali? Ci sono tram o emergenze? Altrimenti, chi viene da destra?</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Incrocio a quattro vie senza segnali, con un'auto per braccio: passa per primo chi non ha nessuno alla propria destra, poi la catena si scioglie in senso antiorario. Ragionare con questa «catena» trasforma l'incrocio più temuto in un esercizio meccanico.</p></div><p><strong>Errori da evitare:</strong> applicare la destra dimenticando i segnali di precedenza, credere che il veicolo più veloce o più grande passi prima, dimenticare che i tram hanno la precedenza anche quando vengono da sinistra.</p><p>Un consiglio in più: Allenati disegnando incroci a mano e numerando l'ordine di passaggio: dieci incroci disegnati insegnano più di cento domande lette di corsa.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Regola madre: precedenza a destra, salvo segnali e casi speciali.</li><li>Tram e veicoli di emergenza in servizio rompono la regola ordinaria.</li><li>Chi esce da luoghi privati o fa retromarcia dà sempre precedenza.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-6.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-6.pdf", t: "Argomento 6 — Velocità e distanza di sicurezza: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>Velocità e distanza di sicurezza sono due facce della stessa medaglia: più vai forte, più spazio serve per fermarti. L'esame chiede i limiti generali (50 in centro abitato, 90 fuori, 110 sulle extraurbane principali, 130 in autostrada), i limiti per i neopatentati e il ragionamento sulla distanza: tempo di reazione, pioggia, pneumatici e carico cambiano tutto.</p><p>Per procedere, segui questi passi:</p><ol><li>Memorizza la scala dei limiti generali: 50 – 90 – 110 – 130, e dove vale ciascuno.</li><li>Aggiungi le riduzioni: pioggia in autostrada 110, neopatentati 100 in autostrada e 90 sulle extraurbane principali per i primi tre anni.</li><li>Capisci lo spazio di frenata: circa un secondo di reazione prima ancora di toccare il freno; a 90 km/h sono già 25 metri «a vuoto».</li><li>La distanza di sicurezza cresce con velocità, pioggia, neve, stanchezza e pneumatici usurati: le domande elencano proprio questi fattori.</li><li>Ricorda che il limite segnalato dai cartelli vince sempre sul limite generale della strada.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Domanda frequente: «Con la pioggia la distanza di sicurezza deve essere maggiore». Vera, e il perché è fisico: l'asfalto bagnato allunga la frenata. Se leghi ogni risposta al «perché» fisico, le domande su nebbia, ghiaccio e pneumatici lisci si rispondono da sole.</p></div><p><strong>Errori da evitare:</strong> confondere i limiti delle extraurbane principali (110) con quelli delle secondarie (90), pensare che la distanza di sicurezza sia un numero fisso in metri, credere che con l'ABS si possa stare più vicini a chi precede.</p><p>Un consiglio in più: Per ricordare i limiti, legali alla strada che percorri ogni giorno: «qui 50, fuori paese 90, in tangenziale 110». La geografia personale fissa i numeri meglio delle tabelle.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Limiti generali: 50 centro abitato, 90 extraurbana, 110 extraurbana principale, 130 autostrada.</li><li>La distanza di sicurezza dipende da velocità, meteo, veicolo e condizioni del conducente.</li><li>Neopatentati: limiti ridotti per i primi tre anni.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-7.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-7.pdf", t: "Argomento 7 — Sorpasso, svolta e cambio corsia: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>Le manovre — sorpasso, svolta, cambio di corsia, inversione — sono il cuore della guida pratica e una miniera di domande. Ogni manovra ha la stessa grammatica: controllo degli specchi, segnalazione con gli indicatori, verifica che nessuno stia già facendo la stessa manovra, esecuzione senza pericolo. L'esame verifica che tu conosca ordine e divieti, manovra per manovra.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara la sequenza universale: specchio, freccia, controllo dell'angolo cieco, manovra.</li><li>Il sorpasso si fa di regola a sinistra; a destra solo nei casi previsti (veicolo che svolta a sinistra, tram, senso unico con spazio).</li><li>Elenca i luoghi del divieto di sorpasso: incroci, passaggi a livello, curve, dossi, strisce pedonali, quando c'è l'apposito segnale.</li><li>Per la svolta a sinistra ricorda la posizione: ci si porta verso il centro della carreggiata, dando precedenza a chi viene di fronte.</li><li>Cambio corsia e immissione: la precedenza è sempre di chi è già nella corsia o nella strada in cui entri.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Scenario da esame: sei dietro a un veicolo lento che sta per svoltare a sinistra con la freccia inserita e il centro strada libero. Solo in casi come questo il sorpasso a destra può essere consentito: la domanda verifica che tu riconosca l'eccezione, non che la applichi per abitudine.</p></div><p><strong>Errori da evitare:</strong> mettere la freccia a manovra già iniziata, sorpassare vicino agli incroci «perché non arriva nessuno», dimenticare che chi è sorpassato deve agevolare la manovra e non accelerare.</p><p>Un consiglio in più: Per ogni manovra, recita la sequenza ad alta voce come una filastrocca — specchio, freccia, controllo, manovra — finché diventa automatica: all'esame e poi in strada ti guiderà da sola.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni manovra segue la stessa sequenza: specchio, freccia, controllo, esecuzione.</li><li>Sorpasso a sinistra, con eccezioni precise e pochi luoghi vietati da conoscere a memoria.</li><li>Chi cambia corsia o si immette dà la precedenza a chi c'è già.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-8.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-8.pdf", t: "Argomento 8 — Fermata, sosta e parcheggio: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>Fermata, sosta e parcheggio sembrano sinonimi, ma per il Codice sono tre situazioni diverse con regole e divieti diversi. La fermata è breve e con il conducente presente; la sosta è lunga e il conducente può allontanarsi; il parcheggio è la sosta nelle aree apposite. Le domande giocano su luoghi vietati, distanze dagli incroci e lato della strada.</p><p>Per procedere, segui questi passi:</p><ol><li>Fissa le definizioni: fermata = sospensione breve con conducente presente; sosta = sospensione prolungata, conducente anche assente.</li><li>Impara i luoghi vietati per entrambi: curve, dossi, incroci (e a meno di 5 metri), passaggi a livello, strisce pedonali, piste ciclabili, gallerie.</li><li>Ricorda dove la sosta è vietata ma la fermata consentita, e viceversa i casi in cui sono vietate entrambe.</li><li>Fuori dai centri abitati si sosta fuori dalla carreggiata, se possibile; nelle strade a senso unico anche a sinistra, lasciando almeno 3 metri per il transito.</li><li>Parcheggi: strisce bianche gratuite, blu a pagamento, gialle riservate; il disco orario dove richiesto va esposto e veritiero.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Domanda trabocchetto: «La fermata è vietata davanti ai cassonetti dei rifiuti». Vera: l'elenco dei luoghi vietati comprende accessi carrabili, cassonetti, distributori e fermate dei bus. Sono elenchi da imparare come una lista della spesa, voce per voce.</p></div><p><strong>Errori da evitare:</strong> pensare che con le quattro frecce si possa sostare ovunque («tanto torno subito»), sostare sulle strisce pedonali «solo un minuto», dimenticare il freno a mano e le ruote sterzate in salita o discesa.</p><p>Un consiglio in più: Costruisci una mappa del tuo quartiere segnando dove fermata e sosta sono vietate: l'esame diventa il ripasso di strade che conosci già.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Fermata breve con conducente presente, sosta lunga anche senza: regole diverse.</li><li>Gli elenchi dei luoghi vietati si imparano voce per voce.</li><li>Le quattro frecce non autorizzano nessuna sosta vietata.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-9.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-9.pdf", t: "Argomento 9 — Patente, documenti e revisione: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>Documenti e scadenze: patente, carta di circolazione, assicurazione obbligatoria, revisione periodica. L'esame chiede validità e rinnovi della patente per età, tempi della prima revisione (dopo 4 anni) e delle successive (ogni 2), e cosa rischia chi circola senza documenti o con la revisione scaduta. È l'argomento più «burocratico», ma anche quello con le domande più prevedibili.</p><p>Per procedere, segui questi passi:</p><ol><li>Studia la durata della patente B per fasce d'età: 10 anni fino a 50 anni, 5 anni tra 50 e 70, 3 anni tra 70 e 80, 2 anni oltre gli 80.</li><li>Revisione auto: prima dopo 4 anni dalla prima immatricolazione, poi ogni 2 anni, entro il mese corrispondente.</li><li>Ricorda i documenti da avere a bordo e da esibire: patente, carta di circolazione, certificato di assicurazione.</li><li>L'assicurazione RCA è obbligatoria per circolare e anche per sostare su strada pubblica: senza copertura il veicolo viene sequestrato.</li><li>Punti patente: si parte da 20, le infrazioni gravi li riducono, a zero scatta la revisione della patente con nuovo esame.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Se la tua auto è stata immatricolata a marzo 2022, la prima revisione scade a marzo 2026 e la successiva a marzo 2028. Fare questo conto con date vere — le tue — è il modo più rapido per non sbagliare mai le domande sui tempi.</p></div><p><strong>Errori da evitare:</strong> confondere la revisione del veicolo con il rinnovo della patente, pensare che l'assicurazione serva solo «se fai incidenti», dimenticare che la patente scaduta non consente di guidare nemmeno per andare a rinnovarla.</p><p>Un consiglio in più: Annota le scadenze di casa tua — patente, revisione, assicurazione — su un unico foglio: ripasserai l'argomento ogni volta che lo guardi, senza studiare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Patente B: rinnovi 10/5/3/2 anni secondo l'età.</li><li>Revisione: prima dopo 4 anni, poi ogni 2.</li><li>Senza assicurazione obbligatoria non si circola e non si sosta su strada pubblica.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-10.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-10.pdf", t: "Argomento 10 — Sicurezza, cinture e primo soccorso: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>Ogni esame di teoria parte dalle definizioni: strada, carreggiata, corsia, banchina, marciapiede. Sembrano parole di tutti i giorni, ma nel Codice della Strada ognuna ha un significato preciso, e le domande Vero/Falso giocano proprio sulle differenze minime tra una definizione e l'altra. Chi padroneggia le definizioni parte con un vantaggio enorme su tutto il resto del programma.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara le definizioni a gruppi: prima gli elementi della strada (carreggiata, corsia, banchina), poi gli utenti e i veicoli.</li><li>Per ogni termine chiediti: dove si trova, chi lo può usare, cosa lo distingue dal termine vicino.</li><li>Attenzione alle parole assolute nelle domande — «sempre», «solo», «mai»: spesso rendono falsa un'affermazione quasi giusta.</li><li>Ripassa le coppie che si confondono: fermata e sosta, carreggiata e corsia, banchina e marciapiede.</li><li>Allenati con le domande Vero/Falso dell'argomento e rileggi la spiegazione di ogni errore, non solo il punteggio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Domanda tipica: «La banchina fa parte della carreggiata». È falsa: la banchina è ai margini della strada, fuori dalla carreggiata destinata ai veicoli. Se hai chiaro il disegno della strada — marciapiede, banchina, carreggiata con le sue corsie — domande come questa si risolvono in tre secondi.</p></div><p><strong>Errori da evitare:</strong> memorizzare le definizioni a pappagallo senza visualizzare la strada, confondere banchina e marciapiede, sottovalutare le domande con «sempre» e «solo».</p><p>Un consiglio in più: Disegna una strada su un foglio e colloca ogni elemento al suo posto: un disegno fatto da te vale più di dieci riletture, perché all'esame «vedrai» la risposta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni termine del Codice ha un significato preciso e diverso dall'uso comune.</li><li>Le parole assolute («sempre», «solo») sono il campanello d'allarme delle domande trabocchetto.</li><li>Visualizzare la strada aiuta più della memoria a pappagallo.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-11.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-11.pdf", t: "Argomento 11 — Ambiente e guida ecologica: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>Ogni esame di teoria parte dalle definizioni: strada, carreggiata, corsia, banchina, marciapiede. Sembrano parole di tutti i giorni, ma nel Codice della Strada ognuna ha un significato preciso, e le domande Vero/Falso giocano proprio sulle differenze minime tra una definizione e l'altra. Chi padroneggia le definizioni parte con un vantaggio enorme su tutto il resto del programma.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara le definizioni a gruppi: prima gli elementi della strada (carreggiata, corsia, banchina), poi gli utenti e i veicoli.</li><li>Per ogni termine chiediti: dove si trova, chi lo può usare, cosa lo distingue dal termine vicino.</li><li>Attenzione alle parole assolute nelle domande — «sempre», «solo», «mai»: spesso rendono falsa un'affermazione quasi giusta.</li><li>Ripassa le coppie che si confondono: fermata e sosta, carreggiata e corsia, banchina e marciapiede.</li><li>Allenati con le domande Vero/Falso dell'argomento e rileggi la spiegazione di ogni errore, non solo il punteggio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Domanda tipica: «La banchina fa parte della carreggiata». È falsa: la banchina è ai margini della strada, fuori dalla carreggiata destinata ai veicoli. Se hai chiaro il disegno della strada — marciapiede, banchina, carreggiata con le sue corsie — domande come questa si risolvono in tre secondi.</p></div><p><strong>Errori da evitare:</strong> memorizzare le definizioni a pappagallo senza visualizzare la strada, confondere banchina e marciapiede, sottovalutare le domande con «sempre» e «solo».</p><p>Un consiglio in più: Disegna una strada su un foglio e colloca ogni elemento al suo posto: un disegno fatto da te vale più di dieci riletture, perché all'esame «vedrai» la risposta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni termine del Codice ha un significato preciso e diverso dall'uso comune.</li><li>Le parole assolute («sempre», «solo») sono il campanello d'allarme delle domande trabocchetto.</li><li>Visualizzare la strada aiuta più della memoria a pappagallo.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-12.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-12.pdf", t: "Argomento 12 — Comportamenti, alcol e sanzioni: allenamento Vero/Falso", u: "https://vetrinaoccasioni.site/quiz-patente/" , testo: "<p>Ogni esame di teoria parte dalle definizioni: strada, carreggiata, corsia, banchina, marciapiede. Sembrano parole di tutti i giorni, ma nel Codice della Strada ognuna ha un significato preciso, e le domande Vero/Falso giocano proprio sulle differenze minime tra una definizione e l'altra. Chi padroneggia le definizioni parte con un vantaggio enorme su tutto il resto del programma.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara le definizioni a gruppi: prima gli elementi della strada (carreggiata, corsia, banchina), poi gli utenti e i veicoli.</li><li>Per ogni termine chiediti: dove si trova, chi lo può usare, cosa lo distingue dal termine vicino.</li><li>Attenzione alle parole assolute nelle domande — «sempre», «solo», «mai»: spesso rendono falsa un'affermazione quasi giusta.</li><li>Ripassa le coppie che si confondono: fermata e sosta, carreggiata e corsia, banchina e marciapiede.</li><li>Allenati con le domande Vero/Falso dell'argomento e rileggi la spiegazione di ogni errore, non solo il punteggio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Domanda tipica: «La banchina fa parte della carreggiata». È falsa: la banchina è ai margini della strada, fuori dalla carreggiata destinata ai veicoli. Se hai chiaro il disegno della strada — marciapiede, banchina, carreggiata con le sue corsie — domande come questa si risolvono in tre secondi.</p></div><p><strong>Errori da evitare:</strong> memorizzare le definizioni a pappagallo senza visualizzare la strada, confondere banchina e marciapiede, sottovalutare le domande con «sempre» e «solo».</p><p>Un consiglio in più: Disegna una strada su un foglio e colloca ogni elemento al suo posto: un disegno fatto da te vale più di dieci riletture, perché all'esame «vedrai» la risposta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni termine del Codice ha un significato preciso e diverso dall'uso comune.</li><li>Le parole assolute («sempre», «solo») sono il campanello d'allarme delle domande trabocchetto.</li><li>Visualizzare la strada aiuta più della memoria a pappagallo.</li></ul></div>" },
+    { video: "video-lezioni/teoria-patente-b/lezione-13.mp4", pdf: "pdf-lezioni/teoria-patente-b/lezione-13.pdf", t: "Le affermazioni vere: l'elenco di studio da ripassare e stampare", u: "https://vetrinaoccasioni.site/quiz-patente/affermazioni.html" , testo: "<p>Questa lezione è il ripasso finale: l'elenco delle affermazioni vere raccoglie, argomento per argomento, le frasi corrette su cui si costruiscono le domande Vero/Falso. Usalo come verifica generale prima dell'esame: leggi ogni affermazione, coprila e prova a spiegarla con parole tue; dove non ci riesci, lì c'è un argomento da riaprire.</p><p>Per procedere, segui questi passi:</p><ol><li>Lavora l'elenco a blocchi di un argomento alla volta, senza saltare da un tema all'altro.</li><li>Per ogni affermazione chiediti: quale sarebbe la sua versione falsa? Inventare il trabocchetto è il miglior allenamento.</li><li>Segna con un simbolo le affermazioni che sbagli o che non sai spiegare: saranno il tuo ripasso mirato.</li><li>Ripeti il giro a distanza di qualche giorno: ciò che ricordi dopo una pausa è ciò che saprai all'esame.</li><li>La sera prima dell'esame fai un solo giro leggero dell'elenco e poi riposa: la memoria si consolida dormendo.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Uno studente trasforma ogni affermazione vera in una domanda da fare a sé stesso — «perché è vero che...?» — e si accorge che su 200 affermazioni non sa spiegarne 15: il ripasso finale diventa breve e chirurgico, e all'esame quelle 15 non fanno più paura.</p></div><p><strong>Errori da evitare:</strong> leggere l'elenco come un giornale, senza mai verificare di saper spiegare, segnare tutto come «difficile» senza distinguere, studiare l'elenco la notte prima per la prima volta.</p><p>Un consiglio in più: Stampa l'elenco e tienilo dove ripassi: cancellare a penna le affermazioni ormai sicure e vedere la lista accorciarsi è la motivazione migliore nell'ultima settimana.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'elenco delle affermazioni vere è la mappa finale di tutto il programma.</li><li>Saper spiegare il «perché» vale più di ricordare la frase.</li><li>Il ripasso mirato lavora solo sui punti non ancora sicuri.</li></ul></div>" }
   ],
   soglia: 80,
   domande: [
@@ -2065,6 +2068,1239 @@ window.ACC_CORSI = [
       ],
       "corretta": 1,
       "perche": "Se il valore sei tu — voce, giudizio, firma — l'AI resta in panchina; altrimenti accelera pure."
+    }
+  ]
+},
+{
+  "id": "contabilita-semplice-attivita",
+  "area": "amministrazione",
+  "stato": "attivo",
+  "titolo": "Contabilità semplice per piccole attività",
+  "livello": "Base",
+  "descrizione": "Le basi della contabilità spiegate con parole semplici per negozi, artigiani e piccole attività: entrate e uscite, fatture, IVA e i registri da tenere in ordine, senza diventare commercialisti. Questo corso è formazione pratica: non sostituisce il commercialista e non abilita a prestazioni professionali riservate.",
+  "lezioni": [
+    { "video": "video-lezioni/contabilita-semplice-attivita/lezione-1.mp4", "pdf": "pdf-lezioni/contabilita-semplice-attivita/lezione-1.pdf",
+      "t": "Entrate, uscite e la differenza tra soldi e guadagno",
+      "testo": "<p>Il primo equivoco da chiarire: i soldi in cassa non sono il guadagno. Il guadagno è ciò che resta dopo aver pagato tutto ciò che serve a far funzionare l'attività: merce, affitto, bollette, tasse. Tenere distinti incassi, costi e risultato è la base di ogni contabilità, anche della più semplice.</p><p>Per procedere, segui questi passi:</p><ol><li>Registra ogni giorno incassi e pagamenti, senza rimandare al fine settimana.</li><li>Dividi i costi in famiglie: merce, locali, utenze, personale, tasse e contributi.</li><li>A fine mese fai la sottrazione onesta: incassi meno tutti i costi del mese.</li><li>Tieni separati i soldi dell'attività da quelli personali: conti e carte distinti aiutano moltissimo.</li><li>Segna anche i costi «invisibili»: usura degli attrezzi, scorte che scadono, tempo tuo.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un bar incassa 9.000 euro in un mese e il titolare si sente ricco. Facendo i conti con calma — merce, affitto, bollette, collaboratore, tasse — restano 1.100 euro. Non è una delusione: è la prima fotografia vera della sua attività, e da lì può decidere prezzi e orari con la testa.</p></div><p><strong>Errori da evitare:</strong> confondere l'incasso col guadagno, dimenticare i costi annuali (assicurazioni, tasse) nel conto mensile, pagare spese personali con la cassa dell'attività.</p><p>Un consiglio in più: Fai il «conto della serva» ogni mese, lo stesso giorno: trenta minuti con le carte in ordine valgono più di qualsiasi sensazione sull'andamento.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Incasso non è guadagno: il guadagno è ciò che resta dopo tutti i costi.</li><li>Registrare ogni giorno costa minuti; ricostruire a fine anno costa giorni.</li><li>Soldi dell'attività e soldi personali vanno tenuti separati.</li></ul></div>"
+    },
+    { "video": "video-lezioni/contabilita-semplice-attivita/lezione-2.mp4", "pdf": "pdf-lezioni/contabilita-semplice-attivita/lezione-2.pdf",
+      "t": "La fattura: cosa deve contenere e come si conserva",
+      "testo": "<p>La fattura è il documento centrale dell'attività: racconta chi vende, chi compra, cosa, quanto e con quale IVA. Una fattura sbagliata o persa crea problemi con i clienti e con il fisco. Oggi la fattura elettronica passa dal Sistema di Interscambio, ma le regole di contenuto e conservazione restano compito tuo.</p><p>Per procedere, segui questi passi:</p><ol><li>Controlla sempre i dati essenziali: date, numero progressivo, dati di chi vende e di chi compra, partita IVA.</li><li>Descrivi beni e servizi in modo comprensibile: «prestazione» da solo non dice nulla.</li><li>Applica l'aliquota IVA corretta al tipo di bene o servizio e indica eventuali esenzioni.</li><li>Conserva fatture emesse e ricevute in ordine cronologico, in digitale, con una copia di sicurezza.</li><li>Le note di credito correggono le fatture sbagliate: non si cancella mai una fattura già emessa.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un artigiano emette una fattura con la partita IVA del cliente sbagliata di una cifra. Il cliente se ne accorge a fine anno e chiede la correzione: nota di credito e nuova fattura risolvono tutto, ma solo perché l'artigiano aveva conservato ogni documento e ha potuto ricostruire l'operazione.</p></div><p><strong>Errori da evitare:</strong> numerare le fatture «a salti» senza motivo, descrivere le prestazioni in modo generico, buttare gli scontrini e le ricevute pensando che conti solo la fattura.</p><p>Un consiglio in più: Una volta al mese, prendi tre fatture a caso e rileggile come farebbe un estraneo: se capisce tutto lui, la fattura è fatta bene.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>La fattura racconta l'operazione per intero: chi, cosa, quanto, quale IVA.</li><li>Gli errori si correggono con nota di credito, mai cancellando.</li><li>Conservazione ordinata e copia di sicurezza sono obbligatorie e salvano tempo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/contabilita-semplice-attivita/lezione-3.mp4", "pdf": "pdf-lezioni/contabilita-semplice-attivita/lezione-3.pdf",
+      "t": "L'IVA spiegata semplice: quella che incassi e quella che paghi",
+      "testo": "<p>L'IVA è un'imposta sui consumi che l'attività incassa dai clienti e versa allo Stato, detraendo quella pagata ai fornitori. Non è un costo né un ricavo: è denaro di passaggio, e trattarlo come proprio è l'errore più pericoloso per una piccola attività. Il meccanismo si capisce con un esempio numerico piccolo.</p><p>Per procedere, segui questi passi:</p><ol><li>Quando vendi, l'IVA che aggiungi al prezzo è IVA a debito: la devi allo Stato.</li><li>Quando compri per l'attività, l'IVA che paghi è IVA a credito: la detrai da quella dovuta.</li><li>Periodicamente si fa la differenza: se il debito supera il credito, versi la differenza; altrimenti resti a credito.</li><li>Metti da parte l'IVA incassata man mano: un conto o un salvadanaio separato evita sorprese alla liquidazione.</li><li>I regimi agevolati (come il forfettario) funzionano in modo diverso: verifica col commercialista quale regime hai e cosa comporta.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negoziante vende in un mese merce per 10.000 euro più IVA al 22%: incassa 2.200 euro di IVA che non sono suoi. Nello stesso mese ha pagato 900 euro di IVA ai fornitori: dovrà versare 1.300 euro. Chi ha speso tutti i 2.200 si trova scoperto; chi li ha accantonati paga senza affanno.</p></div><p><strong>Errori da evitare:</strong> considerare l'IVA incassata come guadagno, dimenticare le scadenze di liquidazione, mescolare acquisti personali e dell'attività perdendo IVA detraibile.</p><p>Un consiglio in più: Ogni volta che incassi, sposta mentalmente (e materialmente) la quota IVA in un angolo separato: è il gesto singolo più protettivo per la cassa di una piccola attività.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'IVA è denaro di passaggio: si incassa per lo Stato, detraendo quella pagata.</li><li>Debito meno credito = importo da versare (o credito da riportare).</li><li>Accantonare l'IVA man mano evita le crisi alle scadenze.</li></ul></div>"
+    },
+    { "video": "video-lezioni/contabilita-semplice-attivita/lezione-4.mp4", "pdf": "pdf-lezioni/contabilita-semplice-attivita/lezione-4.pdf",
+      "t": "Registri e scadenze: il calendario che ti salva",
+      "testo": "<p>Una piccola attività vive di scadenze: liquidazioni IVA, versamenti, dichiarazioni, pagamenti ai fornitori. Non serve memoria prodigiosa: serve un calendario unico dove ogni scadenza entra appena nasce, con qualche giorno di anticipo rispetto alla data vera. Il disordine sulle date è la causa più comune di sanzioni evitabili.</p><p>Per procedere, segui questi passi:</p><ol><li>Crea un calendario unico (cartaceo o digitale) per tutte le scadenze dell'attività.</li><li>Inserisci ogni scadenza con un preavviso: tre giorni prima per i pagamenti, una settimana per i documenti da preparare.</li><li>Tieni una cartella «da consegnare al commercialista» dove metti i documenti man mano che arrivano.</li><li>A inizio mese, guarda le quattro settimane avanti e prepara ciò che serve con calma.</li><li>Dopo ogni scadenza rispettata, segna già quella successiva: le scadenze sono quasi tutte ricorrenti.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una parrucchiera riceve una sanzione per un versamento in ritardo di due giorni: non mancavano i soldi, mancava il promemoria. Da quel mese usa un calendario da parete con le scadenze cerchiate in rosso e gli anticipi in blu: in due anni, mai più un ritardo.</p></div><p><strong>Errori da evitare:</strong> affidarsi alla memoria, tenere le scadenze sparse tra messaggi e foglietti, consegnare i documenti al commercialista tutti insieme all'ultimo giorno.</p><p>Un consiglio in più: Consegna i documenti al commercialista un po' alla volta durante l'anno, non in un'unica scatola a dicembre: lui lavora meglio e tu scopri gli errori quando sono ancora correggibili.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Un solo calendario, con anticipi scritti: la memoria non è un sistema.</li><li>I documenti si raccolgono man mano, in un'unica cartella.</li><li>Ogni scadenza rispettata genera subito la successiva.</li></ul></div>"
+    },
+    { "video": "video-lezioni/contabilita-semplice-attivita/lezione-5.mp4", "pdf": "pdf-lezioni/contabilita-semplice-attivita/lezione-5.pdf",
+      "t": "Prezzi e margini: quanto devi guadagnare su ciò che vendi",
+      "testo": "<p>Mettere un prezzo «a sensazione» è il modo più rapido per lavorare tanto e guadagnare poco. Il prezzo deve coprire il costo del prodotto, la quota di costi fissi dell'attività e lasciare un margine. Il calcolo non richiede formule difficili: richiede onestà sui costi e qualche divisione fatta bene.</p><p>Per procedere, segui questi passi:</p><ol><li>Calcola il costo completo di ciò che vendi: acquisto, trasporto, imballo, tempo di lavorazione.</li><li>Stima i costi fissi mensili e dividili per il numero di vendite attese: ottieni la quota da caricare su ogni vendita.</li><li>Somma costo e quota fissa: sotto quel prezzo stai perdendo, anche se la cassa si riempie.</li><li>Confronta il prezzo risultante col mercato: se è troppo alto, lavora sui costi o sul valore percepito, non sul margine a caso.</li><li>Rivedi i prezzi quando cambiano i costi: un listino vecchio con costi nuovi è una perdita silenziosa.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un hobbista vende oggetti fatti a mano a 15 euro «perché il materiale costa 5». Contando tempo, attrezzi, imballo e spedizione scopre che il costo vero è 17: ogni vendita lo impoveriva. Riallinea il prezzo a 24 euro spiegando la lavorazione: vende un po' meno, ma finalmente guadagna.</p></div><p><strong>Errori da evitare:</strong> copiare i prezzi dei concorrenti senza conoscere i propri costi, non contare mai il proprio tempo, avere paura di alzare i prezzi anche quando i costi sono aumentati per tutti.</p><p>Un consiglio in più: Scrivi per ogni prodotto una mini-scheda con costo, prezzo e margine: quando un fornitore rincara, saprai in un minuto quali prezzi ritoccare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il prezzo copre costo, quota di costi fissi e margine: tutti e tre.</li><li>Il proprio tempo è un costo, anche se non arriva una fattura.</li><li>Listini vecchi con costi nuovi producono perdite silenziose.</li></ul></div>"
+    },
+    { "video": "video-lezioni/contabilita-semplice-attivita/lezione-6.mp4", "pdf": "pdf-lezioni/contabilita-semplice-attivita/lezione-6.pdf",
+      "t": "Col commercialista: preparare i documenti e capire le sue risposte",
+      "testo": "<p>Il commercialista è un alleato, non un mago: lavora bene se riceve documenti ordinati e domande chiare, e le sue risposte si capiscono se si conoscono le parole base. Questo corso non sostituisce la sua consulenza: ti insegna a preparare il materiale, a porre domande precise e a non firmare mai ciò che non hai capito.</p><p>Per procedere, segui questi passi:</p><ol><li>Porta i documenti in ordine cronologico e completi: fatture, estratti conto, contratti, avvisi.</li><li>Prepara le domande per iscritto prima dell'incontro: in studio la metà delle domande si dimentica.</li><li>Chiedi sempre «cosa devo fare io, entro quando»: ogni risposta deve chiudersi con un'azione e una data.</li><li>Se una parola non ti è chiara — acconto, saldo, detrazione, deduzione — chiedi un esempio numerico piccolo.</li><li>Conserva le risposte importanti per iscritto: una email di riepilogo dopo l'incontro evita malintesi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un giovane artigiano esce dallo studio con tre compiti chiari scritti sul taccuino: documenti da portare, data del versamento, importo stimato. L'anno prima, senza appunti, aveva dimenticato un documento e pagato una mora: la differenza non era la bravura del commercialista, ma il metodo del cliente.</p></div><p><strong>Errori da evitare:</strong> arrivare con la scatola di documenti in disordine la settimana della scadenza, annuire senza capire, chiedere consigli «al volo» per decisioni grandi come aprire o chiudere un'attività.</p><p>Un consiglio in più: Dopo ogni incontro, scrivi in cinque righe cosa hai capito e cosa devi fare: se non riesci a scriverlo, non lo hai capito, e vale la pena richiamare subito.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Documenti ordinati e domande scritte: metà del lavoro è preparazione.</li><li>Ogni risposta utile finisce con un'azione e una data.</li><li>Mai firmare o decidere ciò che non sai spiegare con parole tue.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Che cos'è il guadagno di un'attività?",
+      "opzioni": [
+        "Gli incassi del mese",
+        "Ciò che resta dopo aver pagato tutti i costi",
+        "I soldi presenti in cassa"
+      ],
+      "corretta": 1,
+      "perche": "Il guadagno è il risultato: incassi meno tutti i costi, compresi quelli meno visibili."
+    },
+    {
+      "q": "Perché tenere separati soldi dell'attività e soldi personali?",
+      "opzioni": [
+        "È vietato averli insieme per legge in ogni caso",
+        "Per capire davvero come va l'attività ed evitare confusione nei conti",
+        "Per pagare meno tasse automaticamente"
+      ],
+      "corretta": 1,
+      "perche": "La separazione rende leggibili i conti e previene errori e fraintendimenti."
+    },
+    {
+      "q": "Come si corregge una fattura elettronica già emessa con un errore?",
+      "opzioni": [
+        "Si cancella dal sistema",
+        "Si emette una nota di credito e, se serve, una nuova fattura corretta",
+        "Si modifica a penna la stampa"
+      ],
+      "corretta": 1,
+      "perche": "Le fatture emesse non si cancellano: si stornano con nota di credito."
+    },
+    {
+      "q": "Che cos'è l'IVA per una piccola attività?",
+      "opzioni": [
+        "Un guadagno aggiuntivo sul prezzo",
+        "Denaro di passaggio: si incassa per lo Stato detraendo l'IVA pagata ai fornitori",
+        "Una tassa annuale fissa"
+      ],
+      "corretta": 1,
+      "perche": "IVA a debito meno IVA a credito: la differenza si versa (o resta a credito)."
+    },
+    {
+      "q": "Qual è il gesto più protettivo per la cassa rispetto all'IVA?",
+      "opzioni": [
+        "Spendere subito l'IVA incassata",
+        "Accantonarla man mano, separata dai soldi disponibili",
+        "Pensarci solo alla liquidazione"
+      ],
+      "corretta": 1,
+      "perche": "Accantonare l'IVA evita di trovarsi scoperti alle scadenze di versamento."
+    },
+    {
+      "q": "Qual è il sistema affidabile per non perdere le scadenze?",
+      "opzioni": [
+        "La memoria",
+        "Un calendario unico con le scadenze inserite in anticipo",
+        "Aspettare gli avvisi"
+      ],
+      "corretta": 1,
+      "perche": "Calendario unico e preavvisi scritti: la memoria da sola non basta."
+    },
+    {
+      "q": "Nel calcolo di un prezzo, cosa non deve mai mancare?",
+      "opzioni": [
+        "Solo il costo del materiale",
+        "Costo del prodotto, quota dei costi fissi e margine",
+        "Il prezzo del concorrente più economico"
+      ],
+      "corretta": 1,
+      "perche": "Sotto costo+fissi si perde anche se la cassa si riempie."
+    },
+    {
+      "q": "Il tempo di lavoro di chi vende va contato nei costi?",
+      "opzioni": [
+        "No, il tempo proprio è gratis",
+        "Sì: è un costo reale anche senza fattura",
+        "Solo se si ha un dipendente"
+      ],
+      "corretta": 1,
+      "perche": "Non contare il proprio tempo falsifica margini e prezzi."
+    },
+    {
+      "q": "Come si prepara bene un incontro col commercialista?",
+      "opzioni": [
+        "Portando i documenti in disordine all'ultimo momento",
+        "Con documenti ordinati e domande scritte",
+        "Delegando tutto senza domande"
+      ],
+      "corretta": 1,
+      "perche": "Preparazione e domande scritte rendono la consulenza utile e verificabile."
+    },
+    {
+      "q": "Cosa deve chiudere ogni risposta del commercialista?",
+      "opzioni": [
+        "Una frase generica di rassicurazione",
+        "Un'azione precisa a tuo carico e una data",
+        "Un nuovo appuntamento vago"
+      ],
+      "corretta": 1,
+      "perche": "Azione e scadenza trasformano il consiglio in lavoro fatto."
+    }
+  ]
+},
+{
+  "id": "busta-paga-senza-segreti",
+  "area": "amministrazione",
+  "stato": "attivo",
+  "titolo": "Busta paga senza segreti: leggerla e capirla",
+  "livello": "Base",
+  "descrizione": "Impara a leggere la busta paga voce per voce: retribuzione lorda, contributi, IRPEF, trattenute, netto, TFR e ferie. Un corso pratico per dipendenti e piccoli datori di lavoro, per capire cosa stai ricevendo (o pagando) e accorgerti degli errori. Formazione informativa: per casi personali vale sempre il consulente del lavoro.",
+  "lezioni": [
+    { "video": "video-lezioni/busta-paga-senza-segreti/lezione-1.mp4", "pdf": "pdf-lezioni/busta-paga-senza-segreti/lezione-1.pdf",
+      "t": "L'anatomia della busta paga: le tre zone del cedolino",
+      "testo": "<p>La busta paga sembra un muro di sigle, ma ha una struttura semplice: in alto i dati (azienda, dipendente, periodo, inquadramento), al centro le voci che compongono la retribuzione, in basso i totali: lordo, trattenute e netto. Imparare a orientarsi nelle tre zone trasforma un documento ostile in una fotografia leggibile del tuo lavoro.</p><p>Per procedere, segui questi passi:</p><ol><li>Parti dai dati in alto: verifica nome, periodo, livello e anzianità: gli errori nascono spesso lì.</li><li>Segui le voci centrali: paga base, contingenza, scatti, eventuali superminimi e straordinari.</li><li>Distingui le voci positive (ciò che maturi) da quelle negative (trattenute e contributi).</li><li>Arriva ai totali: totale lordo, totale trattenute, netto in busta.</li><li>Controlla in fondo i contatori: ferie e permessi residui, TFR maturato.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una commessa confronta due buste paga e nota un netto diverso a parità di ore. Leggendo le zone con calma scopre che in una manca la voce degli straordinari di un sabato: con il cedolino in mano e la voce evidenziata, l'ufficio corregge il mese dopo senza discussioni.</p></div><p><strong>Errori da evitare:</strong> guardare solo il netto finale, ignorare i contatori di ferie e TFR per anni, non segnalare subito un dato anagrafico o un livello sbagliato.</p><p>Un consiglio in più: Conserva tutte le buste paga in una cartella unica, cartacea o digitale: sono la prova della tua vita lavorativa e servono per pensione, mutui e verifiche.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Tre zone: dati, voci, totali. Si legge dall'alto in basso.</li><li>Il netto si capisce solo seguendo le voci che lo compongono.</li><li>Ferie, permessi e TFR stanno in fondo: vanno controllati ogni mese.</li></ul></div>"
+    },
+    { "video": "video-lezioni/busta-paga-senza-segreti/lezione-2.mp4", "pdf": "pdf-lezioni/busta-paga-senza-segreti/lezione-2.pdf",
+      "t": "Dal lordo al netto: contributi e IRPEF senza paura",
+      "testo": "<p>Tra lordo e netto ci sono due grandi passaggi: i contributi previdenziali a carico del lavoratore (circa il 9,19% in molti casi, ma la percentuale varia) e l'IRPEF, l'imposta sul reddito calcolata a scaglioni con le detrazioni. Capire questi due passaggi spiega perché il netto non è mai una percentuale fissa del lordo.</p><p>Per procedere, segui questi passi:</p><ol><li>Trova sul cedolino la base imponibile previdenziale: è il lordo su cui si calcolano i contributi.</li><li>Individua la trattenuta contributiva del lavoratore e quella figurativa dell'azienda (i contributi totali costano molto più di quanto vedi trattenuto).</li><li>Passa all'imponibile fiscale: lordo meno i contributi del lavoratore.</li><li>L'IRPEF si applica a scaglioni: aliquote crescenti su fette di reddito, poi si sottraggono le detrazioni da lavoro dipendente e per familiari.</li><li>Ricorda il conguaglio di fine anno: durante l'anno l'IRPEF è un acconto stimato, a dicembre (o a fine rapporto) si fa il conto vero.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Due colleghi con lo stesso lordo hanno netti diversi: uno ha figli a carico e relative detrazioni, l'altro no. Non è un errore del cedolino: è il sistema delle detrazioni che personalizza l'imposta. Capirlo evita confronti sbagliati e sospetti inutili.</p></div><p><strong>Errori da evitare:</strong> calcolare il netto «a percentuale» uguale per tutti, spaventarsi per il conguaglio di dicembre senza sapere che è un ricalcolo normale, confondere contributi (pensione e prestazioni) con imposte (IRPEF).</p><p>Un consiglio in più: Se un mese il netto cambia senza che cambi il lordo, cerca la voce diversa: straordinari, assenze, conguagli e addizionali spiegano quasi ogni variazione.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Contributi prima, IRPEF dopo: l'ordine dei passaggi è sempre questo.</li><li>L'IRPEF è a scaglioni e con detrazioni: il netto è personale, non una percentuale fissa.</li><li>Il conguaglio annuale ricalcola l'acconto: può dare credito o debito.</li></ul></div>"
+    },
+    { "video": "video-lezioni/busta-paga-senza-segreti/lezione-3.mp4", "pdf": "pdf-lezioni/busta-paga-senza-segreti/lezione-3.pdf",
+      "t": "Ferie, permessi e tredicesima: i diritti che maturano",
+      "testo": "<p>Ferie, permessi e mensilità aggiuntive maturano mese per mese e compaiono sul cedolino in voci e contatori che pochi leggono. Sapere quanto maturi e quanto hai usato ti permette di pianificare riposi e spese senza sorprese, e di accorgerti se qualcosa non torna prima che diventi un problema.</p><p>Per procedere, segui questi passi:</p><ol><li>Le ferie maturano in ratei mensili: per legge almeno quattro settimane l'anno, di cui due da godere nell'anno di maturazione.</li><li>I permessi (ROL ed ex festività, secondo il contratto) hanno contatori separati dalle ferie: non confonderli.</li><li>La tredicesima matura in dodicesimi: ogni mese di lavoro ne costruisce un pezzetto, pagato a dicembre (o a rate, se previsto).</li><li>Controlla i residui: ferie non godute oltre i termini possono andare perse secondo contratto e accordi.</li><li>In caso di assenze lunghe (malattia, maternità) i ratei possono ridursi secondo le regole del contratto collettivo.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un magazziniere scopre a novembre di avere ancora tre settimane di ferie dell'anno prima in scadenza. Parlando per tempo col responsabile, le pianifica tra dicembre e gennaio invece di perderle: bastava leggere il contatore in fondo alla busta paga di ottobre.</p></div><p><strong>Errori da evitare:</strong> non guardare mai i contatori finché non scoppia il problema, confondere ferie e permessi, pensare che la tredicesima sia un regalo dell'azienda e non retribuzione maturata.</p><p>Un consiglio in più: Segna sul calendario, a ogni busta paga, i residui di ferie e permessi: un numero al mese e la situazione resta sempre sotto controllo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ferie e permessi maturano a ratei e hanno contatori separati.</li><li>La tredicesima è retribuzione maturata mese per mese.</li><li>I residui si pianificano prima delle scadenze, non dopo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/busta-paga-senza-segreti/lezione-4.mp4", "pdf": "pdf-lezioni/busta-paga-senza-segreti/lezione-4.pdf",
+      "t": "Straordinari, trasferte e altre voci variabili",
+      "testo": "<p>La parte variabile della busta paga — straordinari, lavoro festivo e notturno, trasferte, premi — è quella dove nascono più errori e più domande. Ogni voce ha una maggiorazione o una regola fiscale propria, stabilita dal contratto collettivo. Imparare a riconoscerle ti permette di verificare se ore e rimborsi corrispondono alla realtà.</p><p>Per procedere, segui questi passi:</p><ol><li>Segna le tue ore in un registro personale: straordinari e festivi vanno annotati il giorno stesso.</li><li>Verifica le maggiorazioni: lo straordinario feriale, festivo e notturno hanno percentuali diverse secondo il contratto.</li><li>Distingui le trasferte: rimborso spese documentato, indennità e diaria hanno trattamenti fiscali diversi.</li><li>Controlla i premi: alcuni sono tassati ordinariamente, altri (premi di risultato con accordi) possono avere imposta agevolata.</li><li>Se una voce non torna, chiedi spiegazione con i tuoi appunti alla mano: numeri contro numeri, senza polemiche.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un autista di consegne annota per un mese orari e trasferte su un quaderno. Confrontando la busta paga trova due trasferte non conteggiate: l'amministrazione verifica, conferma e corregge con un conguaglio il mese successivo. Il quaderno è costato due minuti al giorno.</p></div><p><strong>Errori da evitare:</strong> fidarsi della memoria a fine mese, non sapere quale contratto collettivo si applica, considerare i rimborsi spese come stipendio (sono restituzioni, non reddito, se documentati).</p><p>Un consiglio in più: Fotografa turni e cartellini quando puoi: una prova semplice e datata risolve quasi ogni contestazione sulle ore.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Le voci variabili si verificano con un registro personale delle ore.</li><li>Ogni maggiorazione dipende dal contratto collettivo applicato.</li><li>Rimborsi documentati e retribuzione sono cose diverse.</li></ul></div>"
+    },
+    { "video": "video-lezioni/busta-paga-senza-segreti/lezione-5.mp4", "pdf": "pdf-lezioni/busta-paga-senza-segreti/lezione-5.pdf",
+      "t": "Errori in busta paga: come accorgersene e come muoversi",
+      "testo": "<p>Gli errori in busta paga esistono: livelli sbagliati, scatti mancanti, straordinari non conteggiati, detrazioni non applicate. La buona notizia è che quasi tutti si correggono se vengono segnalati con metodo: verifica, documenti, richiesta scritta e pazienza. Questo corso ti dà la procedura, non le scorciatoie.</p><p>Per procedere, segui questi passi:</p><ol><li>Confronta il cedolino con contratto, lettera di assunzione e tuoi registri di ore e assenze.</li><li>Isola l'errore: quale voce, quale mese, quale differenza in euro. Una segnalazione precisa vale dieci lamentele generiche.</li><li>Segnala per iscritto (email) all'ufficio paghe o al consulente, allegando i documenti: la traccia scritta protegge entrambi.</li><li>La correzione avviene di norma con un conguaglio nei mesi successivi: verifica che arrivi e che sia quella concordata.</li><li>Per i casi seri o irrisolti esistono sindacati, consulenti del lavoro e ispettorato: usali con la documentazione ordinata.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un'impiegata nota che dopo un passaggio di livello la paga base non è cambiata. Scrive un'email breve con contratto e cedolini a confronto: l'ufficio riconosce l'errore, corregge e versa gli arretrati in due mesi. La forma scritta e i numeri precisi hanno fatto la differenza.</p></div><p><strong>Errori da evitare:</strong> lasciar correre per anni («tanto sono pochi euro»: con gli arretrati diventano molti), protestare solo a voce senza documenti, confondere un conguaglio fiscale legittimo con un errore.</p><p>Un consiglio in più: Fai una verifica completa una volta l'anno — livello, scatti, residui, TFR — come una revisione: dieci minuti che proteggono migliaia di euro nel tempo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Errore trovato = voce, mese e differenza precisi, segnalati per iscritto.</li><li>Le correzioni viaggiano come conguagli: vanno verificati all'arrivo.</li><li>La documentazione ordinata è la tua forza in ogni passaggio.</li></ul></div>"
+    },
+    { "video": "video-lezioni/busta-paga-senza-segreti/lezione-6.mp4", "pdf": "pdf-lezioni/busta-paga-senza-segreti/lezione-6.pdf",
+      "t": "TFR e pensione: le voci «lontane» che contano oggi",
+      "testo": "<p>In fondo alla busta paga crescono due tesori lontani: il TFR, che matura ogni mese e si riceve a fine rapporto (o in anticipo nei casi previsti), e i contributi che costruiscono la pensione. Sembrano cose da vecchi; in realtà le scelte di oggi — come destinare il TFR a un fondo pensione — cambiano i numeri di domani.</p><p>Per procedere, segui questi passi:</p><ol><li>Il TFR matura ogni anno in misura pari alla retribuzione divisa per 13,5 circa, e si rivaluta nel tempo.</li><li>Puoi lasciare il TFR in azienda o destinarlo a un fondo pensione: la scelta ha effetti fiscali e di rendimento diversi, da valutare con calma e informazioni complete.</li><li>I contributi versati (tanti li paga l'azienda, oltre la tua quota) alimentano la tua posizione INPS: l'estratto conto contributivo si controlla online.</li><li>Verifica periodicamente l'estratto conto INPS: periodi mancanti si segnalano meglio da giovani che alla vigilia della pensione.</li><li>Il cedolino unico annuale (CU) riassume redditi e contributi dell'anno: conservalo con le buste paga.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una lavoratrice di 35 anni controlla per curiosità l'estratto conto contributivo e trova un buco di sei mesi di un vecchio lavoro. Con buste paga conservate e un accesso al patronato, il periodo viene ricostruito: scoperto a 65 anni, sarebbe stato molto più difficile.</p></div><p><strong>Errori da evitare:</strong> pensare che TFR e pensione «si sistemino da soli», non conservare CU e cedolini, scegliere la destinazione del TFR senza confrontare costi e fiscalità.</p><p>Un consiglio in più: Una volta l'anno, nella stessa settimana, controlla estratto conto INPS e cartella dei cedolini: è la manutenzione ordinaria della tua vita lavorativa.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il TFR matura ogni mese: è retribuzione differita, non un bonus.</li><li>La destinazione del TFR è una scelta con effetti lunghi: va informata.</li><li>L'estratto conto contributivo si verifica da giovani, non alla fine.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Quali sono le tre zone della busta paga?",
+      "opzioni": [
+        "Foto, firma e timbro",
+        "Dati in alto, voci al centro, totali e contatori in basso",
+        "Solo il netto"
+      ],
+      "corretta": 1,
+      "perche": "Dati, voci e totali: si legge dall'alto in basso seguendo questa struttura."
+    },
+    {
+      "q": "Qual è l'ordine corretto dal lordo al netto?",
+      "opzioni": [
+        "IRPEF, poi contributi",
+        "Contributi del lavoratore, poi IRPEF sull'imponibile residuo",
+        "Solo le addizionali"
+      ],
+      "corretta": 1,
+      "perche": "Prima i contributi previdenziali, poi l'IRPEF calcolata su lordo meno contributi."
+    },
+    {
+      "q": "Perché due colleghi con lo stesso lordo possono avere netti diversi?",
+      "opzioni": [
+        "Il cedolino è sempre sbagliato",
+        "Detrazioni e situazioni personali rendono l'IRPEF individuale",
+        "Dipende dal mese di nascita"
+      ],
+      "corretta": 1,
+      "perche": "Detrazioni da lavoro e per familiari personalizzano l'imposta."
+    },
+    {
+      "q": "Che cos'è il conguaglio di fine anno?",
+      "opzioni": [
+        "Una multa",
+        "Il ricalcolo dell'IRPEF tra acconti versati e imposta vera",
+        "Un premio aziendale"
+      ],
+      "corretta": 1,
+      "perche": "Durante l'anno l'IRPEF è stimata; il conguaglio pareggia i conti e può dare credito o debito."
+    },
+    {
+      "q": "Come maturano ferie e tredicesima?",
+      "opzioni": [
+        "Tutto a dicembre",
+        "In ratei mensili, mese per mese",
+        "Solo dopo tre anni"
+      ],
+      "corretta": 1,
+      "perche": "Ogni mese costruisce un pezzetto di ferie, permessi e tredicesima."
+    },
+    {
+      "q": "Qual è lo strumento migliore per verificare gli straordinari pagati?",
+      "opzioni": [
+        "La memoria",
+        "Un registro personale delle ore annotato giorno per giorno",
+        "Chiedere ai colleghi"
+      ],
+      "corretta": 1,
+      "perche": "Ore annotate subito e confrontate col cedolino: numeri contro numeri."
+    },
+    {
+      "q": "Come si segnala correttamente un errore in busta paga?",
+      "opzioni": [
+        "A voce, genericamente",
+        "Per iscritto, indicando voce, mese e differenza, con i documenti",
+        "Aspettando anni per cumulare gli arretrati"
+      ],
+      "corretta": 1,
+      "perche": "Segnalazione scritta e precisa: è il modo che porta alla correzione."
+    },
+    {
+      "q": "Cosa sono i rimborsi spese documentati di una trasferta?",
+      "opzioni": [
+        "Stipendio aggiuntivo",
+        "Restituzioni di spese anticipate, non retribuzione",
+        "Un premio"
+      ],
+      "corretta": 1,
+      "perche": "Se documentati, i rimborsi restituiscono spese e non sono reddito."
+    },
+    {
+      "q": "Quanto matura all'incirca di TFR ogni anno?",
+      "opzioni": [
+        "Un mese di stipendio pieno ogni anno per legge",
+        "La retribuzione annua divisa per 13,5 circa, con rivalutazione",
+        "Il 50% del netto"
+      ],
+      "corretta": 1,
+      "perche": "Il TFR si accantona a quote annue pari circa alla retribuzione diviso 13,5."
+    },
+    {
+      "q": "Perché controllare l'estratto conto contributivo INPS da giovani?",
+      "opzioni": [
+        "Non serve mai",
+        "Perché i periodi mancanti si ricostruiscono più facilmente con i documenti alla mano",
+        "Per cambiare le aliquote"
+      ],
+      "corretta": 1,
+      "perche": "Verifiche periodiche evitano buchi contributivi scoperti troppo tardi."
+    }
+  ]
+},
+{
+  "id": "segreteria-amministrativa-pratica",
+  "area": "amministrazione",
+  "stato": "attivo",
+  "titolo": "Segreteria amministrativa: organizzare l'ufficio",
+  "livello": "Intermedio",
+  "descrizione": "Il mestiere della segreteria amministrativa spiegato in pratica: agenda, documenti, fatture elettroniche, archivi, telefonate e accoglienza, con gli strumenti digitali di oggi (e una mano dall'AI, con le regole giuste). Per chi inizia in uno studio o in una piccola azienda e per chi vuole riorganizzare il proprio ufficio.",
+  "lezioni": [
+    { "video": "video-lezioni/segreteria-amministrativa-pratica/lezione-1.mp4", "pdf": "pdf-lezioni/segreteria-amministrativa-pratica/lezione-1.pdf",
+      "t": "Il ruolo della segreteria: il centro di smistamento dell'ufficio",
+      "testo": "<p>La segreteria è il punto dove tutto passa: clienti, documenti, telefonate, scadenze. Chi la gestisce bene non «fa le fotocopie»: tiene insieme le informazioni e fa in modo che ogni cosa arrivi alla persona giusta al momento giusto. Capire questo ruolo è il primo passo per svolgerlo con metodo e farselo riconoscere.</p><p>Per procedere, segui questi passi:</p><ol><li>Disegna la mappa dell'ufficio: chi decide, chi firma, chi paga, chi archivia.</li><li>Elenca i flussi che passano da te: posta, telefonate, appuntamenti, documenti, pagamenti.</li><li>Per ogni flusso stabilisci una regola semplice: dove si registra, chi lo vede, entro quando.</li><li>Tieni un registro unico delle cose in sospeso: ciò che non è scritto non esiste.</li><li>A fine giornata, cinque minuti di riordino: la scrivania di domani si prepara oggi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In un piccolo studio, le fatture da pagare «sparivano» tra email e carta. La segretaria introduce una cartella unica «da lavorare» e un registro dei sospesi: in un mese le telefonate di sollecito dei fornitori si dimezzano, perché nulla resta più invisibile.</p></div><p><strong>Errori da evitare:</strong> tenere tutto a mente senza registrare, far passare documenti importanti senza traccia, diventare il collo di bottiglia facendo da soli cose delegabili con una regola.</p><p>Un consiglio in più: Il tuo strumento simbolo è il registro dei sospesi: una pagina (o un foglio di calcolo) con cosa, di chi, entro quando. Aggiornato ogni giorno, vale più di mille promemoria.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>La segreteria smista informazioni: il valore è nel metodo, non nelle singole faccende.</li><li>Ogni flusso ha una regola: dove si registra, chi lo vede, entro quando.</li><li>Ciò che non è scritto nel registro dei sospesi, non esiste.</li></ul></div>"
+    },
+    { "video": "video-lezioni/segreteria-amministrativa-pratica/lezione-2.mp4", "pdf": "pdf-lezioni/segreteria-amministrativa-pratica/lezione-2.pdf",
+      "t": "Agenda e appuntamenti: il calendario come strumento di lavoro",
+      "testo": "<p>Un'agenda ben tenuta evita doppi appuntamenti, dimenticanze e giornate impossibili. Il segreto non è lo strumento — carta o digitale — ma le regole: ogni appuntamento ha durata, luogo, partecipanti e un promemoria; ogni modifica si comunica subito a tutti gli interessati.</p><p>Per procedere, segui questi passi:</p><ol><li>Usa un solo calendario principale: due agende parallele generano conflitti garantiti.</li><li>Inserisci gli appuntamenti completi: chi, dove, quanto dura, cosa portare.</li><li>Lascia margini tra un impegno e l'altro: gli appuntamenti in fila senza respiro saltano al primo imprevisto.</li><li>Imposta promemoria proporzionati: un'ora prima per le visite, un giorno prima per i viaggi e le pratiche.</li><li>Conferma gli appuntamenti importanti il giorno prima: una telefonata breve salva giornate intere.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Uno studio dentistico riduce le sedute «bucate» dal 20% a quasi zero con una sola abitudine: la segreteria conferma gli appuntamenti del giorno dopo con un messaggio nel pomeriggio. Il calendario non è cambiato; è cambiata la regola di conferma.</p></div><p><strong>Errori da evitare:</strong> accettare appuntamenti «a voce» senza scriverli, non indicare mai la durata stimata, spostare impegni senza avvisare tutti i partecipanti.</p><p>Un consiglio in più: Blocca in agenda anche il tuo lavoro silenzioso (archiviazione, registrazioni): se non è in calendario, verrà sempre invaso da altro.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Un solo calendario principale, completo di durata, luogo e partecipanti.</li><li>Margini tra gli impegni e conferme il giorno prima.</li><li>Anche il lavoro di segreteria va messo in agenda, o non troverà spazio.</li></ul></div>"
+    },
+    { "video": "video-lezioni/segreteria-amministrativa-pratica/lezione-3.mp4", "pdf": "pdf-lezioni/segreteria-amministrativa-pratica/lezione-3.pdf",
+      "t": "Documenti e fattura elettronica: il ciclo ordinato",
+      "testo": "<p>Ordini, documenti di trasporto, fatture, pagamenti: il ciclo documentale è la spina dorsale amministrativa. La segreteria lo governa tenendo ogni documento collegato al precedente e verificando che numeri e importi tornino. Con la fatturazione elettronica il flusso è digitale, ma il controllo resta umano.</p><p>Per procedere, segui questi passi:</p><ol><li>Collega ogni documento al suo predecessore: ordine → consegna → fattura → pagamento.</li><li>Verifica in fattura: dati delle parti, quantità, prezzi concordati, aliquota IVA.</li><li>Registra le fatture in arrivo con data di scadenza di pagamento, non solo di arrivo.</li><li>Archivia per anno e per tipo, con nomi di file parlanti: data, fornitore, numero.</li><li>Segnala subito le fatture che non tornano: un errore fermato in segreteria costa minuti, scoperto dal commercialista costa giorni.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una fattura di un fornitore riporta quantità doppie rispetto al documento di consegna. La segretaria, che archivia i documenti collegati, lo vede in due minuti e chiede la nota di credito prima del pagamento: errore risolto senza tensioni, perché i documenti parlavano da soli.</p></div><p><strong>Errori da evitare:</strong> pagare fatture senza confrontarle con ordini e consegne, archiviare «a mucchio» rimandando l'ordine, registrare le scadenze di pagamento a memoria.</p><p>Un consiglio in più: Adotta una convenzione di nomi file unica e non cambiarla mai: tra tre anni ritroverai ogni documento in dieci secondi, e questo vale oro.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni documento si controlla col suo predecessore: ordine, consegna, fattura, pagamento.</li><li>Le scadenze di pagamento si registrano all'arrivo della fattura.</li><li>Archivio ordinato con nomi parlanti: si costruisce giorno per giorno.</li></ul></div>"
+    },
+    { "video": "video-lezioni/segreteria-amministrativa-pratica/lezione-4.mp4", "pdf": "pdf-lezioni/segreteria-amministrativa-pratica/lezione-4.pdf",
+      "t": "Telefono, email e accoglienza: la voce dell'ufficio",
+      "testo": "<p>Chi risponde al telefono o accoglie alla porta è, per il cliente, l'azienda intera. Professionalità significa poche cose fatte sempre: rispondere presto, presentarsi, ascoltare, annotare, richiamare quando promesso. Anche le email di ufficio seguono regole semplici: oggetto chiaro, una richiesta per messaggio, chiusura con nome e recapiti.</p><p>Per procedere, segui questi passi:</p><ol><li>Rispondi entro pochi squilli, presentandoti con nome dell'attività e tuo.</li><li>Annota durante la telefonata: chi chiama, per chi, cosa chiede, numero per richiamare.</li><li>Non dare mai informazioni che non conosci: prendi il messaggio e fai richiamare da chi sa.</li><li>Nelle email: oggetto che riassume, testo breve con una richiesta chiara, firma completa.</li><li>Chiudi ogni contatto con il passo successivo detto ad alta voce: «La richiamo domani entro le 12».</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un cliente chiama uno studio per una pratica urgente e trova una segretaria che annota tutto e promette richiamata entro un'ora: la richiamata arriva in 40 minuti. Il cliente racconterà quello studio come «gente seria»: la reputazione si costruisce anche così, una telefonata alla volta.</p></div><p><strong>Errori da evitare:</strong> rispondere con il solo «pronto?», promettere richiamate senza annotarle, scrivere email senza oggetto o con cinque argomenti diversi insieme.</p><p>Un consiglio in più: Prepara tre frasi pronte per le situazioni frequenti (attesa, passaggio di chiamata, messaggio): la calma professionale si allena come un copione gentile.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Chi risponde è l'azienda, agli occhi di chi chiama.</li><li>Annotare tutto, promettere solo ciò che si registra.</li><li>Email: oggetto chiaro, una richiesta, firma completa.</li></ul></div>"
+    },
+    { "video": "video-lezioni/segreteria-amministrativa-pratica/lezione-5.mp4", "pdf": "pdf-lezioni/segreteria-amministrativa-pratica/lezione-5.pdf",
+      "t": "Archivio e protocollo: ritrovare tutto in un minuto",
+      "testo": "<p>Un archivio vale quanto la velocità con cui ritrovi un documento. Protocollo in entrata e in uscita, cartelle coerenti, copie di sicurezza: sono abitudini noiose che diventano eroiche il giorno in cui serve «quel documento» davanti a un cliente o a un controllo. Digitale o cartaceo, le regole sono le stesse.</p><p>Per procedere, segui questi passi:</p><ol><li>Numera e data i documenti in arrivo e in partenza (protocollo): ogni pezzo ha un'identità.</li><li>Classifica per poche categorie grandi (clienti, fornitori, banca, fisco, personale) e sotto-cartelle solo dove servono.</li><li>Applica la stessa logica a carta e digitale: specchio tra scaffale e cartelle del computer.</li><li>Fai copie di sicurezza regolari dell'archivio digitale, su un supporto diverso dal computer.</li><li>Ogni anno elimina il superfluo secondo i tempi di conservazione: archivio snello, ricerche veloci.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Durante una verifica, a uno studio viene chiesto un contratto di tre anni prima. La segretaria lo produce in quattro minuti: protocollo, cartella giusta, copia digitale. La verifica si chiude lì; in un ufficio disordinato la stessa richiesta avrebbe occupato una settimana.</p></div><p><strong>Errori da evitare:</strong> creare categorie troppo fantasiose che capisce una persona sola, non fare mai copie di sicurezza, buttare documenti prima dei tempi di conservazione previsti.</p><p>Un consiglio in più: Scrivi le regole dell'archivio in una pagina e affiggila: se domani ti sostituisce qualcuno, l'ufficio deve continuare a funzionare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Protocollo: ogni documento ha numero, data e posto.</li><li>Poche categorie grandi, identiche su carta e digitale.</li><li>Copie di sicurezza su supporto diverso: l'archivio è un patrimonio.</li></ul></div>"
+    },
+    { "video": "video-lezioni/segreteria-amministrativa-pratica/lezione-6.mp4", "pdf": "pdf-lezioni/segreteria-amministrativa-pratica/lezione-6.pdf",
+      "t": "Strumenti digitali e AI in segreteria: aiuto sì, dati al sicuro",
+      "testo": "<p>Fogli di calcolo, modelli di documento, stampa unione e assistenti AI possono dimezzare i tempi della segreteria. La condizione è la stessa di sempre: gli strumenti lavorano su testi e numeri preparati da te, e i dati riservati di clienti e pratiche non si incollano mai in servizi esterni senza regole chiare dell'ufficio.</p><p>Per procedere, segui questi passi:</p><ol><li>Costruisci modelli per i documenti ricorrenti: lettere tipo, solleciti, conferme, con spazi da compilare.</li><li>Usa il foglio di calcolo per elenchi vivi: scadenze, sospesi, rubriche con filtri e ordinamenti.</li><li>La stampa unione trasforma un elenco e un modello in decine di lettere personalizzate senza ricopiare.</li><li>Con l'AI prepara bozze di testi ripetitivi su dati ripuliti: nomi e codici dei clienti restano fuori.</li><li>Verifica sempre l'output: date, importi e nomi si controllano a mano prima di inviare qualsiasi cosa.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>La segretaria di un'associazione prepara con la stampa unione 80 lettere di rinnovo in un pomeriggio, poi usa l'AI per la bozza dell'avviso da affiggere. Il lavoro di una settimana diventa di un giorno, e le ore risparmiate vanno all'accoglienza dei soci.</p></div><p><strong>Errori da evitare:</strong> incollare elenchi di clienti in servizi AI esterni, inviare bozze senza rileggere, creare modelli che capisce solo chi li ha fatti e non aggiornarli mai.</p><p>Un consiglio in più: Tieni una cartella «modelli ufficiali» con data di ultima revisione su ogni modello: gli strumenti aiutano se la base è curata, altrimenti moltiplicano il disordine.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Modelli, fogli di calcolo e stampa unione: il trio che dimezza i tempi.</li><li>AI per le bozze, su dati ripuliti; verifica umana su nomi, date e importi.</li><li>Strumenti curati aiutano; strumenti trascurati moltiplicano gli errori.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Qual è il cuore del lavoro di segreteria?",
+      "opzioni": [
+        "Fare fotocopie",
+        "Smistare informazioni in modo che ogni cosa arrivi alla persona giusta al momento giusto",
+        "Rispondere solo al telefono"
+      ],
+      "corretta": 1,
+      "perche": "Metodo e smistamento: il valore della segreteria è l'organizzazione dei flussi."
+    },
+    {
+      "q": "A cosa serve il registro dei sospesi?",
+      "opzioni": [
+        "A elencare i clienti difficili",
+        "A tenere traccia scritta di cosa è in attesa, di chi e entro quando",
+        "A sostituire l'agenda"
+      ],
+      "corretta": 1,
+      "perche": "Ciò che non è scritto nel registro, rischia di non esistere."
+    },
+    {
+      "q": "Qual è la regola d'oro dell'agenda?",
+      "opzioni": [
+        "Avere due agende, carta e digitale",
+        "Un solo calendario principale, con durata, luogo e partecipanti",
+        "Accettare appuntamenti a voce"
+      ],
+      "corretta": 1,
+      "perche": "Un'unica fonte per gli impegni evita conflitti e dimenticanze."
+    },
+    {
+      "q": "Come si controlla il ciclo documentale?",
+      "opzioni": [
+        "Pagando subito ogni fattura",
+        "Collegando ordine, consegna, fattura e pagamento e verificando che tornino",
+        "Archiviando tutto a fine anno"
+      ],
+      "corretta": 1,
+      "perche": "Ogni documento si verifica col suo predecessore: gli errori si fermano presto."
+    },
+    {
+      "q": "Quando si registra la scadenza di pagamento di una fattura in arrivo?",
+      "opzioni": [
+        "A fine mese",
+        "All'arrivo della fattura",
+        "Quando il fornitore sollecita"
+      ],
+      "corretta": 1,
+      "perche": "La scadenza entra subito nel sistema, con i suoi preavvisi."
+    },
+    {
+      "q": "Cosa deve contenere una buona email d'ufficio?",
+      "opzioni": [
+        "Cinque argomenti in un unico messaggio",
+        "Oggetto chiaro, una richiesta precisa, firma completa",
+        "Solo il testo senza oggetto"
+      ],
+      "corretta": 1,
+      "perche": "Oggetto, una richiesta, firma: la forma breve e chiara fa risparmiare tempo a tutti."
+    },
+    {
+      "q": "Durante una telefonata professionale, cosa è indispensabile?",
+      "opzioni": [
+        "Parlare a lungo",
+        "Annotare chi chiama, per chi, cosa chiede e il numero per richiamare",
+        "Dare comunque una risposta"
+      ],
+      "corretta": 1,
+      "perche": "Annotare e far richiamare da chi sa: mai improvvisare informazioni."
+    },
+    {
+      "q": "A cosa serve il protocollo dei documenti?",
+      "opzioni": [
+        "A complicare l'archivio",
+        "A dare a ogni documento numero, data e collocazione ritrovabile",
+        "A sostituire le copie di sicurezza"
+      ],
+      "corretta": 1,
+      "perche": "Identità e posto per ogni documento: l'archivio si misura in velocità di ritrovamento."
+    },
+    {
+      "q": "Come devono essere carta e digitale in archivio?",
+      "opzioni": [
+        "Due sistemi diversi",
+        "Speculari: stesse categorie e stessa logica",
+        "Solo digitale, la carta si butta"
+      ],
+      "corretta": 1,
+      "perche": "Stessa logica su entrambi i supporti rende l'archivio comprensibile a chiunque."
+    },
+    {
+      "q": "Qual è la regola per usare l'AI in segreteria?",
+      "opzioni": [
+        "Incollarvi gli elenchi completi dei clienti",
+        "Bozze su dati ripuliti e verifica umana di nomi, date e importi",
+        "Farla rispondere da sola ai clienti"
+      ],
+      "corretta": 1,
+      "perche": "Dati riservati fuori, verifica sempre: l'AI accelera, la responsabilità resta tua."
+    }
+  ]
+},
+{
+  "id": "haccp-responsabile-basi",
+  "area": "haccp-sicurezza-alimentare",
+  "stato": "attivo",
+  "titolo": "HACCP per responsabili: il sistema e le sue regole",
+  "livello": "Base",
+  "descrizione": "Il sistema HACCP spiegato in modo chiaro per titolari e responsabili di attività alimentari: pericoli, punti critici, schede, registrazioni e responsabilità. Corso di formazione generale: non sostituisce la formazione obbligatoria prevista dalle norme regionali né il piano di autocontrollo redatto con un tecnico qualificato.",
+  "lezioni": [
+    { "video": "video-lezioni/haccp-responsabile-basi/lezione-1.mp4", "pdf": "pdf-lezioni/haccp-responsabile-basi/lezione-1.pdf",
+      "t": "Perché esiste l'HACCP: prevenire invece di rimediare",
+      "testo": "<p>HACCP significa analisi dei pericoli e punti critici di controllo: un metodo nato per prevenire le contaminazioni degli alimenti invece di scoprirle quando il danno è fatto. Ogni attività che tratta alimenti — dal bar alla macelleria — deve applicarlo con un proprio piano, proporzionato alla sua realtà. Capire la logica del sistema viene prima di qualsiasi scheda.</p><p>Per procedere, segui questi passi:</p><ol><li>Il punto di partenza sono i pericoli: biologici (batteri, virus), chimici (detergenti, allergeni gestiti male) e fisici (corpi estranei).</li><li>Per ogni fase del lavoro — ricevimento, conservazione, preparazione, servizio — si chiede: cosa può andare storto qui?</li><li>Dove un errore può diventare pericoloso per il cliente, lì c'è un punto da controllare con regole precise.</li><li>Il piano HACCP dell'attività descrive pericoli, controlli, limiti e cosa fare quando un limite viene superato.</li><li>Il piano non è un faldone da mostrare ai controlli: è la descrizione scritta di come lavori davvero ogni giorno.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un piccolo alimentari riceve una fornitura di formaggi con temperatura di trasporto troppo alta e la respinge, annotandolo. Quel gesto semplice — controllo al ricevimento, decisione, traccia scritta — è l'HACCP in azione: un pericolo fermato prima di entrare in negozio.</p></div><p><strong>Errori da evitare:</strong> considerare l'HACCP solo «carte per i controlli», copiare il piano di un'altra attività, pensare che riguardi solo le grandi aziende alimentari.</p><p>Un consiglio in più: Cammina nel tuo locale seguendo il percorso del cibo, dall'ingresso al cliente, e a ogni tappa chiediti «cosa può andare storto qui?»: hai appena fatto la prima analisi dei pericoli.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>HACCP = prevenire i pericoli alimentari con controlli pianificati.</li><li>I pericoli sono biologici, chimici e fisici.</li><li>Il piano descrive come lavori davvero, non come vorresti apparire.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-responsabile-basi/lezione-2.mp4", "pdf": "pdf-lezioni/haccp-responsabile-basi/lezione-2.pdf",
+      "t": "I punti critici: temperature, cotture e i limiti che contano",
+      "testo": "<p>Nei punti critici di controllo poche misure decidono la sicurezza: soprattutto le temperature. Frigoriferi, cotture, mantenimenti caldi e raffreddamenti hanno limiti precisi che vanno misurati con strumenti, non giudicati «a occhio». Chi misura e registra comanda il processo; chi va a sensazione lo subisce.</p><p>Per procedere, segui questi passi:</p><ol><li>La conservazione refrigerata degli alimenti deperibili va mantenuta a temperature controllate (di norma non sopra i +4 °C per i prodotti più delicati, secondo le schede tecniche e le norme applicabili).</li><li>La cottura deve portare il cuore del prodotto a temperature che abbattono i batteri pericolosi (di norma almeno +75 °C al cuore per le preparazioni a rischio).</li><li>Il mantenimento caldo dei cibi pronti sta sopra i +60/+65 °C: la fascia tiepida è quella in cui i batteri si moltiplicano più in fretta.</li><li>Il raffreddamento dei cibi cotti deve essere rapido: restare ore a temperatura ambiente è uno degli errori più gravi e più comuni.</li><li>Usa termometri a sonda tarati e puliti: la misura senza strumento è un'opinione.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una gastronomia controlla ogni mattina le temperature dei banchi e le segna sulla scheda. Un lunedì il banco segna +9 °C: gli alimenti vengono spostati, il tecnico chiamato e l'episodio registrato. Senza quella misura, prodotti a rischio sarebbero arrivati ai clienti per giorni.</p></div><p><strong>Errori da evitare:</strong> fidarsi del display del frigorifero senza mai verificare con la sonda, lasciare i cibi cotti a raffreddare «sul banco finché si freddano», scongelare i prodotti a temperatura ambiente per ore.</p><p>Un consiglio in più: Tieni il termometro a sonda sempre nello stesso posto visibile, accanto alle schede: gli strumenti che si devono cercare non si usano, quelli a portata di mano sì.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Nei punti critici decidono le misure, non le sensazioni.</li><li>Freddo controllato, cottura al cuore, caldo sopra la fascia di pericolo, raffreddamento rapido.</li><li>Termometro a sonda: strumento obbligatorio del mestiere.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-responsabile-basi/lezione-3.mp4", "pdf": "pdf-lezioni/haccp-responsabile-basi/lezione-3.pdf",
+      "t": "Schede e registrazioni: la memoria scritta del sistema",
+      "testo": "<p>Ciò che non è registrato, per l'HACCP non è avvenuto. Le schede — temperature, pulizie, ricevimenti, manutenzioni — sono la memoria del sistema e la prova che i controlli si fanno davvero. Vanno compilate al momento del controllo, con valori veri: una scheda compilata «a memoria» a fine mese è un falso che si scopre al primo confronto.</p><p>Per procedere, segui questi passi:</p><ol><li>Ogni scheda ha: cosa si controlla, quando, chi lo fa, il valore trovato e la firma o sigla.</li><li>Compila nel momento del controllo: la temperatura si segna quando la misuri, non la sera.</li><li>Quando un valore esce dai limiti, la scheda deve raccontare anche la correzione: cosa hai fatto degli alimenti e del problema.</li><li>Conserva le schede per il tempo previsto dal piano: sono documenti dell'attività.</li><li>Il responsabile rivede le schede periodicamente: valori sempre identici e perfetti sono un campanello d'allarme, non un vanto.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Durante un controllo, un'attività mostra schede delle temperature compilate con grafia identica e valori identici per un mese intero: l'ispettore capisce subito che sono state scritte in una volta sola. Un'altra attività mostra valori vari, un episodio fuori limite e la correzione annotata: è la seconda a risultare credibile e ben gestita.</p></div><p><strong>Errori da evitare:</strong> compilare le schede in blocco a posteriori, non annotare mai le azioni correttive, buttare le schede vecchie pensando che contino solo le ultime.</p><p>Un consiglio in più: Metti le schede nel punto esatto del controllo — sul frigorifero, accanto al piano di cottura — con la penna legata: la compilazione immediata deve costare zero fatica.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Registrato = avvenuto; non registrato = come se non fosse avvenuto.</li><li>Valori veri e azioni correttive annotate: la credibilità sta nelle imperfezioni gestite.</li><li>Le schede vivono nel punto del controllo, non in un cassetto lontano.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-responsabile-basi/lezione-4.mp4", "pdf": "pdf-lezioni/haccp-responsabile-basi/lezione-4.pdf",
+      "t": "Pulizia e sanificazione: due operazioni diverse",
+      "testo": "<p>Pulire e sanificare non sono sinonimi: la pulizia rimuove lo sporco visibile, la sanificazione riduce i microrganismi sulle superfici. Una superficie sporca non si può sanificare bene, e i prodotti vanno usati alle diluizioni e con i tempi di contatto previsti dalle etichette. Il piano di pulizia dice cosa, come, quando e chi.</p><p>Per procedere, segui questi passi:</p><ol><li>Separa le fasi: rimozione dello sporco grossolano, detersione, risciacquo, sanificazione, asciugatura.</li><li>Rispetta diluizioni e tempi di contatto dei prodotti: «più concentrato» non significa più efficace, e può lasciare residui chimici.</li><li>I prodotti chimici si conservano separati dagli alimenti, etichettati e mai travasati in bottiglie alimentari.</li><li>Panni e attrezzi diversi per zone diverse (bagni, cucina, superfici a contatto con alimenti): codici colore aiutano.</li><li>Il piano di pulizia assegna ogni attività a un responsabile e a una frequenza: ciò che è di tutti non è di nessuno.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In una cucina, un contenitore travasato senza etichetta viene scambiato per acqua e usato per risciacquare: l'episodio, per fortuna senza conseguenze, porta il titolare a vietare ogni travaso non etichettato. Le regole di sanificazione nascono spesso da errori come questo.</p></div><p><strong>Errori da evitare:</strong> mescolare prodotti diversi «per fare prima», usare gli stessi panni per bagno e piano di lavoro, lasciare i detersivi sotto il banco degli alimenti.</p><p>Un consiglio in più: Fotografa le postazioni «come devono restare» a fine pulizia e appendi le foto: lo standard visivo elimina discussioni e dimenticanze.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Pulizia rimuove lo sporco, sanificazione riduce i microrganismi: prima l'una, poi l'altra.</li><li>Diluizioni e tempi da etichetta: più forte non è più sicuro.</li><li>Chimici separati dagli alimenti, etichettati, mai in contenitori alimentari.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-responsabile-basi/lezione-5.mp4", "pdf": "pdf-lezioni/haccp-responsabile-basi/lezione-5.pdf",
+      "t": "Allergeni e contaminazione incrociata: proteggere chi non vedi",
+      "testo": "<p>Tra i pericoli moderni più seri ci sono gli allergeni: sostanze normalissime — glutine, latte, frutta a guscio, uova e altre dell'elenco ufficiale — che per alcune persone sono pericolose anche in tracce. La contaminazione incrociata, il passaggio di un alimento su un altro tramite mani, attrezzi e superfici, è il nemico invisibile che il piano HACCP deve governare.</p><p>Per procedere, segui questi passi:</p><ol><li>Conosci l'elenco ufficiale degli allergeni da dichiarare e quali ingredienti della tua attività li contengono.</li><li>Separa in magazzino e in lavorazione gli alimenti con allergeni, in contenitori chiusi ed etichettati.</li><li>Mani, guanti, coltelli e taglieri si lavano o si cambiano passando da un alimento all'altro.</li><li>Informa i clienti con il registro/ menù degli allergeni aggiornato: una ricetta cambiata aggiorna anche le informazioni.</li><li>Alla domanda di un cliente allergico non si improvvisa mai: si verifica, e nel dubbio si dice che non si può garantire.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un cliente celiaco chiede se una salsa è senza glutine. Il cameriere, formato, non risponde «credo di sì»: controlla la scheda del prodotto e chiede in cucina. La salsa contiene un addensante con glutine e viene sostituita. Quella verifica di due minuti è la differenza tra un pranzo sereno e un'emergenza.</p></div><p><strong>Errori da evitare:</strong> rispondere «di solito non ne contiene» a chi chiede degli allergeni, usare lo stesso tagliere per tutto «tanto poi si cucina», non aggiornare le informazioni quando cambiano fornitori o ricette.</p><p>Un consiglio in più: Scrivi per ogni piatto o prodotto la sua «carta d'identità» degli allergeni e tienila dove si lavora, non solo dove si mostra ai clienti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Gli allergeni sono pericoli veri: anche tracce possono fare danni seri.</li><li>Contaminazione incrociata: mani, attrezzi e superfici sono i veicoli da controllare.</li><li>Informazioni aggiornate e mai improvvisate: nel dubbio, non si garantisce.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-responsabile-basi/lezione-6.mp4", "pdf": "pdf-lezioni/haccp-responsabile-basi/lezione-6.pdf",
+      "t": "Formazione del personale e verifiche: il sistema vive nelle persone",
+      "testo": "<p>Un piano HACCP perfetto sulla carta fallisce se chi lavora non lo conosce. La formazione del personale alimentare è un obbligo previsto dalle norme regionali, con contenuti e aggiornamenti propri, e va registrata. Il responsabile verifica che le regole vengano applicate davvero, corregge con l'esempio e aggiorna il piano quando cambiano locali, menu o fornitori.</p><p>Per procedere, segui questi passi:</p><ol><li>Ogni persona che tratta alimenti deve conoscere: igiene personale, temperature, pulizie di sua competenza, allergeni.</li><li>La formazione obbligatoria si frequenta presso gli enti previsti e gli attestati si conservano in azienda.</li><li>Chi entra nuovo viene affiancato: le regole si mostrano sul lavoro, non si consegnano solo in un faldone.</li><li>Il responsabile verifica a campione: misure, schede, comportamenti; le verifiche si annotano.</li><li>Il piano si aggiorna a ogni cambiamento reale: nuovi prodotti, nuove attrezzature, nuovi locali, nuovi fornitori.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un bar cambia fornitore del latte e il nuovo prodotto ha conservazione diversa. Il titolare aggiorna scheda e istruzioni al banco e lo comunica al personale in un briefing di dieci minuti: è l'aggiornamento del sistema in azione, piccolo e concreto.</p></div><p><strong>Errori da evitare:</strong> considerare la formazione «un attestato da appendere» e non un comportamento quotidiano, non aggiornare mai il piano dopo i cambiamenti, correggere gli errori del personale solo davanti ai clienti.</p><p>Un consiglio in più: Fai un giro di verifica breve ogni settimana, sempre allo stesso giorno: dieci minuti con termometro e schede alla mano mantengono vivo il sistema più di qualsiasi riunione annuale.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il sistema vive nelle persone: formazione obbligatoria, affiancamento, verifiche.</li><li>Gli attestati si conservano; le verifiche si annotano.</li><li>Ogni cambiamento reale aggiorna il piano: menu, fornitori, locali, attrezzature.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Che cosa significa HACCP?",
+      "opzioni": [
+        "Un marchio di qualità volontario",
+        "Analisi dei pericoli e punti critici di controllo: un metodo preventivo di sicurezza alimentare",
+        "Un tipo di frigorifero professionale"
+      ],
+      "corretta": 1,
+      "perche": "È un sistema preventivo: individua i pericoli e controlla i punti in cui si possono fermare."
+    },
+    {
+      "q": "Quali sono le tre famiglie di pericoli alimentari?",
+      "opzioni": [
+        "Piccoli, medi e grandi",
+        "Biologici, chimici e fisici",
+        "Freddi, tiepidi e caldi"
+      ],
+      "corretta": 1,
+      "perche": "Batteri e virus; sostanze chimiche; corpi estranei: tre famiglie, tre tipi di prevenzione."
+    },
+    {
+      "q": "Perché il piano HACCP non può essere copiato da un'altra attività?",
+      "opzioni": [
+        "Perché è coperto da copyright",
+        "Perché deve descrivere i pericoli e i processi reali della propria attività",
+        "Perché ogni regione ha un colore diverso"
+      ],
+      "corretta": 1,
+      "perche": "Locali, menu e fornitori diversi = pericoli diversi: il piano è su misura."
+    },
+    {
+      "q": "Come si controllano i punti critici legati alle temperature?",
+      "opzioni": [
+        "A occhio, con l'esperienza",
+        "Con misure strumentali (termometro a sonda) e registrazione",
+        "Assaggiando i prodotti"
+      ],
+      "corretta": 1,
+      "perche": "Senza misura e registrazione, il controllo non è dimostrabile né affidabile."
+    },
+    {
+      "q": "Qual è la fascia di temperatura più pericolosa per i cibi pronti?",
+      "opzioni": [
+        "Sopra i 100 °C",
+        "La fascia tiepida, dove i batteri si moltiplicano in fretta",
+        "Sotto zero"
+      ],
+      "corretta": 1,
+      "perche": "Tra freddo controllato e caldo di mantenimento c'è la zona tiepida da attraversare in fretta."
+    },
+    {
+      "q": "Cosa rende credibile una scheda di registrazione?",
+      "opzioni": [
+        "Valori sempre identici e perfetti",
+        "Valori veri registrati al momento, con le azioni correttive quando un limite è superato",
+        "La firma del titolare a fine anno"
+      ],
+      "corretta": 1,
+      "perche": "Registrazioni immediate e correzioni annotate sono la prova di un sistema vivo."
+    },
+    {
+      "q": "Che differenza c'è tra pulizia e sanificazione?",
+      "opzioni": [
+        "Nessuna, sono sinonimi",
+        "La pulizia rimuove lo sporco; la sanificazione riduce i microrganismi sulle superfici",
+        "La sanificazione si fa solo in estate"
+      ],
+      "corretta": 1,
+      "perche": "Prima si pulisce, poi si sanifica: una superficie sporca non si sanifica bene."
+    },
+    {
+      "q": "Come si previene la contaminazione incrociata da allergeni?",
+      "opzioni": [
+        "Cucinando tutto più a lungo",
+        "Separazione in magazzino e lavorazione, igiene di mani e attrezzi, informazioni aggiornate",
+        "Servendo gli allergici per ultimi"
+      ],
+      "corretta": 1,
+      "perche": "Separare, pulire/cambiare, informare: il percorso degli allergeni va interrotto."
+    },
+    {
+      "q": "Un cliente allergico chiede se un piatto contiene un allergene e non sei sicuro. Cosa fai?",
+      "opzioni": [
+        "Rispondi «di solito no»",
+        "Verifichi su schede e in cucina; nel dubbio dichiari che non puoi garantire",
+        "Gli dici di assaggiare poco"
+      ],
+      "corretta": 1,
+      "perche": "Mai improvvisare sugli allergeni: si verifica, e nel dubbio non si garantisce."
+    },
+    {
+      "q": "Quando va aggiornato il piano HACCP?",
+      "opzioni": [
+        "Mai, basta quello iniziale",
+        "A ogni cambiamento reale: prodotti, fornitori, locali, attrezzature",
+        "Solo dopo un controllo ufficiale"
+      ],
+      "corretta": 1,
+      "perche": "Il piano segue la realtà dell'attività: se cambia il lavoro, cambia il piano."
+    }
+  ]
+},
+{
+  "id": "haccp-cucina-sicura",
+  "area": "haccp-sicurezza-alimentare",
+  "stato": "attivo",
+  "titolo": "HACCP in cucina: igiene per chi cucina",
+  "livello": "Base",
+  "descrizione": "Le pratiche quotidiane di igiene per chi lavora in cucina: mani, abbigliamento, ricevimento merci, conservazione, scongelamento, cottura e gestione degli avanzi. Corso pratico di formazione generale: non sostituisce la formazione obbligatoria regionale per gli addetti alimentari.",
+  "lezioni": [
+    { "video": "video-lezioni/haccp-cucina-sicura/lezione-1.mp4", "pdf": "pdf-lezioni/haccp-cucina-sicura/lezione-1.pdf",
+      "t": "Igiene personale: mani, abbigliamento e comportamenti in cucina",
+      "testo": "<p>Chi cucina è il primo strumento di lavoro e il primo possibile veicolo di contaminazione. Mani lavate nei momenti giusti, unghie corte, niente gioielli, capelli raccolti, abbigliamento pulito dedicato e niente lavoro in cucina quando si è ammalati: sono regole semplici che proteggono ogni piatto che esce.</p><p>Per procedere, segui questi passi:</p><ol><li>Lava le mani: all'ingresso, dopo il bagno, dopo rifiuti e pulizie, dopo aver toccato alimenti crudi, dopo esserti soffiato il naso o aver toccato denaro.</li><li>La tecnica conta: sapone, 20-30 secondi, dorso, tra le dita e sotto le unghie, asciugatura con carta monouso.</li><li>Ferite e tagli si coprono con cerotti vistosi e guanti: una ferita scoperta non entra in cucina.</li><li>Gioielli, orologi e smalto restano fuori: trattengono sporco e possono cadere negli alimenti.</li><li>Con sintomi gastrointestinali o febbre ci si ferma e si avvisa il responsabile: lavorare ammalati contamina più di un'assenza.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In una mensa, un aiuto cuoco si lava le mani dopo aver portato fuori i rifiuti e prima di riprendere le insalate: un gesto da trenta secondi, ripetuto da tutti, che la direzione ha reso abitudine con cartelli ai lavandini e dispensatori sempre pieni.</p></div><p><strong>Errori da evitare:</strong> lavarsi le mani «a inizio turno e basta», usare gli stessi guanti per ore e per compiti diversi (i guanti non sostituiscono il lavaggio), assaggiare con il cucchiaio di lavoro e rimetterlo nella pentola.</p><p>Un consiglio in più: Metti il promemoria del lavaggio mani dove serve: sul lavandino, non in bacheca. E tieni sempre disponibili sapone e carta: le abitudini muoiono quando mancano i materiali.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Le mani si lavano in momenti precisi, con tecnica e materiali monouso.</li><li>Niente gioielli né ferite scoperte in cucina; ammalati fuori dalla produzione.</li><li>I guanti si cambiano a ogni cambio di compito e non sostituiscono il lavaggio.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-cucina-sicura/lezione-2.mp4", "pdf": "pdf-lezioni/haccp-cucina-sicura/lezione-2.pdf",
+      "t": "Ricevimento merci: il controllo alla porta",
+      "testo": "<p>Molti problemi nascono all'ingresso: merce a temperatura sbagliata, confezioni rotte, scadenze troppo vicine. Il ricevimento è un controllo vero: si guarda, si misura, si decide se accettare, e ciò che non va si respinge subito annotandolo. Un fornitore sa che controlli è un fornitore più attento.</p><p>Per procedere, segui questi passi:</p><ol><li>Controlla integrità delle confezioni e pulizia del mezzo di trasporto, per quanto visibile.</li><li>Misura la temperatura dei prodotti deperibili all'arrivo: è il momento in cui un problema si può ancora respingere.</li><li>Verifica etichette e scadenze: niente prodotti scaduti, e attenzione alle scadenze troppo ravvicinate per il tuo consumo.</li><li>Metti subito a posto la merce, prima i deperibili: la catena del freddo non aspetta la fine del giro di scarico.</li><li>Annota non conformità e resi sulla scheda di ricevimento: è la tua prova e il promemoria per il fornitore.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una cuoca misura i polli all'arrivo: +8 °C, troppo. Li respinge e lo annota; il fornitore sostituisce la merce il giorno stesso scusandosi. Se li avesse accettati «per non perdere il servizio», il rischio sarebbe diventato dei clienti e la colpa sua.</p></div><p><strong>Errori da evitare:</strong> lasciare la merce deperibile sul banco mentre si finiscono altre cose, accettare confezioni danneggiate «tanto si cucina tutto», non controllare mai le temperature perché «il fornitore è serio».</p><p>Un consiglio in più: Prepara alla porta termometro, scheda e penna: il controllo al ricevimento deve essere pronto prima che arrivi il furgone, non cercato dopo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Al ricevimento si guarda, si misura e si decide: accettare o respingere.</li><li>Deperibili subito al freddo: la catena non si interrompe al molo di scarico.</li><li>Non conformità annotate: proteggono te e migliorano il fornitore.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-cucina-sicura/lezione-3.mp4", "pdf": "pdf-lezioni/haccp-cucina-sicura/lezione-3.pdf",
+      "t": "Conservazione: frigoriferi ordinati e regola del FIFO",
+      "testo": "<p>Un frigorifero sicuro è un frigorifero ordinato: cibi crudi separati dai cotti, contenitori chiusi ed etichettati con nome e data, niente cartoni delle consegne dentro, rotazione con la regola FIFO — primo entrato, primo uscito. L'ordine non è estetica: è ciò che impedisce contaminazioni e sprechi.</p><p>Per procedere, segui questi passi:</p><ol><li>Posiziona per rischio: pronti e cotti in alto, crudi sotto, con carni e pesci separati e ben chiusi, per evitare sgocciolamenti sui cibi pronti.</li><li>Etichetta ogni preparazione: nome, data di produzione, scadenza di consumo stabilita dal piano.</li><li>Applica il FIFO: davanti e a portata ciò che è entrato prima; a ogni carico, riordina.</li><li>Non stipare: l'aria fredda deve circolare; un frigo troppo pieno raffredda male.</li><li>Controlla e registra le temperature agli orari previsti; gli sportelli aperti a lungo sono un nemico silenzioso.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una trattoria adotta etichette colorate per giorno della settimana sulle preparazioni. Gli sprechi calano (si usa prima ciò che scade) e un venerdì sera il cuoco individua in un secondo una preparazione da scartare: l'etichetta ha parlato prima dell'olfatto.</p></div><p><strong>Errori da evitare:</strong> conservare insieme crudo e cotto «tanto poi tutto si cuoce» (le insalate pronte non si cuociono), tenere preparazioni senza data «tanto mi ricordo», infilare in frigo i cartoni esterni sporchi delle consegne.</p><p>Un consiglio in più: Fai la «foto del frigo modello» e appendila all'interno dello sportello: chiunque riordini, sa com'era l'originale.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ordine per rischio: pronti in alto, crudi sotto e separati.</li><li>Etichette con nome e data su ogni preparazione; FIFO sempre.</li><li>Temperature controllate e registrate; frigo non stipato.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-cucina-sicura/lezione-4.mp4", "pdf": "pdf-lezioni/haccp-cucina-sicura/lezione-4.pdf",
+      "t": "Scongelamento e preparazione: le fasi delicate",
+      "testo": "<p>Lo scongelamento fatto male è un classico delle cucine: prodotti lasciati ore sul banco, nella loro acqua, pronti a contaminare tutto. La preparazione sicura segue poche regole: scongelare in frigorifero (o con i metodi previsti), separare crudo e cotto, lavorare a piccole quantità fuori frigo e rimettere subito a posto.</p><p>Per procedere, segui questi passi:</p><ol><li>Scongela in frigorifero, in contenitore che raccolga i liquidi, mai a temperatura ambiente sul banco.</li><li>I metodi alternativi ammessi (acqua fredda corrente, microonde, cottura diretta) seguono le indicazioni del piano e del produttore.</li><li>Un prodotto scongelato non si ricongela da crudo: si cucina e, se previsto, si può congelare dopo cottura.</li><li>Taglieri e coltelli distinti per crudi e pronti, lavati tra un uso e l'altro; il lavaggio mani accompagna ogni cambio di alimento.</li><li>Tira fuori dal frigo solo la quantità che lavori subito: il resto resta al freddo.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un aiuto cuoco deve scongelare del pesce per il pranzo di domani: lo sposta la sera prima in frigorifero, in una teglia con griglia. La mattina il pesce è pronto, i liquidi sono rimasti nella teglia e il piano di lavoro è pulito: scongelare bene è soprattutto organizzarsi il giorno prima.</p></div><p><strong>Errori da evitare:</strong> scongelare sotto l'acqua calda, ricongelare avanzi scongelati da crudi, usare lo stesso tagliere per pollo crudo e insalata «dopo una sciacquata veloce».</p><p>Un consiglio in più: Crea la lista serale degli scongelamenti: chiudere la giornata pensando a domani è il segreto operativo delle cucine sicure.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Scongelamento in frigorifero, in contenitore, mai sul banco.</li><li>Scongelato crudo non si ricongela: si cucina.</li><li>Separazione crudo/pronto in ogni gesto di preparazione.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-cucina-sicura/lezione-5.mp4", "pdf": "pdf-lezioni/haccp-cucina-sicura/lezione-5.pdf",
+      "t": "Cottura, mantenimento e avanzi: la linea del caldo",
+      "testo": "<p>La cottura è il grande alleato: temperature adeguate al cuore del prodotto abbattono i batteri. Ma ciò che accade dopo decide altrettanto: mantenimenti tiepidi infiniti, raffreddamenti lenti e avanzi gestiti a memoria trasformano un piatto sicuro in un rischio. La linea del caldo si governa con termometro e orologio.</p><p>Per procedere, segui questi passi:</p><ol><li>Cuoci verificando la temperatura al cuore nelle preparazioni a rischio (carni macinate, pollame, preparazioni con uova), secondo il piano.</li><li>Mantieni i cibi pronti caldi sopra la fascia di pericolo con attrezzature adeguate e mescolando per uniformare la temperatura.</li><li>Raffredda rapidamente ciò che va conservato: porzioni basse, contenitori adatti, mai ore sul banco.</li><li>Gli avanzi si etichettano con data e si consumano entro i tempi del piano; il riscaldamento, quando previsto, è completo e una sola volta.</li><li>Nel dubbio su un alimento rimasto fuori controllo, si scarta: il costo di un piatto è minore di un'intossicazione.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A fine servizio avanza una teglia di ragù. Invece di lasciarla «a freddare» fino a mezzanotte, la cucina la porziona in contenitori bassi, li raffredda rapidamente e li etichetta. Il giorno dopo il ragù è sicuro e buono: la differenza è stata mezz'ora di metodo la sera prima.</p></div><p><strong>Errori da evitare:</strong> tenere i cibi pronti tiepidi per ore «perché il servizio continua», raffreddare grandi pentole intere in frigorifero (si raffreddano fuori e riscaldano il frigo), riscaldare più volte gli stessi avanzi.</p><p>Un consiglio in più: Abbina al termometro un timer visibile in cucina: le temperature dicono «quanto», i tempi dicono «da quando» — servono entrambi per decidere.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Cottura al cuore verificata col termometro nelle preparazioni a rischio.</li><li>Caldo sopra la fascia di pericolo; raffreddamento rapido e porzionato.</li><li>Avanzi etichettati, riscaldati una sola volta; nel dubbio si scarta.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-cucina-sicura/lezione-6.mp4", "pdf": "pdf-lezioni/haccp-cucina-sicura/lezione-6.pdf",
+      "t": "Pulizie di cucina durante e dopo il servizio",
+      "testo": "<p>In cucina si pulisce in tre tempi: durante il lavoro (il «pulito mentre lavori»), a fine servizio (piani, attrezzature, pavimenti) e a fondo periodicamente (cappe, celle, retri). La pulizia continua è quella che conta di più: residui e disordine lasciati accumulare diventano contaminazione e incidenti.</p><p>Per procedere, segui questi passi:</p><ol><li>Mentre lavori: sgombra e pulisci il piano tra una preparazione e l'altra, soprattutto tra crudo e pronto.</li><li>A fine servizio: piani e attrezzature secondo il piano di pulizia, con prodotti e diluizioni corrette.</li><li>Rifiuti: contenitori con coperchio a pedale, sacchi cambiati senza toccare gli alimenti, mani lavate dopo ogni contatto.</li><li>Stoccaggio attrezzi: coltelli e utensili puliti in posti dedicati, mai nei cassetti alla rinfusa con oggetti personali.</li><li>Le pulizie a fondo hanno un calendario: cappe, filtri, celle e zone alte non si improvvisano.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una brigata adotta la regola «nessuno lascia la postazione peggio di come l'ha trovata» e un timer di pulizia di dieci minuti prima della chiusura. Le pulizie straordinarie del lunedì si dimezzano: il lavoro era già stato fatto, un pezzo alla volta.</p></div><p><strong>Errori da evitare:</strong> rimandare tutto a fine giornata, usare la stessa spugna per una settimana, lasciare i rifiuti aperti accanto alle preparazioni «perché tanto butto tutto a fine servizio».</p><p>Un consiglio in più: Tieni i materiali di pulizia del «durante» a portata di piano — panni monouso, spruzzino sanificante alimentare secondo etichetta —: la vicinanza decide l'uso.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Pulire mentre lavori è la pulizia più importante.</li><li>Rifiuti gestiti senza mai incrociare gli alimenti; mani lavate dopo.</li><li>Fondi periodici a calendario: cappe, celle, zone alte.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Quando vanno lavate le mani in cucina?",
+      "opzioni": [
+        "Solo a inizio turno",
+        "All'ingresso, dopo bagno, rifiuti, pulizie, alimenti crudi e ogni contaminazione possibile",
+        "Una volta all'ora, a orologio"
+      ],
+      "corretta": 1,
+      "perche": "Il lavaggio è legato ai momenti di rischio, non all'orologio."
+    },
+    {
+      "q": "I guanti sostituiscono il lavaggio delle mani?",
+      "opzioni": [
+        "Sì, sempre",
+        "No: si cambiano a ogni compito e le mani si lavano comunque",
+        "Solo per il pesce"
+      ],
+      "corretta": 1,
+      "perche": "Guanti usati a lungo diventano essi stessi veicolo di contaminazione."
+    },
+    {
+      "q": "Cosa si fa con una fornitura deperibile arrivata a temperatura troppo alta?",
+      "opzioni": [
+        "Si accetta e si cucina subito tutto",
+        "Si respinge e si annota la non conformità",
+        "Si mette in freezer per «bloccare» il problema"
+      ],
+      "corretta": 1,
+      "perche": "Il ricevimento è un controllo: fuori limite si respinge e si registra."
+    },
+    {
+      "q": "Cosa significa FIFO in frigorifero?",
+      "opzioni": [
+        "Frigo interno freddo ottimale",
+        "Primo entrato, primo uscito: si usa prima la merce più vecchia",
+        "Fare inventario freddo ogni ora"
+      ],
+      "corretta": 1,
+      "perche": "La rotazione FIFO riduce scadenze superate e sprechi."
+    },
+    {
+      "q": "Come si dispongono gli alimenti in frigorifero?",
+      "opzioni": [
+        "Tutto insieme, l'importante è chiudere",
+        "Pronti e cotti in alto, crudi sotto e separati in contenitori chiusi",
+        "La carne sopra le insalate pronte"
+      ],
+      "corretta": 1,
+      "perche": "Lo sgocciolamento dei crudi non deve mai raggiungere i cibi pronti."
+    },
+    {
+      "q": "Qual è il modo corretto di scongelare?",
+      "opzioni": [
+        "Sul banco a temperatura ambiente",
+        "In frigorifero, in contenitore che raccolga i liquidi",
+        "Sotto l'acqua calda"
+      ],
+      "corretta": 1,
+      "perche": "Frigorifero e contenitore: scongelamento lento, freddo e senza contaminazioni."
+    },
+    {
+      "q": "Un alimento scongelato da crudo e non usato si può ricongelare?",
+      "opzioni": [
+        "Sì, sempre",
+        "No: va cotto; eventualmente si congela dopo la cottura",
+        "Solo se è pesce"
+      ],
+      "corretta": 1,
+      "perche": "Il ricongelamento del crudo scongelato è vietato dalla buona prassi igienica."
+    },
+    {
+      "q": "Perché la temperatura si misura «al cuore» del prodotto?",
+      "opzioni": [
+        "Perché il centro è la parte più lenta a scaldarsi e la più a rischio",
+        "Per tradizione",
+        "Perché la superficie è sempre più calda"
+      ],
+      "corretta": 0,
+      "perche": "Se il cuore ha raggiunto la temperatura, tutto il prodotto è sicuro."
+    },
+    {
+      "q": "Qual è l'errore tipico nella gestione degli avanzi cotti?",
+      "opzioni": [
+        "Porzionarli in contenitori bassi",
+        "Lasciarli raffreddare ore a temperatura ambiente",
+        "Etichettarli con la data"
+      ],
+      "corretta": 1,
+      "perche": "Il raffreddamento lento a temperatura ambiente è tra gli errori più gravi e comuni."
+    },
+    {
+      "q": "Cosa significa «pulire mentre lavori»?",
+      "opzioni": [
+        "Pulire solo a fine giornata",
+        "Sgombrare e pulire il piano tra una preparazione e l'altra, specie tra crudo e pronto",
+        "Pulire solo quando arriva un controllo"
+      ],
+      "corretta": 1,
+      "perche": "La pulizia continua impedisce accumuli e contaminazioni incrociate."
+    }
+  ]
+},
+{
+  "id": "haccp-sala-vendita",
+  "area": "haccp-sicurezza-alimentare",
+  "stato": "attivo",
+  "titolo": "HACCP in sala e al banco: igiene per chi serve e vende",
+  "livello": "Base",
+  "descrizione": "Le regole di igiene per camerieri, banconisti e addetti alla vendita: mani e divise, banchi espositori, temperature, servizio al tavolo, allergeni e gestione dei reclami alimentari. Formazione generale: non sostituisce la formazione obbligatoria regionale per il personale alimentare.",
+  "lezioni": [
+    { "video": "video-lezioni/haccp-sala-vendita/lezione-1.mp4", "pdf": "pdf-lezioni/haccp-sala-vendita/lezione-1.pdf",
+      "t": "Igiene di chi serve: mani, divisa e modi che danno fiducia",
+      "testo": "<p>Chi serve è il volto dell'attività e l'ultimo anello prima del cliente. Mani pulite, divisa in ordine, capelli raccolti e niente contatti impropri con gli alimenti: il cliente osserva tutto, e la fiducia nasce anche da questi segnali. Le regole igieniche in sala sono poche e molto visibili.</p><p>Per procedere, segui questi passi:</p><ol><li>Lava le mani spesso: dopo denaro, rifiuti, starnuti, servizi igienici e ogni passaggio dalla sala «sporca» al cibo.</li><li>Non toccare mai con le mani le parti di piatti, bicchieri e posate che andranno a contatto con cibo e bocca: si prendono dal fondo e dai manici.</li><li>Denaro e alimenti non si toccano in sequenza senza lavaggio o cambio del compito: cassa e banco sono due mondi.</li><li>Unghie corte e senza smalto per chi manipola alimenti al banco; gioielli ridotti al minimo secondo le regole interne.</li><li>Se stai male, avvisa: servire con sintomi gastrointestinali mette a rischio decine di clienti.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In una pasticceria, la banconista usa pinze per ogni prodotto e si lava le mani dopo aver servito alla cassa. Una cliente lo nota e lo scrive in una recensione: «finalmente un posto dove non toccano cornetti e soldi con le stesse mani». L'igiene visibile è anche marketing.</p></div><p><strong>Errori da evitare:</strong> portare i bicchieri tenendoli dal bordo, toccare i soldi e subito dopo i prodotti da banco, leccarsi le dita per aprire i sacchetti.</p><p>Un consiglio in più: Osserva il tuo servizio come farebbe un cliente seduto al banco per un'ora: ciò che noteresti tu, lo notano tutti. Correggi un gesto alla volta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Mani lavate a ogni cambio tra mondo «sporco» e cibo.</li><li>Piatti, bicchieri e posate si prendono da fondi e manici.</li><li>Denaro e alimenti: mai in sequenza senza lavaggio.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-sala-vendita/lezione-2.mp4", "pdf": "pdf-lezioni/haccp-sala-vendita/lezione-2.pdf",
+      "t": "Banchi ed espositori: temperature, protezione e rotazione",
+      "testo": "<p>Il banco espositore è una promessa: prodotti protetti, alla giusta temperatura e freschi. Vetri e coperture proteggono da clienti e ambiente; le temperature si controllano come in cucina; la rotazione evita che il prodotto di ieri si nasconda dietro quello di oggi.</p><p>Per procedere, segui questi passi:</p><ol><li>Controlla e registra le temperature dei banchi agli orari previsti dal piano, come in cucina.</li><li>Tieni i prodotti protetti da vetri e coperture: niente alimenti scoperti a portata di starnuti e mani dei clienti.</li><li>Ruota i prodotti con la regola FIFO e rimuovi subito ciò che è scaduto o ha perso le caratteristiche.</li><li>Non mescolare lotti diversi nello stesso contenitore e non «rabboccare» prodotti vecchi con nuovi.</li><li>Etichetta i prodotti sfusi con le informazioni previste, inclusi gli allergeni: al banco le domande arrivano qui.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un bar che controlla il banco la mattina trova la vetrina dei tramezzini a temperatura troppo alta per un guasto notturno: i prodotti vengono scartati e il banco resta mezzo vuoto un giorno. Il titolare lo racconta ai clienti abituali, che apprezzano: meglio un banco vuoto che un rischio servito bene.</p></div><p><strong>Errori da evitare:</strong> rabboccare la vetrina vecchia con prodotti nuovi, lasciare prodotti fuori temperatura «perché tanto si vendono in fretta», tenere in vendita prodotti scaduti scontati.</p><p>Un consiglio in più: Il controllo del banco si fa a inizio turno con scheda alla mano: dieci minuti che decidono la sicurezza di tutta la giornata di vendita.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Banco = protezione, temperatura controllata, rotazione FIFO.</li><li>Mai rabboccare vecchio con nuovo; scaduto si rimuove, sempre.</li><li>Informazioni e allergeni disponibili al banco, dove i clienti chiedono.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-sala-vendita/lezione-3.mp4", "pdf": "pdf-lezioni/haccp-sala-vendita/lezione-3.pdf",
+      "t": "Il servizio al tavolo e al banco: gesti sicuri",
+      "testo": "<p>Dal pass al tavolo ci sono pochi metri e molti rischi piccoli: dita nei piatti, capelli, posate cadute rimesse al loro posto, bicchieri rotti vicino agli alimenti. Il servizio sicuro è fatto di gesti professionali ripetuti, che il cliente percepisce come eleganza oltre che come igiene.</p><p>Per procedere, segui questi passi:</p><ol><li>Porta i piatti tenendoli dai bordi inferiori, senza pollici sul cibo; vassoi stabili e mai sopra le teste dei clienti con cibi scoperti a rischio.</li><li>Posate o bicchieri caduti si sostituiscono, sempre, anche se «non ha visto nessuno».</li><li>Se si rompe un bicchiere vicino agli alimenti esposti, gli alimenti potenzialmente contaminati da schegge si scartano.</li><li>Tovaglioli e pane avanzati dai tavoli non si riutilizzano per altri clienti.</li><li>Pulizia dei tavoli tra un cliente e l'altro con panni puliti e prodotti idonei, diversi da quelli dei servizi igienici.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A un cameriere cade una forchetta mentre sparecchia: la raccoglie e la porta in cucina insieme ai piatti sporchi, poi ne porta una pulita al tavolo accanto che l'aveva chiesta. Gesto banale, ma è esattamente ciò che distingue il servizio professionale dall'approssimazione.</p></div><p><strong>Errori da evitare:</strong> rimettere al posto posate cadute, servire pane avanzato da altri tavoli, pulire i tavoli con lo stesso panno usato per i bagni.</p><p>Un consiglio in più: Allenati sui gesti a vuoto — presa dei piatti, dei bicchieri, del vassoio — nei momenti morti: la professionalità è memoria muscolare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Caduto = sostituito, senza eccezioni e senza testimoni necessari.</li><li>Rotture vicino agli alimenti: ciò che può contenere schegge si scarta.</li><li>Avanzi dei tavoli mai riutilizzati; panni distinti per zone.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-sala-vendita/lezione-4.mp4", "pdf": "pdf-lezioni/haccp-sala-vendita/lezione-4.pdf",
+      "t": "Allergeni in sala: informare bene è proteggere",
+      "testo": "<p>In sala gli allergeni si gestiscono con la parola: il cliente chiede, tu informi correttamente o verifichi. Il registro degli allergeni dei piatti deve essere aggiornato e conosciuto da chi serve; la comunicazione tra sala e cucina deve essere esplicita quando un piatto è «per allergico», perché la preparazione richiede attenzioni speciali.</p><p>Per procedere, segui questi passi:</p><ol><li>Conosci dove si trova l'informazione sugli allergeni (menù, registro, schede) e come leggerla al cliente.</li><li>Non rispondere mai a memoria o «a sensazione»: verifica ogni volta, soprattutto se ricette o fornitori cambiano.</li><li>Comunica alla cucina l'ordine «per allergico» in modo esplicito e distinto dagli altri ordini.</li><li>Servi il piatto dell'allergico separatamente, senza trasportarlo insieme a piatti che possono contaminarlo per contatto.</li><li>Se l'attività non può garantire l'assenza di contaminazioni, va detto con chiarezza e gentilezza: è un'informazione di sicurezza, non un rifiuto.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una famiglia chiede un piatto senza frutta a guscio per il bambino. Il cameriere verifica il registro, conferma in cucina la preparazione dedicata e serve il piatto da solo, con un segnaposto concordato. I genitori diventano clienti fedeli: la fiducia, per chi convive con un'allergia, vale più del menù.</p></div><p><strong>Errori da evitare:</strong> minimizzare («ma è solo una traccia»), affidarsi alla memoria su ricette cambiate, portare il piatto dell'allergico appoggiato ad altri piatti a rischio.</p><p>Un consiglio in più: Impara a memoria solo una cosa: la frase corretta per guadagnare tempo — «Verifico subito in cucina e le confermo con certezza» — e usala sempre invece di improvvisare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Informazione sugli allergeni: si verifica, non si ricorda a memoria.</li><li>Ordine «per allergico» comunicato in modo esplicito e piatto servito separato.</li><li>Non poter garantire è un'informazione leale, non un fallimento.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-sala-vendita/lezione-5.mp4", "pdf": "pdf-lezioni/haccp-sala-vendita/lezione-5.pdf",
+      "t": "Reclami e problemi: gestire il cliente e il prodotto",
+      "testo": "<p>Un capello nel piatto, un sapore strano, un prodotto che «non convince»: il reclamo alimentare è un momento delicato in cui si proteggono insieme il cliente e l'attività. Ascoltare senza discutere, ritirare il prodotto, avvisare la cucina e registrare l'episodio: la procedura calma vale più di mille scuse improvvisate.</p><p>Per procedere, segui questi passi:</p><ol><li>Ascolta il reclamo per intero, senza interrompere e senza giustificarti subito.</li><li>Ritira il piatto o il prodotto e mettilo da parte: non si rimette in vendita e non si butta prima che il responsabile lo veda, salvo rischi evidenti.</li><li>Avvisa cucina e responsabile con i fatti: tavolo, prodotto, lotto se disponibile, ora.</li><li>Registra l'episodio secondo le procedure: i reclami ripetuti sullo stesso prodotto sono un segnale da indagare.</li><li>Se il cliente riferisce sintomi di malessere, invitalo a rivolgersi a un medico e fornisci le informazioni sul prodotto: la salute viene prima dell'immagine.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un cliente segnala che un dolce «sa di strano». Il banco ritira il prodotto, ne verifica data e conservazione, trova una partita da scartare e ringrazia il cliente con una sostituzione. Il reclamo, gestito bene, ha protetto gli altri clienti e migliorato il controllo del banco.</p></div><p><strong>Errori da evitare:</strong> discutere col cliente («è impossibile»), rimettere in vendita il prodotto contestato, non avvisare nessuno per «non fare storie».</p><p>Un consiglio in più: Considera ogni reclamo un controllo gratuito fatto da un cliente attento: chi lo gestisce bene trasforma un rischio in reputazione.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ascoltare, ritirare, avvisare, registrare: la sequenza del reclamo.</li><li>Il prodotto contestato non torna in vendita.</li><li>Sintomi riferiti: prima la salute del cliente, poi tutto il resto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/haccp-sala-vendita/lezione-6.mp4", "pdf": "pdf-lezioni/haccp-sala-vendita/lezione-6.pdf",
+      "t": "Chiusura e consegne tra turni: lasciare il banco in ordine",
+      "testo": "<p>La giornata di sala finisce con una chiusura ordinata: prodotti conservati correttamente, temperature registrate, pulizie fatte e informazioni passate al turno successivo. Le consegne tra turni sono il punto dove le attività perdono più informazioni: ciò che non viene detto o scritto, domani diventa un problema.</p><p>Per procedere, segui questi passi:</p><ol><li>A fine turno conserva i prodotti secondo le regole: chiusi, etichettati con data, al loro posto in frigorifero.</li><li>Registra le temperature di chiusura e segnala per iscritto ogni anomalia trovata.</li><li>Pulisci banchi, superfici e attrezzature di sala secondo il piano, con prodotti idonei alle superfici alimentari.</li><li>Lascia una nota di consegna breve: prodotti da spingere o da scartare, guasti, prenotazioni particolari, reclami.</li><li>Verifica scorte critiche per il turno successivo (pane, latte, prodotti freschi) e segnala ciò che manca.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un banco vendita adotta un quaderno di consegna di tre righe a turno. In una settimana spariscono le frasi «non lo sapevo» e «nessuno me l'ha detto»: il quaderno costa un minuto e ha risolto il problema più costoso della sala, la comunicazione.</p></div><p><strong>Errori da evitare:</strong> lasciare prodotti senza etichetta «tanto domani li uso io», passare le informazioni solo a voce al collega che sta uscendo, rimandare le pulizie di chiusura «a domani mattina».</p><p>Un consiglio in più: La consegna ideale sta in tre righe: cosa scade, cosa non va, cosa succede domani. Se riesci a scriverla sempre così, il tuo turno finisce davvero quando esci.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Chiusura: prodotti etichettati e conservati, temperature registrate.</li><li>Consegna scritta breve tra turni: scadenze, anomalie, eventi.</li><li>Ciò che non è scritto nella consegna, domani diventa un imprevisto.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Perché chi serve non deve toccare denaro e subito dopo gli alimenti?",
+      "opzioni": [
+        "Per eleganza",
+        "Perché il denaro è un veicolo di contaminazione: serve lavaggio delle mani tra i due compiti",
+        "Perché lo vieta il listino"
+      ],
+      "corretta": 1,
+      "perche": "Cassa e banco sono due mondi: tra l'uno e l'altro ci sono le mani lavate."
+    },
+    {
+      "q": "Come si prendono correttamente bicchieri e piatti?",
+      "opzioni": [
+        "Dal bordo superiore",
+        "Da fondi e manici, senza toccare le superfici a contatto con cibo e bocca",
+        "Con una mano sola, velocemente"
+      ],
+      "corretta": 1,
+      "perche": "Le superfici che toccano cibo e bocca non si toccano con le mani."
+    },
+    {
+      "q": "Cosa si controlla nei banchi espositori?",
+      "opzioni": [
+        "Solo l'estetica",
+        "Temperature registrate, protezione dei prodotti e rotazione FIFO",
+        "Il numero di prodotti"
+      ],
+      "corretta": 1,
+      "perche": "Il banco è un punto di controllo a tutti gli effetti, come la cucina."
+    },
+    {
+      "q": "Si possono rabboccare prodotti vecchi con prodotti nuovi nello stesso contenitore?",
+      "opzioni": [
+        "Sì, è normale",
+        "No: i lotti non si mescolano e la rotazione ne risulterebbe falsata",
+        "Solo per i dolci"
+      ],
+      "corretta": 1,
+      "perche": "Rabboccare nasconde le scadenze e mescola lotti diversi: vietato."
+    },
+    {
+      "q": "Una posata cade a terra durante il servizio. Cosa fai?",
+      "opzioni": [
+        "La rimetti al suo posto se sembra pulita",
+        "La sostituisci sempre con una pulita",
+        "La sciacqui velocemente"
+      ],
+      "corretta": 1,
+      "perche": "Caduto = sostituito, senza eccezioni."
+    },
+    {
+      "q": "Un bicchiere si rompe vicino a prodotti esposti. Cosa succede ai prodotti?",
+      "opzioni": [
+        "Si vendono comunque",
+        "Quelli potenzialmente contaminati da schegge si scartano",
+        "Si coprono con un panno"
+      ],
+      "corretta": 1,
+      "perche": "Il vetro è un pericolo fisico: nel dubbio, i prodotti esposti si scartano."
+    },
+    {
+      "q": "Come si risponde a una domanda sugli allergeni?",
+      "opzioni": [
+        "A memoria, se si lavora lì da tanto",
+        "Verificando su registro/schede e in cucina, senza improvvisare",
+        "Dicendo che «in genere non dà fastidio»"
+      ],
+      "corretta": 1,
+      "perche": "Le informazioni sugli allergeni si verificano ogni volta."
+    },
+    {
+      "q": "Come si serve il piatto di un cliente allergico?",
+      "opzioni": [
+        "Insieme agli altri, appoggiato sopra",
+        "Separatamente, evitando contatti con piatti a rischio",
+        "Per ultimo, con lo stesso vassoio colmo"
+      ],
+      "corretta": 1,
+      "perche": "Trasporto separato e comunicazione esplicita con la cucina proteggono il cliente."
+    },
+    {
+      "q": "Un cliente contesta un prodotto per un sapore strano. Prima mossa?",
+      "opzioni": [
+        "Discutere e difendere il prodotto",
+        "Ascoltare, ritirare il prodotto e avvisare cucina e responsabile, registrando l'episodio",
+        "Rimetterlo in vendita a un altro cliente"
+      ],
+      "corretta": 1,
+      "perche": "Ascoltare, ritirare, avvisare, registrare: il reclamo è anche un controllo."
+    },
+    {
+      "q": "A cosa serve la nota di consegna tra turni?",
+      "opzioni": [
+        "A scaricare le colpe",
+        "A trasmettere per iscritto scadenze, anomalie ed eventi del turno successivo",
+        "A sostituire le schede HACCP"
+      ],
+      "corretta": 1,
+      "perche": "Tre righe scritte evitano il «nessuno me l'ha detto»."
+    }
+  ]
+},
+{
+  "id": "ecommerce-da-zero",
+  "area": "ecommerce-web",
+  "stato": "attivo",
+  "titolo": "E-commerce da zero: vendere online con metodo",
+  "livello": "Base",
+  "descrizione": "Partire con la vendita online senza bruciare soldi: scegliere cosa vendere e dove (sito proprio o marketplace), costi veri da calcolare, obblighi di base e primi passi operativi. Pensato per negozi e artigiani che vogliono aggiungere il canale online alla loro attività, con i piedi per terra.",
+  "lezioni": [
+    { "video": "video-lezioni/ecommerce-da-zero/lezione-1.mp4", "pdf": "pdf-lezioni/ecommerce-da-zero/lezione-1.pdf",
+      "t": "Prima di aprire: cosa vendere e a chi, online",
+      "testo": "<p>L'errore più caro è aprire il negozio online prima di sapere cosa venderà davvero. Online funzionano i prodotti con un pubblico definito, un motivo chiaro per comprarli da te e margini che reggono spedizione e commissioni. Questa lezione serve a scegliere con la testa prima di spendere un euro in piattaforme.</p><p>Per procedere, segui questi passi:</p><ol><li>Elenca i prodotti che vendi già meglio in negozio: online si parte dai punti di forza, non dalle rimanenze.</li><li>Per ogni prodotto chiediti: si spedisce bene? Si capisce da una foto? Il margine regge il trasporto?</li><li>Definisci il cliente tipo: chi è, dove sta, perché comprerebbe da te invece che da un gigante.</li><li>Guarda i concorrenti online: prezzi, foto, tempi di consegna e recensioni insegnano cosa si aspettano i clienti.</li><li>Scegli un assortimento di partenza piccolo e curato: dieci prodotti fatti bene battono cento fatti male.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negozio di prodotti tipici parte online con tre confezioni regalo curatissime invece che con l'intero catalogo di 200 referenze. Le vende a clienti lontani che cercano «il pacco dalla Sicilia» per i parenti emigrati: nicchia chiara, prodotto spedibile, storia da raccontare.</p></div><p><strong>Errori da evitare:</strong> mettere online tutto il magazzino senza criterio, copiare i prezzi dei grandi marketplace ignorando i propri costi, scegliere prodotti fragilissimi o deperibili senza aver risolto la logistica.</p><p>Un consiglio in più: Scrivi in una frase la tua promessa: «Vendo ___ a ___ che vogliono ___». Se la frase non si chiude, il negozio non è pronto: chiarisci prima quella.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Si parte dai prodotti forti e spedibili, non dalle rimanenze.</li><li>Cliente tipo e promessa in una frase prima di qualsiasi piattaforma.</li><li>Assortimento piccolo e curato per iniziare e imparare.</li></ul></div>"
+    },
+    { "video": "video-lezioni/ecommerce-da-zero/lezione-2.mp4", "pdf": "pdf-lezioni/ecommerce-da-zero/lezione-2.pdf",
+      "t": "Sito proprio o marketplace: scegliere il canale giusto",
+      "testo": "<p>Vendere sul proprio sito o dentro un marketplace (come Amazon, eBay o le vetrine social) non è la stessa cosa: il marketplace porta traffico ma chiede commissioni e impone regole; il sito proprio costa fatica iniziale ma costruisce un patrimonio tuo. Molte piccole attività usano entrambi, con ruoli diversi.</p><p>Per procedere, segui questi passi:</p><ol><li>Marketplace: visibilità immediata e fiducia del cliente, in cambio di commissioni e poca libertà su prezzi e presentazione.</li><li>Sito proprio: costi di avvio e necessità di portare tu i visitatori (social, Google, clienti del negozio), ma margini e dati restano tuoi.</li><li>Valuta i costi veri per canale: commissioni, abbonamenti, costi di transazione dei pagamenti, tempo tuo.</li><li>Considera le regole: resi, tempi di spedizione e standard di servizio dei marketplace sono rigidi e le violazioni chiudono gli account.</li><li>Strategia frequente: partire dal marketplace per imparare, costruire il sito per crescere e fidelizzare.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un artigiano vende su un marketplace le sue creazioni standard, dove i clienti cercano per categoria, e sul sito proprio le versioni personalizzate, che richiedono spiegazioni e contatto diretto. Ogni canale fa il suo mestiere, e i margini complessivi migliorano su entrambi.</p></div><p><strong>Errori da evitare:</strong> pensare che il sito proprio porti clienti da solo «perché è online», violare per disattenzione le regole del marketplace e perdere l'account, confrontare i canali solo sulle commissioni ignorando il traffico.</p><p>Un consiglio in più: Qualunque canale tu scelga, raccogli sempre (nel rispetto delle regole e della privacy) il modo di ricontattare i tuoi clienti: la lista dei clienti è il vero patrimonio dell'attività.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Marketplace = traffico e regole altrui; sito proprio = fatica iniziale e patrimonio tuo.</li><li>I costi si confrontano completi: commissioni, pagamenti, tempo.</li><li>Spesso la risposta è «entrambi, con ruoli diversi», non «uno solo».</li></ul></div>"
+    },
+    { "video": "video-lezioni/ecommerce-da-zero/lezione-3.mp4", "pdf": "pdf-lezioni/ecommerce-da-zero/lezione-3.pdf",
+      "t": "I costi veri dell'online: margini, spedizioni e commissioni",
+      "testo": "<p>Vendere online sembra senza costi finché non si fanno i conti: commissioni della piattaforma, percentuale sui pagamenti, imballi, spedizioni, resi e il tuo tempo. Il prezzo online si costruisce come quello del negozio, ma con più voci. Questa lezione mette le voci in fila con un esempio numerico.</p><p>Per procedere, segui questi passi:</p><ol><li>Parti dal costo del prodotto e aggiungi imballo e materiale di spedizione: scatole e protezioni non sono gratis.</li><li>Aggiungi le percentuali: commissione del canale e costo della transazione di pagamento si calcolano sul prezzo finale.</li><li>Decidi la politica di spedizione: a carico del cliente, gratuita sopra una soglia, o inclusa nel prezzo — ma sappi quanto ti costa davvero.</li><li>Metti in conto i resi: una percentuale degli ordini torna indietro, e il costo va spalmato sui prezzi.</li><li>Fai il conto al contrario: dal prezzo che il mercato accetta, sottrai tutto e verifica che resti un margine vero.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un venditore propone un prodotto a 29 euro su un marketplace. Tra commissione (15%), pagamenti, imballo e spedizione media, i costi superano 13 euro e il prodotto gli costa 14: margine 2 euro, prima dei resi. Alzando il prezzo a 34,90 e negoziando la spedizione, il margine diventa sostenibile: la matematica, fatta prima, evita mesi di lavoro in perdita.</p></div><p><strong>Errori da evitare:</strong> calcolare il margine sul prezzo senza commissioni, offrire «spedizione gratuita» senza averla messa nei prezzi, dimenticare il costo dei resi e del proprio tempo di preparazione ordini.</p><p>Un consiglio in più: Crea un foglio di calcolo con le voci di questa lezione e usalo per ogni prodotto nuovo: cinque minuti di conti prima valgono più di un mese di vendite sbagliate.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Margine online = prezzo meno prodotto, imballo, commissioni, pagamenti, spedizione e quota resi.</li><li>La spedizione «gratuita» la paga sempre qualcuno: va messa nei prezzi.</li><li>Il conto si fa al contrario, dal prezzo di mercato al margine.</li></ul></div>"
+    },
+    { "video": "video-lezioni/ecommerce-da-zero/lezione-4.mp4", "pdf": "pdf-lezioni/ecommerce-da-zero/lezione-4.pdf",
+      "t": "Obblighi di base: informazioni, prezzi e diritto di recesso",
+      "testo": "<p>Vendere online in Italia ed Europa comporta obblighi precisi verso i consumatori: informazioni complete sull'azienda e sui prodotti, prezzi chiari comprensivi di tutto, condizioni di vendita trasparenti e il diritto di recesso (di norma 14 giorni per i consumatori, con eccezioni previste dalla legge). Questa lezione orienta; per i testi legali del tuo negozio servono professionisti e modelli aggiornati.</p><p>Per procedere, segui questi passi:</p><ol><li>Mostra in modo completo: chi vende (dati aziendali), contatti, caratteristiche dei prodotti, prezzo totale con tasse e spedizioni.</li><li>Spiega prima dell'acquisto: tempi di consegna, modalità di pagamento, condizioni di reso e recesso.</li><li>Il consumatore ha di norma 14 giorni per recedere dagli acquisti a distanza, con eccezioni (per esempio beni personalizzati o deperibili): informalo prima, non dopo.</li><li>Conferma l'ordine con un riepilogo chiaro via email: è un documento, non una cortesia.</li><li>Tratta i dati dei clienti secondo la privacy: raccogli solo ciò che serve, proteggi gli accessi, informa con una pagina dedicata.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un piccolo negozio online riceve la richiesta di reso di un cliente dopo 20 giorni. Avendo pubblicato condizioni chiare e corrette — e potendo mostrare l'informativa accettata all'acquisto — la questione si risolve in una email cortese. La trasparenza preventiva è la migliore assistenza clienti.</p></div><p><strong>Errori da evitare:</strong> nascondere i costi di spedizione fino all'ultimo passo, non indicare i dati aziendali «tanto siamo piccoli», copiare le condizioni di un altro sito con prodotti e regole diversi.</p><p>Un consiglio in più: Leggi le tue pagine informative con gli occhi di un cliente diffidente: se una risposta manca, aggiungila prima che diventi un reclamo o una contestazione.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Trasparenza totale prima dell'acquisto: venditore, prezzi, consegne, resi.</li><li>Recesso del consumatore: di norma 14 giorni, con eccezioni di legge.</li><li>Per i testi legali servono fonti aggiornate e professionisti: questa lezione orienta, non sostituisce.</li></ul></div>"
+    },
+    { "video": "video-lezioni/ecommerce-da-zero/lezione-5.mp4", "pdf": "pdf-lezioni/ecommerce-da-zero/lezione-5.pdf",
+      "t": "Le schede prodotto che vendono: foto, titoli e descrizioni",
+      "testo": "<p>Online il cliente non tocca il prodotto: compra foto, titolo e descrizione. Una scheda efficace risponde alle domande che il cliente farebbe al banco — misure, materiali, uso, tempi — e lo fa con foto vere e testi onesti. Le schede scarse sono la prima causa di mancate vendite e di resi.</p><p>Per procedere, segui questi passi:</p><ol><li>Titolo chiaro con le parole che il cliente cerca: prodotto, caratteristica principale, uso o destinatario.</li><li>Foto: sfondo pulito, luce buona, prodotto da più lati, un dettaglio ravvicinato e una foto «in uso» per capire le dimensioni reali.</li><li>Descrizione in due parti: beneficio principale in due righe, poi le specifiche complete in elenco (misure, materiali, contenuto della confezione).</li><li>Inserisci le informazioni che prevengono i resi: taglie con misure in centimetri, colori reali, compatibilità, tempi di preparazione.</li><li>Chiudi con fiducia: chi vende, tempi di spedizione, assistenza e reso spiegati in breve.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una venditrice di borse artigianali aggiunge alle foto una borsetta fotografata accanto a una bottiglia d'acqua e con le misure in centimetri nella descrizione. I resi «pensavo fosse più grande» quasi spariscono e le domande ripetitive in chat si dimezzano.</p></div><p><strong>Errori da evitare:</strong> foto prese dai fornitori uguali a quelle di tutti i concorrenti, descrizioni copiate o piene di aggettivi e vuote di misure, nascondere i tempi di preparazione se un prodotto richiede giorni di lavoro.</p><p>Un consiglio in più: Scrivi ogni descrizione rispondendo alle ultime tre domande che i clienti ti hanno fatto su quel prodotto: le schede migliori nascono dalle domande vere.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il cliente compra foto, titolo e descrizione: devono sostituire il banco.</li><li>Misure, materiali e tempi scritti chiari prevengono i resi.</li><li>Foto vere e testi onesti: la fiducia vende più degli aggettivi.</li></ul></div>"
+    },
+    { "video": "video-lezioni/ecommerce-da-zero/lezione-6.mp4", "pdf": "pdf-lezioni/ecommerce-da-zero/lezione-6.pdf",
+      "t": "I primi 30 giorni: partire piano, imparare in fretta",
+      "testo": "<p>Il primo mese online non serve a diventare ricchi: serve a collaudare il sistema — ordini, pagamenti, imballi, spedizioni, assistenza — con volumi piccoli e correzioni rapide. Chi parte con questa mentalità arriva al terzo mese con un negozio che funziona; chi punta tutto sul lancio si scoraggia al primo intoppo.</p><p>Per procedere, segui questi passi:</p><ol><li>Settimana 1: pubblica pochi prodotti curati e fai tu stesso un ordine di prova, dall'acquisto alla consegna.</li><li>Settimana 2: annuncia l'apertura ai tuoi canali (clienti del negozio, social, scheda Google) e raccogli le prime domande.</li><li>Settimana 3: misura: visite, ordini, domande frequenti, resi e motivi; aggiusta schede e prezzi dove i dati parlano.</li><li>Settimana 4: aggiungi prodotti a piccoli lotti, solo dopo che i primi girano senza intoppi.</li><li>Ogni settimana scrivi tre righe: cosa ha funzionato, cosa no, cosa cambi. Il diario vale più delle impressioni.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negozio di giocattoli parte online con 12 prodotti e un ordine di prova fatto dalla titolare stessa, che scopre così un errore nei costi di spedizione visualizzati. Corretto prima dell'annuncio pubblico, l'errore non è costato né soldi né faccia: il collaudo è servito esattamente a questo.</p></div><p><strong>Errori da evitare:</strong> investire in pubblicità prima di aver collaudato consegne e assistenza, scoraggiarsi se il primo mese vende poco, aggiungere 100 prodotti per «sembrare grandi» prima di saperne spedire dieci.</p><p>Un consiglio in più: Fissa per il primo trimestre un obiettivo di apprendimento, non di fatturato: per esempio «50 ordini gestiti senza errori». I numeri di vendita seguono i sistemi che funzionano.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Primo mese = collaudo del sistema, non caccia al fatturato.</li><li>Ordine di prova completo prima dell'annuncio pubblico.</li><li>Diario settimanale di tre righe: funziona / non funziona / cambio.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Da quali prodotti conviene partire online?",
+      "opzioni": [
+        "Dalle rimanenze di magazzino",
+        "Dai prodotti già forti, spedibili e con margini che reggono i costi online",
+        "Da tutto il catalogo insieme"
+      ],
+      "corretta": 1,
+      "perche": "Punti di forza, spedibilità e margini: la selezione viene prima della piattaforma."
+    },
+    {
+      "q": "Qual è la differenza essenziale tra marketplace e sito proprio?",
+      "opzioni": [
+        "Il marketplace è gratis",
+        "Marketplace: traffico immediato ma commissioni e regole altrui; sito proprio: patrimonio tuo ma visitatori da costruire",
+        "Il sito proprio non ha costi"
+      ],
+      "corretta": 1,
+      "perche": "Traffico contro autonomia: spesso si usano entrambi con ruoli diversi."
+    },
+    {
+      "q": "Nel margine online, quali voci non vanno dimenticate?",
+      "opzioni": [
+        "Solo il costo del prodotto",
+        "Imballo, commissioni, costi di pagamento, spedizione e quota resi",
+        "Solo la spedizione"
+      ],
+      "corretta": 1,
+      "perche": "Il margine vero si calcola sottraendo tutte le voci, resi inclusi."
+    },
+    {
+      "q": "La «spedizione gratuita» per il venditore è davvero gratuita?",
+      "opzioni": [
+        "Sì",
+        "No: è un costo che va coperto nei prezzi o nelle soglie d'ordine",
+        "La paga il corriere"
+      ],
+      "corretta": 1,
+      "perche": "Gratuita per il cliente significa inclusa nei conti del venditore."
+    },
+    {
+      "q": "Di norma, quanti giorni ha il consumatore per recedere da un acquisto a distanza?",
+      "opzioni": [
+        "3 giorni",
+        "14 giorni, con eccezioni previste dalla legge",
+        "90 giorni"
+      ],
+      "corretta": 1,
+      "perche": "Il diritto di recesso è di norma 14 giorni, salvo eccezioni (personalizzati, deperibili...)."
+    },
+    {
+      "q": "Cosa deve essere chiaro prima dell'acquisto online?",
+      "opzioni": [
+        "Solo il nome del prodotto",
+        "Venditore, prezzo totale, consegne, pagamenti e condizioni di reso/recesso",
+        "Solo le foto"
+      ],
+      "corretta": 1,
+      "perche": "La trasparenza preventiva è un obbligo e la migliore assistenza."
+    },
+    {
+      "q": "Qual è la prima causa di resi evitabile con buone schede?",
+      "opzioni": [
+        "Il corriere lento",
+        "Schede senza misure, materiali e tempi chiari",
+        "Il prezzo troppo basso"
+      ],
+      "corretta": 1,
+      "perche": "Informazioni complete in scheda prevengono aspettative sbagliate e resi."
+    },
+    {
+      "q": "Come si riducono le domande ripetitive dei clienti?",
+      "opzioni": [
+        "Rispondendo più in fretta",
+        "Inserendo nelle descrizioni le risposte alle domande vere già ricevute",
+        "Nascondendo il contatto"
+      ],
+      "corretta": 1,
+      "perche": "Le schede migliori nascono dalle domande reali dei clienti."
+    },
+    {
+      "q": "Qual è lo scopo principale del primo mese online?",
+      "opzioni": [
+        "Diventare virali",
+        "Collaudare ordini, pagamenti, spedizioni e assistenza con volumi piccoli",
+        "Aggiungere più prodotti possibile"
+      ],
+      "corretta": 1,
+      "perche": "Prima il sistema che funziona, poi la crescita."
+    },
+    {
+      "q": "Cosa va fatto prima di annunciare l'apertura del negozio?",
+      "opzioni": [
+        "Un ordine di prova completo, dall'acquisto alla consegna",
+        "Un grande investimento pubblicitario",
+        "L'assunzione di un magazziniere"
+      ],
+      "corretta": 0,
+      "perche": "Il collaudo end-to-end scopre gli errori quando costano zero."
+    }
+  ]
+},
+{
+  "id": "negozio-online-operativo",
+  "area": "ecommerce-web",
+  "stato": "attivo",
+  "titolo": "Negozio online operativo: ordini, spedizioni e magazzino",
+  "livello": "Intermedio",
+  "descrizione": "La gestione quotidiana di un negozio online: dall'ordine alla consegna, imballi che proteggono, corrieri e tariffe, giacenze sincronizzate tra negozio fisico e online, e i numeri da guardare ogni settimana. Per chi vende già online e vuole smettere di rincorrere le emergenze.",
+  "lezioni": [
+    { "video": "video-lezioni/negozio-online-operativo/lezione-1.mp4", "pdf": "pdf-lezioni/negozio-online-operativo/lezione-1.pdf",
+      "t": "Dall'ordine alla spedizione: il flusso senza intoppi",
+      "testo": "<p>Un ordine online attraversa fasi precise: pagamento, preparazione, imballo, etichetta, consegna al corriere, tracciamento, consegna al cliente. Se ogni fase ha un posto, un tempo e un controllo, gli errori crollano. Il flusso si disegna una volta e si segue ogni giorno, anche quando gli ordini sono tre.</p><p>Per procedere, segui questi passi:</p><ol><li>Lavora gli ordini a lotti e a orari fissi: per esempio preparazione alle 10 e alle 16, invece che uno alla volta in continuazione.</li><li>Verifica il pagamento prima di preparare: ordine pagato e ordine in attesa non sono la stessa cosa.</li><li>Prepara con lista di prelievo e controllo finale: prodotto, variante, quantità, indirizzo.</li><li>Etichetta e documento di trasporto si controllano contro l'ordine prima di chiudere il pacco.</li><li>Comunica al cliente spedizione e tracciamento appena il pacco parte: riduce messaggi e ansia da entrambe le parti.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negozio passa dalla preparazione «quando capita» a due lotti giornalieri con lista di prelievo. Gli errori di variante spariscono in un mese e la titolare recupera un'ora al giorno: il flusso, non la velocità, ha fatto la differenza.</p></div><p><strong>Errori da evitare:</strong> preparare ordini non ancora pagati, chiudere i pacchi senza controllo contro la lista, spedire senza inviare mai il tracciamento al cliente.</p><p>Un consiglio in più: Appendi il flusso in cinque passi nel punto di preparazione: la procedura visibile si segue anche nei giorni di stanchezza e con personale nuovo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ordini a lotti e orari fissi, non in continuo.</li><li>Controllo pagamento → prelievo → verifica → etichetta → tracciamento comunicato.</li><li>La procedura scritta e visibile riduce gli errori più della fretta.</li></ul></div>"
+    },
+    { "video": "video-lezioni/negozio-online-operativo/lezione-2.mp4", "pdf": "pdf-lezioni/negozio-online-operativo/lezione-2.pdf",
+      "t": "Imballi che proteggono e costi sotto controllo",
+      "testo": "<p>L'imballo ha due lavori: far arrivare il prodotto intero e non costare più del necessario. Scatole giuste per dimensione, protezioni adeguate alla fragilità e materiali standardizzati riducono danni, resi e costi di spedizione (che spesso dipendono da peso e volume).</p><p>Per procedere, segui questi passi:</p><ol><li>Standardizza poche misure di scatole che coprono i tuoi prodotti: meno formati, meno costi e meno caos.</li><li>Proteggi in base alla fragilità vera: angoli, vuoti riempiti, prodotti separati tra loro dentro il pacco.</li><li>Controlla il peso volumetrico: per oggetti leggeri e ingombranti, il corriere può far pagare il volume, non i chili.</li><li>Inserisci nel pacco un biglietto con contatti e istruzioni per il reso: costa poco e alza la fiducia.</li><li>Registra i danni: se un prodotto si rompe spesso, il problema è l'imballo (o il prodotto), e i dati lo mostrano.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un venditore di ceramiche riduce le rotture dal 6% allo 0,5% cambiando una sola cosa: divisori interni e doppio strato nei punti di contatto, con un costo di 0,40 euro a pacco. I resi per danno costavano dieci volte tanto, tra rimborsi e spedizioni.</p></div><p><strong>Errori da evitare:</strong> usare scatole enormi piene di riempitivo «per sicurezza», riusare scatole rovinate per prodotti delicati, non sapere quanto costa l'imballo medio di un ordine.</p><p>Un consiglio in più: Pesa e misura i tuoi cinque pacchi più frequenti e scrivi la «ricetta» di imballo per ciascuno: chiunque prepari, il risultato è identico.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Imballo giusto = prodotto intero e costo noto.</li><li>Attenzione al peso volumetrico per oggetti leggeri e grandi.</li><li>Danni registrati: i dati dicono dove migliorare imballo o prodotto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/negozio-online-operativo/lezione-3.mp4", "pdf": "pdf-lezioni/negozio-online-operativo/lezione-3.pdf",
+      "t": "Corrieri e tariffe: scegliere e negoziare le spedizioni",
+      "testo": "<p>Il corriere è il tuo fattorino agli occhi del cliente: ritardi e pacchi danneggiati vengono attribuiti a te. Scegliere corriere e tariffe richiede conti sui tuoi volumi reali, zone e pesi tipici, e una prova sul campo. Anche i piccoli volumi possono ottenere condizioni migliori di quelle di listino, chiedendo.</p><p>Per procedere, segui questi passi:</p><ol><li>Raccogli i dati di un mese tipo: numero di spedizioni, pesi, dimensioni, zone di destinazione.</li><li>Confronta almeno due o tre offerte su quel profilo reale, inclusi supplementi (giacenza, zone remote, contrassegno).</li><li>Valuta i servizi oltre il prezzo: ritiro a domicilio, tracciamento, gestione delle giacenze, assistenza.</li><li>Prova il corriere con le spedizioni normali per qualche settimana prima di legarti a contratti lunghi.</li><li>Rinegozia a scadenze regolari: i volumi crescono e le tariffe devono seguirli.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negozio scopre, leggendo le fatture del corriere, che un terzo del costo erano supplementi per giacenze e zone disagiate. Aggiungendo ai clienti avvisi di consegna più chiari e scegliendo un corriere con secondo tentativo gratuito, i supplementi si dimezzano in due mesi.</p></div><p><strong>Errori da evitare:</strong> scegliere solo sul prezzo base senza leggere i supplementi, non controllare mai le fatture del corriere, restare anni con la prima tariffa trovata.</p><p>Un consiglio in più: Tieni una tabella semplice: spedizioni, costo totale, costo medio a pacco, per mese. È il numero che guida ogni trattativa e ogni soglia di spedizione gratuita.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Si sceglie sui dati reali: volumi, pesi, zone e supplementi.</li><li>Il prezzo base non basta: contano giacenze, ritiri e assistenza.</li><li>Costo medio a pacco: il numero da conoscere e rinegoziare.</li></ul></div>"
+    },
+    { "video": "video-lezioni/negozio-online-operativo/lezione-4.mp4", "pdf": "pdf-lezioni/negozio-online-operativo/lezione-4.pdf",
+      "t": "Magazzino unico: negozio fisico e online senza doppie vendite",
+      "testo": "<p>Chi vende in negozio e online sullo stesso magazzino rischia l'errore classico: l'ultimo pezzo venduto due volte. La cura è una sola fonte di verità per le giacenze, aggiornata in tempo reale o con regole di sicurezza (soglie, riserve) dove la tecnologia non arriva.</p><p>Per procedere, segui questi passi:</p><ol><li>Un unico registro di giacenza per entrambi i canali: due conteggi separati generano errori certi.</li><li>Aggiorna le giacenze a ogni vendita e a ogni arrivo merce, nello stesso momento in cui avvengono.</li><li>Per i pezzi unici o quasi, usa una soglia di sicurezza: sotto le ultime unità, l'online si ferma o avvisa dei tempi.</li><li>Fai inventari brevi e frequenti sulle referenze che girano: venti minuti a settimana battono il conteggio annuale disperato.</li><li>Quando la doppia vendita capita comunque: avvisa subito il cliente, proponi alternativa o rimborso immediato e scusati con un gesto concreto.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una cartoleria vende online l'ultimo album da disegno già promesso a una cliente del negozio. Da quel giorno, gli articoli sotto le tre unità escono automaticamente dalla vendita online: un piccolo margine di sicurezza che ha azzerato le doppie vendite e le scuse.</p></div><p><strong>Errori da evitare:</strong> aggiornare le giacenze «a fine giornata» sperando che non succeda nulla, tenere l'online come vetrina di prodotti in realtà esauriti, scoprire i disallineamenti solo dalle lamentele.</p><p>Un consiglio in più: Collega la soglia di sicurezza alla velocità di vendita: ciò che vendi ogni giorno richiede margine, ciò che vendi una volta al mese no.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Una sola giacenza per tutti i canali, aggiornata subito.</li><li>Soglie di sicurezza sui pezzi in esaurimento.</li><li>Inventari brevi e frequenti sulle referenze vive.</li></ul></div>"
+    },
+    { "video": "video-lezioni/negozio-online-operativo/lezione-5.mp4", "pdf": "pdf-lezioni/negozio-online-operativo/lezione-5.pdf",
+      "t": "Numeri da guardare ogni settimana: visite, conversioni, carrelli",
+      "testo": "<p>Un negozio online si guida con pochi numeri letti con regolarità: visite, tasso di conversione (quanti visitatori comprano), carrelli abbandonati, valore medio dell'ordine e resi. Non serve essere analisti: serve guardarli sempre lo stesso giorno e collegare ogni variazione a un'azione.</p><p>Per procedere, segui questi passi:</p><ol><li>Visite: da dove arrivano (social, Google, dirette)? Crescono dove stai investendo tempo?</li><li>Conversione: se molti visitano e pochi comprano, il problema è in schede, prezzi o fiducia — non nel traffico.</li><li>Carrelli abbandonati: costi di spedizione a sorpresa e registrazioni obbligatorie sono le cause classiche; un'email di recupero gentile recupera una parte delle vendite.</li><li>Valore medio ordine: soglie di spedizione gratuita e prodotti abbinati lo alzano senza sconti a pioggia.</li><li>Resi e motivi: ogni reso ha una causa (taglia, foto, tempi) che spesso si elimina in scheda.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negozio nota conversione dimezzata dopo un restyling. Guardando i numeri per pagina scopre che il costo di spedizione appariva solo all'ultimo passo: riportato in scheda, la conversione torna normale in una settimana. Senza i numeri, avrebbe dato la colpa «al mercato».</p></div><p><strong>Errori da evitare:</strong> guardare solo il fatturato, inseguire le visite con sconti continui che distruggono i margini, non collegare mai i resi alle schede prodotto.</p><p>Un consiglio in più: Crea un cruscotto di una pagina — cinque numeri, aggiornati il lunedì — e una riga di commento: in tre mesi avrai la storia vera del tuo negozio.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Cinque numeri: visite, conversione, carrelli, valore medio, resi.</li><li>Pochi visitatori = problema di traffico; molti visitatori e poche vendite = problema di offerta o fiducia.</li><li>Ogni variazione si collega a un'azione e si verifica la settimana dopo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/negozio-online-operativo/lezione-6.mp4", "pdf": "pdf-lezioni/negozio-online-operativo/lezione-6.pdf",
+      "t": "Assistenza post-vendita: tracciamenti, ritardi e resi gestiti bene",
+      "testo": "<p>Il post-vendita decide se un cliente torna e cosa racconterà di te. La maggior parte delle richieste riguarda tracciamento e ritardi: risposte rapide, informazioni vere e resi semplici trasformano un problema in fiducia. Le regole si scrivono prima, nelle pagine del negozio, e si applicano con coerenza.</p><p>Per procedere, segui questi passi:</p><ol><li>Rispondi entro tempi dichiarati (per esempio entro un giorno lavorativo) e sempre con un'informazione verificata, non con frasi generiche.</li><li>Per i ritardi: controlla tu il tracciamento, di' la verità sui tempi e aggiorna il cliente prima che sia lui a scrivere di nuovo.</li><li>Resi: istruzioni semplici in una pagina, etichetta o procedura chiara, rimborso nei tempi promessi e di legge.</li><li>Registra i motivi di contatto: le tre cause più frequenti indicano cosa sistemare in schede, imballi o corrieri.</li><li>Chiudi ogni problema con una verifica: il cliente conferma di aver ricevuto merce o rimborso; solo allora il caso è chiuso.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un pacco risulta «in giacenza» da quattro giorni. Il venditore se ne accorge dal controllo quotidiano dei tracciamenti, avvisa il cliente con le istruzioni per lo svincolo e il pacco arriva il giorno dopo. Il cliente lascia una recensione entusiasta: non per la velocità, ma per essere stato seguito.</p></div><p><strong>Errori da evitare:</strong> rispondere ai ritardi con «non dipende da noi», rendere il reso un percorso a ostacoli sperando che rinuncino, non registrare mai i motivi di contatto.</p><p>Un consiglio in più: Controlla ogni mattina i tracciamenti fermi o in giacenza: dieci minuti che prevengono la maggior parte dei messaggi arrabbiati della settimana.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Post-vendita: velocità, verità e resi semplici.</li><li>I tracciamenti si controllano in modo proattivo, non su lamentela.</li><li>I motivi di contatto registrati indicano dove migliorare il sistema.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Perché lavorare gli ordini a lotti e orari fissi?",
+      "opzioni": [
+        "Per sembrare più professionali",
+        "Perché riduce errori e interruzioni rispetto alla preparazione continua uno a uno",
+        "Perché i corrieri lo impongono"
+      ],
+      "corretta": 1,
+      "perche": "Lotti e lista di prelievo: meno errori, più tempo recuperato."
+    },
+    {
+      "q": "Cosa si verifica prima di preparare un ordine?",
+      "opzioni": [
+        "Il colore della scatola",
+        "Che il pagamento sia effettivamente andato a buon fine",
+        "Il meteo"
+      ],
+      "corretta": 1,
+      "perche": "Ordine pagato e ordine in attesa sono due cose diverse."
+    },
+    {
+      "q": "Che cos'è il peso volumetrico?",
+      "opzioni": [
+        "Il peso della scatola vuota",
+        "Il criterio per cui oggetti leggeri ma ingombranti possono essere tariffati sul volume",
+        "Il peso massimo del corriere"
+      ],
+      "corretta": 1,
+      "perche": "Per pacchi grandi e leggeri può costare il volume, non i chili."
+    },
+    {
+      "q": "Oltre al prezzo base, cosa conta nella scelta del corriere?",
+      "opzioni": [
+        "Il logo",
+        "Supplementi (giacenze, zone remote), ritiro, tracciamento e assistenza",
+        "Solo la velocità dichiarata"
+      ],
+      "corretta": 1,
+      "perche": "I supplementi e i servizi cambiano il costo reale e l'esperienza del cliente."
+    },
+    {
+      "q": "Qual è il numero chiave per trattare le tariffe di spedizione?",
+      "opzioni": [
+        "Il numero di prodotti in catalogo",
+        "Il costo medio reale a pacco, calcolato dalle fatture",
+        "Il prezzo medio dei prodotti"
+      ],
+      "corretta": 1,
+      "perche": "Costo medio a pacco da dati veri: la base di ogni negoziazione e soglia gratuita."
+    },
+    {
+      "q": "Come si evitano le doppie vendite tra negozio fisico e online?",
+      "opzioni": [
+        "Vendendo online solo la domenica",
+        "Giacenza unica aggiornata subito e soglie di sicurezza sugli ultimi pezzi",
+        "Sperando che non capiti"
+      ],
+      "corretta": 1,
+      "perche": "Una sola fonte di verità e margini di sicurezza sugli esaurimenti."
+    },
+    {
+      "q": "Molte visite e poche vendite indicano di solito un problema di...",
+      "opzioni": [
+        "Traffico",
+        "Schede, prezzi o fiducia (offerta), non di traffico",
+        "Corriere"
+      ],
+      "corretta": 1,
+      "perche": "Se arrivano e non comprano, il problema è dentro il negozio, non fuori."
+    },
+    {
+      "q": "Qual è la causa classica dei carrelli abbandonati?",
+      "opzioni": [
+        "Foto troppo belle",
+        "Costi di spedizione scoperti solo all'ultimo passo e registrazioni obbligatorie",
+        "Troppi metodi di pagamento"
+      ],
+      "corretta": 1,
+      "perche": "Trasparenza sui costi fin dalla scheda riduce gli abbandoni."
+    },
+    {
+      "q": "Cosa fai con un tracciamento fermo in giacenza da giorni?",
+      "opzioni": [
+        "Aspetti che il cliente scriva",
+        "Controlli e avvisi tu il cliente con le istruzioni per lo svincolo",
+        "Annulli l'ordine"
+      ],
+      "corretta": 1,
+      "perche": "Il controllo proattivo dei tracciamenti previene lamentele e recensioni negative."
+    },
+    {
+      "q": "A cosa serve registrare i motivi di contatto dell'assistenza?",
+      "opzioni": [
+        "A nulla, basta rispondere",
+        "Le cause più frequenti indicano cosa correggere in schede, imballi o spedizioni",
+        "A valutare i clienti"
+      ],
+      "corretta": 1,
+      "perche": "L'assistenza è un sensore: i suoi dati migliorano tutto il negozio."
+    }
+  ]
+},
+{
+  "id": "excel-per-lavoro",
+  "area": "ecommerce-web",
+  "stato": "attivo",
+  "titolo": "Excel e fogli di calcolo per il lavoro quotidiano",
+  "livello": "Intermedio",
+  "descrizione": "Il foglio di calcolo usato per lavorare davvero: elenchi, listini, conti, formule fondamentali (SOMMA, SE, CERCA.VERT spiegato semplice), grafici e stampe in ordine. Per uffici, negozi e attività che oggi fanno i conti su carta o «a mente». Esempi pratici su listini, magazzino e bilancio.",
+  "lezioni": [
+    { "video": "video-lezioni/excel-per-lavoro/lezione-1.mp4", "pdf": "pdf-lezioni/excel-per-lavoro/lezione-1.pdf",
+      "t": "Il foglio di calcolo senza paura: celle, righe e prime formule",
+      "testo": "<p>Un foglio di calcolo è una griglia intelligente: ogni casella (cella) può contenere un dato o una formula che calcola da sola. Chi capisce tre cose — riferimenti di cella, formule che iniziano con =, e il riempimento automatico — ha già in mano lo strumento che sostituisce calcolatrice e quaderni di conti.</p><p>Per procedere, segui questi passi:</p><ol><li>Ogni cella ha un indirizzo: lettera della colonna e numero della riga (per esempio B3).</li><li>Una formula inizia sempre con = e usa gli indirizzi: =A1+B1 si aggiorna da sola quando cambiano i numeri.</li><li>Le quattro operazioni e la SOMMA automatica coprono la maggior parte dei conti quotidiani.</li><li>Trascinando l'angolino di una cella, la formula si copia adattando gli indirizzi: è il gesto che fa risparmiare ore.</li><li>Salva spesso e con nomi parlanti: il file è un documento di lavoro, non un foglio volante.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negoziante trasforma il quaderno dei conti in un foglio con tre colonne — data, descrizione, importo — e una somma in fondo. A fine mese il totale è già pronto e senza errori di calcolatrice: il primo foglio utile si costruisce in venti minuti.</p></div><p><strong>Errori da evitare:</strong> scrivere i totali a mano dentro le celle invece di farli calcolare, usare il foglio come un foglio di carta (solo testi, niente formule), non salvare versioni e perdere il lavoro di ore.</p><p>Un consiglio in più: Impara due scorciatoie alla settimana (copia formule, somma automatica): la velocità nel foglio di calcolo è fatta di piccoli gesti ripetuti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Cella = indirizzo + contenuto; formula = calcolo che si aggiorna da solo.</li><li>Le formule iniziano con = e usano gli indirizzi, non i numeri scritti a mano.</li><li>Il trascinamento copia le formule adattandole: il gesto fondamentale.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-per-lavoro/lezione-2.mp4", "pdf": "pdf-lezioni/excel-per-lavoro/lezione-2.pdf",
+      "t": "Elenchi ordinati: filtri, ordinamenti e tabelle",
+      "testo": "<p>Il secondo superpotere del foglio è governare gli elenchi: clienti, prodotti, scadenze. Con intestazioni chiare, ordinamenti e filtri, un elenco di mille righe risponde in un secondo a domande come «chi scade questo mese?» o «cosa ho venduto di più?». La regola madre: una riga = un elemento, una colonna = un tipo di dato.</p><p>Per procedere, segui questi passi:</p><ol><li>Riga di intestazione sempre presente e chiara: Data, Cliente, Prodotto, Importo.</li><li>Niente righe vuote in mezzo all'elenco e niente celle unite: rompono ordinamenti e filtri.</li><li>Ordina per la colonna che ti serve (date, importi, nomi) ricordando di estendere l'ordinamento a tutte le colonne.</li><li>Usa i filtri per vedere solo ciò che ti serve: un cliente, un mese, una categoria.</li><li>Trasforma l'elenco in Tabella (funzione dedicata): filtri, formati e totali diventano automatici.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>La segretaria di uno studio trasforma l'elenco delle pratiche in una tabella con filtri. Alla domanda del titolare «quante pratiche scadono questa settimana?» risponde in dieci secondi filtrando la colonna delle date: prima serviva mezz'ora di sfoglio cartelle.</p></div><p><strong>Errori da evitare:</strong> mescolare dati diversi nella stessa colonna (date e note insieme), lasciare righe vuote «per separare», ordinare una sola colonna scollando i dati dalle loro righe.</p><p>Un consiglio in più: Prima di costruire un elenco, scrivi le intestazioni su carta: cinque minuti di progetto risparmiano ore di riparazioni sul file vivo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Una riga = un elemento, una colonna = un dato: la struttura comanda.</li><li>Filtri e ordinamenti rispondono alle domande in secondi.</li><li>La Tabella automatica rende l'elenco robusto e leggibile.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-per-lavoro/lezione-3.mp4", "pdf": "pdf-lezioni/excel-per-lavoro/lezione-3.pdf",
+      "t": "Le formule che servono davvero: SOMMA, MEDIA, SE e conteggi",
+      "testo": "<p>Non servono cento funzioni: ne bastano poche, imparate bene. SOMMA e MEDIA per i totali, CONTA per le quantità, SE per le decisioni automatiche («se la giacenza è sotto 5, scrivi DA ORDINARE»), e le loro varianti con condizioni (SOMMA.SE, CONTA.SE) per i totali mirati.</p><p>Per procedere, segui questi passi:</p><ol><li>SOMMA(intervallo) e MEDIA(intervallo): i totali e le medie senza calcolatrice.</li><li>CONTA.NUMERI conta le celle con numeri; CONTA.VALORI conta quelle non vuote: la differenza conta negli elenchi misti.</li><li>SE(condizione; valore se vero; valore se falso): la prima «decisione» automatica del foglio.</li><li>SOMMA.SE e CONTA.SE totalizzano solo le righe che rispettano un criterio: «somma le vendite di marzo».</li><li>Controlla sempre una formula nuova su un caso calcolato a mano: la fiducia si costruisce verificando.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un magazzino usa SE sulle giacenze: quando la quantità scende sotto la soglia, la cella scrive «DA ORDINARE» in automatico. La lista della spesa per i fornitori si compila da sola guardando la colonna, e le rotture di stock quasi spariscono.</p></div><p><strong>Errori da evitare:</strong> annidare formule lunghissime senza mai verificarle, scrivere i criteri con formati diversi dai dati (date come testo), fidarsi del primo risultato senza un controllo a mano.</p><p>Un consiglio in più: Tieni un foglio «palestra» dove provi ogni formula nuova su numeri piccoli e noti: quando serve sul lavoro, la formula è già collaudata.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Poche funzioni, verificate: SOMMA, MEDIA, CONTA, SE e le versioni .SE.</li><li>SE trasforma il foglio da calcolatrice a assistente che segnala.</li><li>Ogni formula nuova si valida con un calcolo a mano.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-per-lavoro/lezione-4.mp4", "pdf": "pdf-lezioni/excel-per-lavoro/lezione-4.pdf",
+      "t": "CERCA.VERT spiegato semplice: collegare listini e tabelle",
+      "testo": "<p>CERCA.VERT è la funzione che «cerca un codice in una tabella e riporta il dato corrispondente»: dal codice prodotto al prezzo, dalla matricola al nome. È la funzione che collega i fogli tra loro e trasforma il foglio di calcolo in un piccolo gestionale. Si impara con un esempio concreto di listino.</p><p>Per procedere, segui questi passi:</p><ol><li>La struttura: CERCA.VERT(cosa cerco; dove cerco; quale colonna restituire; FALSO per la corrispondenza esatta).</li><li>La tabella di ricerca deve avere il codice nella prima colonna: CERCA.VERT guarda sempre a destra del codice.</li><li>Usa quasi sempre FALSO (corrispondenza esatta): con VERO i risultati possono essere approssimati e sbagliati senza avvisare.</li><li>Blocca l'intervallo della tabella con i riferimenti assoluti ($) quando copi la formula su molte righe.</li><li>Se il codice non esiste, la funzione restituisce un errore: SE.ERRORE lo trasforma in un messaggio gentile («codice non trovato»).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negozio collega il foglio degli ordini al listino: digitando il codice articolo, prezzo e descrizione si compilano da soli. Gli errori di prezzo in fattura spariscono e preparare un preventivo diventa questione di minuti invece che di sfoglio listini.</p></div><p><strong>Errori da evitare:</strong> dimenticare il FALSO finale e ottenere prezzi «quasi giusti», cercare codici scritti in formati diversi (testo contro numero), non bloccare l'intervallo e vedere la tabella «scivolare» copiando la formula.</p><p>Un consiglio in più: Costruisci il tuo primo CERCA.VERT su dieci righe di prova con codici che conosci: quando il meccanismo è chiaro su dieci, funziona uguale su diecimila.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>CERCA.VERT: dal codice al dato, collegando le tabelle.</li><li>Codice in prima colonna, corrispondenza esatta (FALSO), intervallo bloccato con $.</li><li>SE.ERRORE trasforma gli errori in messaggi utili.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-per-lavoro/lezione-5.mp4", "pdf": "pdf-lezioni/excel-per-lavoro/lezione-5.pdf",
+      "t": "Grafici e stampe: mostrare i numeri in modo che si capiscano",
+      "testo": "<p>Un numero in tabella convince chi lo ha scritto; un grafico giusto convince tutti gli altri. Istogrammi per confrontare, linee per gli andamenti, torte solo per parti di un tutto. E la stampa va preparata: area di stampa, intestazioni ripetute e anteprima, perché un foglio stampato male sembra un lavoro fatto male.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli il grafico dal messaggio: confronto tra categorie = colonne; andamento nel tempo = linee; quote di un totale = torta (con poche fette).</li><li>Titolo del grafico che dice la conclusione («Vendite per mese: picco a maggio»), non «Grafico 1».</li><li>Pulisci: togli griglie e decorazioni inutili, evidenzia il dato protagonista con un colore diverso.</li><li>Per la stampa: imposta area di stampa, orientamento e adatta alla pagina; ripeti la riga di intestazione su ogni foglio.</li><li>Controlla sempre l'anteprima di stampa: è lì che si vedono colonne tagliate e pagine bianche inutili.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un'associazione presenta ai soci il bilancio con un grafico a colonne delle entrate per trimestre invece di tre pagine di numeri. Le domande in assemblea si concentrano sulle scelte, non sui conti: il grafico ha fatto il suo lavoro di traduzione.</p></div><p><strong>Errori da evitare:</strong> usare la torta per andamenti nel tempo, grafici con dieci colori e nessuna conclusione, stampare senza anteprima e scoprire le colonne tagliate in riunione.</p><p>Un consiglio in più: Un grafico per messaggio: se devi mostrare due cose, fai due grafici piccoli invece di uno illeggibile.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il grafico traduce i numeri: colonne per confronti, linee per andamenti, torta per quote.</li><li>Titoli che dicono la conclusione, non l'argomento generico.</li><li>Anteprima di stampa sempre: area, intestazioni, adattamento.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-per-lavoro/lezione-6.mp4", "pdf": "pdf-lezioni/excel-per-lavoro/lezione-6.pdf",
+      "t": "Dal foglio al sistema: listino, magazzino e conti in un unico file",
+      "testo": "<p>La lezione finale unisce i pezzi: un unico file di lavoro con fogli collegati — Listino (con CERCA.VERT), Magazzino (con avvisi di soglia), Vendite (con totali per mese) e Cruscotto (con i numeri chiave). È il «gestionale povero» che basta a moltissime piccole attività, a patto di proteggerlo e aggiornarlo con disciplina.</p><p>Per procedere, segui questi passi:</p><ol><li>Un foglio per funzione, nomi chiari: i collegamenti tra fogli usano le stesse formule imparate.</li><li>Proteggi le celle con formule (blocco del foglio con aree di inserimento libere): gli errori nascono dalle formule cancellate per sbaglio.</li><li>Inserisci i dati sempre nello stesso modo e nello stesso momento: la disciplina batte la complessità.</li><li>Copia di sicurezza automatica o settimanale su un altro supporto: il file unico è prezioso e fragile.</li><li>Ogni mese, archivia una fotografia del file (copia con la data) e ripulisci: il sistema resta leggibile negli anni.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una piccola attività di catering gestisce listino, magazzino e preventivi in un unico file costruito con queste regole. Quando il titolare valuta un vero gestionale, scopre di aver già chiaro cosa chiedere: il foglio gli ha insegnato i suoi processi, oltre ad averlo servito per due anni.</p></div><p><strong>Errori da evitare:</strong> far modificare il file a tutti senza protezioni, tenere l'unica copia sul computer più vecchio dell'ufficio, aggiungere fogli e colonne senza criterio finché nessuno capisce più il file.</p><p>Un consiglio in più: Scrivi sulla prima pagina del file le sue tre regole d'uso (chi inserisce, quando, cosa non toccare): il sistema è fatto di abitudini, non di formule.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Un file, più fogli collegati: listino, magazzino, vendite, cruscotto.</li><li>Formule protette, inserimenti disciplinati, copie di sicurezza.</li><li>Il foglio-sistema insegna i tuoi processi: è il primo passo verso qualsiasi gestionale.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come inizia sempre una formula in un foglio di calcolo?",
+      "opzioni": [
+        "Con il simbolo #",
+        "Con il segno = seguito da riferimenti e operazioni",
+        "Con la parola FORMULA"
+      ],
+      "corretta": 1,
+      "perche": "Il segno = dice alla cella di calcolare; gli indirizzi rendono il calcolo aggiornabile."
+    },
+    {
+      "q": "Perché nelle formule si usano gli indirizzi di cella invece dei numeri?",
+      "opzioni": [
+        "Per tradizione",
+        "Perché se i numeri cambiano, la formula si aggiorna da sola",
+        "Perché è più veloce scriverli"
+      ],
+      "corretta": 1,
+      "perche": "I riferimenti sono la differenza tra un foglio vivo e una foto di conti."
+    },
+    {
+      "q": "Qual è la regola madre per costruire un elenco?",
+      "opzioni": [
+        "Celle unite per i titoli",
+        "Una riga = un elemento, una colonna = un tipo di dato, con intestazioni chiare",
+        "Righe vuote per separare i gruppi"
+      ],
+      "corretta": 1,
+      "perche": "Struttura regolare = filtri, ordinamenti e formule affidabili."
+    },
+    {
+      "q": "Cosa fa la funzione SE?",
+      "opzioni": [
+        "Somma solo i numeri pari",
+        "Restituisce un valore se la condizione è vera e un altro se è falsa: decide automaticamente",
+        "Conta le celle vuote"
+      ],
+      "corretta": 1,
+      "perche": "SE porta le decisioni nel foglio: per esempio «DA ORDINARE» sotto la soglia di giacenza."
+    },
+    {
+      "q": "A cosa servono SOMMA.SE e CONTA.SE?",
+      "opzioni": [
+        "A sommare tutto senza distinzioni",
+        "A totalizzare solo le righe che rispettano un criterio",
+        "A proteggere il foglio"
+      ],
+      "corretta": 1,
+      "perche": "Sono i totali mirati: vendite di un mese, ordini di un cliente, e così via."
+    },
+    {
+      "q": "In CERCA.VERT, perché si usa quasi sempre FALSO come ultimo argomento?",
+      "opzioni": [
+        "Perché è obbligatorio",
+        "Perché impone la corrispondenza esatta del codice: con VERO i risultati possono essere approssimati e sbagliati",
+        "Perché rende la formula più veloce"
+      ],
+      "corretta": 1,
+      "perche": "La corrispondenza esatta evita prezzi «quasi giusti» senza nessun avviso."
+    },
+    {
+      "q": "Dove deve trovarsi il codice cercato da CERCA.VERT nella tabella?",
+      "opzioni": [
+        "In qualsiasi colonna",
+        "Nella prima colonna della tabella di ricerca",
+        "Nell'ultima riga"
+      ],
+      "corretta": 1,
+      "perche": "CERCA.VERT cerca nella prima colonna e restituisce dati dalle colonne a destra."
+    },
+    {
+      "q": "Quale grafico conviene per mostrare l'andamento delle vendite nel tempo?",
+      "opzioni": [
+        "La torta",
+        "Il grafico a linee",
+        "Nessun grafico, solo numeri"
+      ],
+      "corretta": 1,
+      "perche": "Linee per gli andamenti, colonne per i confronti, torta solo per quote di un totale."
+    },
+    {
+      "q": "Prima di stampare un foglio di lavoro, cosa è indispensabile?",
+      "opzioni": [
+        "Cambiare i colori",
+        "Controllare l'anteprima: area di stampa, intestazioni ripetute, adattamento alla pagina",
+        "Stampare due copie di prova intere"
+      ],
+      "corretta": 1,
+      "perche": "L'anteprima rivela tagli e pagine inutili prima che diventino carta sprecata."
+    },
+    {
+      "q": "Qual è la protezione più importante per un file-sistema usato ogni giorno?",
+      "opzioni": [
+        "Tenerlo segreto ai collaboratori",
+        "Proteggere le celle con formule e fare copie di sicurezza regolari",
+        "Non aprirlo mai"
+      ],
+      "corretta": 1,
+      "perche": "Formule protette dagli errori accidentali e backup: il file unico è prezioso e fragile."
     }
   ]
 }
