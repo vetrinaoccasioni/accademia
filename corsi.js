@@ -3303,6 +3303,1376 @@ window.ACC_CORSI = [
       "perche": "Formule protette dagli errori accidentali e backup: il file unico è prezioso e fragile."
     }
   ]
+},
+{
+  "id": "inglese-da-zero",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Inglese da zero: le prime 500 parole",
+  "livello": "Base",
+  "descrizione": "Un percorso dolce per chi parte davvero da zero: saluti, numeri, famiglia, casa, cibo e le frasi che servono ogni giorno. Impari le prime 500 parole utili a gruppi, con pronuncia guidata a parole e tanti esempi siciliani, senza grammatica difficile all'inizio.",
+  "lezioni": [
+    { "video": "video-lezioni/inglese-da-zero/lezione-1.mp4", "pdf": "pdf-lezioni/inglese-da-zero/lezione-1.pdf",
+      "t": "Salutarsi e presentarsi: le prime venti frasi",
+      "testo": "<p>La prima cosa che serve in una lingua non è la grammatica perfetta, ma rompere il ghiaccio. Con venti frasi brevi puoi salutare, dire il tuo nome, da dove vieni, che lavoro fai e congedarti con cortesia. In inglese i saluti cambiano con l'ora del giorno e con la confidenza: imparare queste differenze ti fa sembrare subito più sicuro, anche con un vocabolario piccolo.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara i saluti per ora: Good morning (buongiorno, la mattina), Good afternoon (pomeriggio), Good evening (sera), Good night solo quando vai a dormire.</li><li>Presentati con tre frasi corte: Hello, my name is... (ciao, mi chiamo...), I am from Sicily (sono della Sicilia), I live in... (vivo a...).</li><li>Aggiungi il lavoro: I am a shopkeeper (negoziante), I am a driver (autista), I work in a hotel (lavoro in un albergo).</li><li>Usa le parole gentili in ogni scambio: please (per favore), thank you (grazie), excuse me (mi scusi), you are welcome (prego).</li><li>Chiudi con cortesia: Nice to meet you (piacere di conoscerti), See you soon (a presto), Have a nice day (buona giornata).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al mercato di Termini Imerese un turista ti chiede qualcosa. Anche se non capisci tutto, puoi sorridere e dire: Hello, good morning. My name is Gianluca, I am from Sicily. Sorry, I speak a little English. Hai rotto il ghiaccio, hai detto chi sei e hai avvisato con onestà che parli poco inglese: nove volte su dieci l'altra persona rallenterà e ti aiuterà.</p></div><p><strong>Errori da evitare:</strong> dire Good night per salutare quando arrivi la sera (si usa solo per andare a dormire; all'arrivo si dice Good evening), tradurre parola per parola «io sono Gianluca» con I am Gianluca va bene, ma non dire I have 50 years per l'età: in inglese gli anni si «sono», I am 50 years old.</p><p>Un consiglio in più: Scrivi le tue tre frasi di presentazione su un foglietto e ripetile ad alta voce ogni mattina per una settimana: devono uscire senza pensare, come il tuo nome in italiano.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>I saluti cambiano con l'ora: morning, afternoon, evening; night solo per dormire.</li><li>Presentarsi richiede tre frasi: nome, provenienza, lavoro.</li><li>Please, thank you ed excuse me rendono gentile anche un inglese piccolissimo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-da-zero/lezione-2.mp4", "pdf": "pdf-lezioni/inglese-da-zero/lezione-2.pdf",
+      "t": "Numeri, giorni, mesi e l'ora senza confusione",
+      "testo": "<p>Numeri e tempo sono ovunque: prezzi, orari di apertura, appuntamenti, date di consegna. Se sbagli un numero, sbagli un prezzo o un incontro. Questa lezione costruisce i numeri da 0 a 1.000, i giorni della settimana, i mesi e il modo semplice per dire l'ora, con trucchi per non confondere le coppie che si assomigliano, come thirteen e thirty.</p><p>Per procedere, segui questi passi:</p><ol><li>Costruisci i numeri a blocchi: da 0 a 12 si imparano a memoria, da 13 a 19 finiscono in -teen, le decine finiscono in -ty: twenty, thirty, forty, fifty.</li><li>Per le centinaia usa hundred: one hundred (100), two hundred (200); per i prezzi leggi le cifre con calma, per esempio twenty-five euros.</li><li>Impara i giorni: Monday lunedì, Tuesday martedì, Wednesday mercoledì, Thursday giovedì, Friday venerdì, Saturday sabato, Sunday domenica.</li><li>Impara i mesi con le stagioni: January, February, March, April in primavera e così via fino a December; in inglese mesi e giorni vogliono la maiuscola.</li><li>Per l'ora usa la forma semplice: It is three o'clock (sono le tre), It is half past four (sono le quattro e mezza), It is nine thirty (sono le nove e trenta).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una cliente straniera chiede a che ora chiude il negozio. Rispondi: We close at seven thirty, on Saturday at one o'clock. We are closed on Sunday. Hai dato chiusura infrasettimanale, chiusura del sabato e giorno di riposo con tre frasi corte e numeri chiari: è esattamente l'inglese che serve a una piccola attività.</p></div><p><strong>Errori da evitare:</strong> confondere thirteen (13) e thirty (30) parlando in fretta, dire i giorni con la minuscola nelle frasi scritte, usare l'orario italiano parola per parola come «le sette e un quarto» tradotto male: si dice a quarter past seven.</p><p>Un consiglio in più: Quando detti un numero importante, ripetilo due volte e fattelo ripetere: thirty, three-zero. La ripetizione con le cifre separate elimina quasi tutti gli errori sui prezzi e sui telefoni.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Le decine finiscono in -ty, i numeri da 13 a 19 in -teen: ascolta la fine della parola.</li><li>Giorni e mesi in inglese si scrivono con la maiuscola.</li><li>Per l'ora bastano o'clock, half past e la forma diretta nove-trenta.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-da-zero/lezione-3.mp4", "pdf": "pdf-lezioni/inglese-da-zero/lezione-3.pdf",
+      "t": "Famiglia, casa e oggetti di ogni giorno",
+      "testo": "<p>Le parole più utili sono quelle delle cose che tocchi ogni giorno: le persone di casa, le stanze, i mobili, gli oggetti in cucina e in negozio. Impararle a gruppi collegati a una stanza o a un momento della giornata le rende facili da ricordare, perché ogni parola ha un posto vero nella tua vita e non resta una lista astratta da dimenticare.</p><p>Per procedere, segui questi passi:</p><ol><li>Parti dalla famiglia: mother madre, father padre, wife moglie, husband marito, son figlio, daughter figlia, brother fratello, sister sorella.</li><li>Gira per le stanze: kitchen cucina, bedroom camera da letto, bathroom bagno, living room soggiorno, door porta, window finestra.</li><li>Nomina gli oggetti grandi: table tavolo, chair sedia, bed letto, car macchina, key chiave, phone telefono, bag borsa.</li><li>Aggiungi i possessivi: my house la mia casa, your key la tua chiave, his car la sua auto (di lui), her bag la sua borsa (di lei).</li><li>Costruisci frasi con this is: This is my house (questa è casa mia), This is our shop (questo è il nostro negozio).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Devi descrivere casa tua a una coppia che cerca un affitto per le vacanze. Dici: The house has a kitchen, two bedrooms and a bathroom. This is the living room, with a table and four chairs. Poche parole, tutte concrete: gli ospiti vedono la casa con la mente e tu hai usato solo vocaboli di questa lezione.</p></div><p><strong>Errori da evitare:</strong> usare his e her a caso (his è di lui, her è di lei), dimenticare che in inglese l'aggettivo va prima del nome: a big house, non a house big, cercare parole rare invece di usare bene le cinquanta più comuni.</p><p>Un consiglio in più: Etichetta dieci oggetti di casa con un post-it con la parola inglese per una settimana: impari senza studiare, perché leggi la parola ogni volta che usi l'oggetto.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Si impara meglio a gruppi: famiglia, stanze, oggetti.</li><li>L'aggettivo in inglese va prima del nome: a small shop, a new car.</li><li>His vuol dire di lui, her vuol dire di lei.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-da-zero/lezione-4.mp4", "pdf": "pdf-lezioni/inglese-da-zero/lezione-4.pdf",
+      "t": "Chiedere informazioni e capire le indicazioni",
+      "testo": "<p>Perdere la strada in un posto nuovo è normale; saper chiedere è la competenza che ti salva. Servono poche strutture: iniziare con excuse me, chiedere dove si trova qualcosa, capire destra, sinistra, dritto e vicino-lontano. Anche se non capisci tutta la risposta, riconoscere le parole chiave di direzione ti porta quasi sempre a destinazione.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri sempre con cortesia: Excuse me, can you help me? (Mi scusi, può aiutarmi?).</li><li>Chiedi con Where is...?: Where is the station? (Dov'è la stazione?), Where is the pharmacy? (Dov'è la farmacia?).</li><li>Impara le direzioni: turn left gira a sinistra, turn right gira a destra, go straight vai dritto, cross the street attraversa la strada.</li><li>Impara le distanze nelle parole: near vicino, far lontano, next to accanto a, in front of davanti a, behind dietro.</li><li>Se non capisci, dillo senza vergogna: Can you repeat, please? (Può ripetere, per favore?) e Can you speak slowly? (Può parlare lentamente?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Palermo un visitatore ti ferma: Excuse me, where is the cathedral? Tu sai rispondere con calma: Go straight, then turn left. The cathedral is next to the square, it is near. Anche con qualche imperfezione, la persona arriva: le indicazioni valgono per le parole di direzione, non per la grammatica perfetta.</p></div><p><strong>Errori da evitare:</strong> indicare solo con la mano senza parole (la persona deve ricordare la strada dopo l'angolo), confondere left e right sotto pressione, avere paura di chiedere la ripetizione e annuire senza aver capito.</p><p>Un consiglio in più: Allena left e right con un trucco fisico: la mano sinistra aperta forma una L. Prima di rispondere a un'indicazione, fai un respiro e controlla le mani: un secondo in più, zero errori.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni domanda di informazione inizia con Excuse me.</li><li>Left, right, straight, near e far sono le cinque parole chiave delle indicazioni.</li><li>Chiedere di ripetere lentamente è un diritto, non una vergogna.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-da-zero/lezione-5.mp4", "pdf": "pdf-lezioni/inglese-da-zero/lezione-5.pdf",
+      "t": "Mangiare e bere: bar, ristorante e spesa",
+      "testo": "<p>Cibo e bevande sono il cuore delle vacanze e del lavoro di tante attività siciliane. Con il vocabolario di questa lezione puoi ordinare al bar, capire un menu semplice, fare la spesa e aiutare un cliente a scegliere cosa mangiare, nominando piatti, bevande, frutta e le quantità più comuni.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara le bevande: water acqua, coffee caffè, tea tè, milk latte, wine vino, beer birra, orange juice succo d'arancia.</li><li>Impara i cibi base: bread pane, pasta pasta, pizza pizza, meat carne, fish pesce, cheese formaggio, eggs uova, salad insalata.</li><li>Aggiungi frutta e dolci: apple mela, orange arancia, lemon limone, cake torta, ice cream gelato.</li><li>Ordina con I would like... (vorrei...) o Can I have...? (posso avere...?): I would like a coffee, please.</li><li>Chiedi conto e prezzi: How much is it? (Quanto costa?), The bill, please (il conto, per favore), Is breakfast included? (La colazione è inclusa?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Nel tuo bar entra una turista: Good morning, can I have a coffee and a cake, please? How much is it? Tu rispondi: Good morning. The coffee is one euro fifty, the cake is three euros. Total five euros, thank you. Scambio breve, prezzi chiari, cortesia: il cliente si sente accolto e tu hai lavorato in inglese senza fatica.</p></div><p><strong>Errori da evitare:</strong> tradurre «vorrei un caffè» con I want in modo secco (meglio I would like, più gentile), confondere meat (carne) e fish (pesce) nelle ordinazioni, dimenticare please nelle richieste: in inglese senza please una richiesta suona come un ordine.</p><p>Un consiglio in più: Costruisci il tuo menu personale: scrivi in inglese i dieci prodotti che vendi o ordini più spesso e tienili vicino alla cassa o in tasca. Il vocabolario che serve a te batte qualsiasi lista generale.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>I would like è la formula gentile per ordinare e chiedere.</li><li>How much is it? è la domanda chiave per ogni prezzo.</li><li>Please trasforma un ordine in una richiesta cortese.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-da-zero/lezione-6.mp4", "pdf": "pdf-lezioni/inglese-da-zero/lezione-6.pdf",
+      "t": "I verbi che fanno tutto: essere, avere, potere, volere",
+      "testo": "<p>Con quattro verbi ben usati puoi costruire centinaia di frasi: be (essere), have (avere), can (potere/saper fare), want e would like (volere). Questa lezione li mette in frasi complete al presente, con le forme negative e le domande più comuni, così chiudi il corso con la capacità di dire chi sei, cosa hai, cosa sai fare e cosa desideri.</p><p>Per procedere, segui questi passi:</p><ol><li>Be al presente: I am, you are, he/she is, we are, they are. Frasi: I am Italian, She is my sister, We are open.</li><li>Have per possesso ed età vissuta diversamente: I have a shop (ho un negozio), They have two children; ma l'età usa be: I am forty years old.</li><li>Can per capacità e possibilità: I can help you (posso aiutarti), Can you come tomorrow? (Puoi venire domani?), negativo cannot o can't.</li><li>Want per desideri diretti e would like per la forma gentile: I want to learn (voglio imparare), I would like to book (vorrei prenotare).</li><li>Forma negativa semplice: aggiungi not dopo be e can: I am not tired con contrazione I'm not, I can't swim; con gli altri verbi si usa don't: I don't understand (non capisco).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un cliente scrive al tuo B&B: Can you help me? I would like a room for two nights. We are two people and we have a small dog. Rispondi: Yes, of course. We have a room. The dog is welcome. I can send you the price. In quattro righe hai usato can, would like, be e have: è la prova che con quattro verbi si lavora davvero.</p></div><p><strong>Errori da evitare:</strong> dire I have fifty years per l'età, dimenticare la -s alla terza persona con i verbi normali al presente (he works, she speaks), usare can seguito da to: si dice I can swim, non I can to swim.</p><p>Un consiglio in più: Scrivi cinque frasi vere su di te, una per verbo: I am..., I have..., I can..., I want..., I would like... Se sai dire queste cinque cose, sai già presentare te stesso e la tua attività in inglese.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Be, have, can e would like costruiscono la maggior parte delle frasi quotidiane.</li><li>L'età in inglese usa be: I am fifty years old.</li><li>Dopo can il verbo va senza to: I can help you.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come saluti una persona che incontri alle nove di sera, quando arrivi?",
+      "opzioni": [
+        "Good night",
+        "Good evening",
+        "Good afternoon"
+      ],
+      "corretta": 1,
+      "perche": "All'arrivo di sera si dice Good evening; Good night si usa solo per andare a dormire."
+    },
+    {
+      "q": "Come dici correttamente la tua età, 50 anni, in inglese?",
+      "opzioni": [
+        "I have 50 years",
+        "I am 50 years old",
+        "I have 50 years old"
+      ],
+      "corretta": 1,
+      "perche": "In inglese l'età si esprime con il verbo be: I am 50 years old."
+    },
+    {
+      "q": "Quale coppia è corretta?",
+      "opzioni": [
+        "thirteen = 30, thirty = 13",
+        "thirteen = 13, thirty = 30",
+        "thirteen = 3, thirty = 13"
+      ],
+      "corretta": 1,
+      "perche": "I numeri da 13 a 19 finiscono in -teen; le decine finiscono in -ty."
+    },
+    {
+      "q": "Come si dice «sono le quattro e mezza»?",
+      "opzioni": [
+        "It is half past four",
+        "It is four and half o'clock",
+        "It is half to four"
+      ],
+      "corretta": 0,
+      "perche": "Half past più l'ora indica i trenta minuti dopo quell'ora."
+    },
+    {
+      "q": "Cosa significa «her bag»?",
+      "opzioni": [
+        "La borsa di lui",
+        "La borsa di lei",
+        "La nostra borsa"
+      ],
+      "corretta": 1,
+      "perche": "Her è il possessivo femminile: di lei. His significa di lui."
+    },
+    {
+      "q": "Come chiedi cortesemente dov'è la farmacia?",
+      "opzioni": [
+        "Where pharmacy?",
+        "Excuse me, where is the pharmacy?",
+        "Pharmacy where is it now?"
+      ],
+      "corretta": 1,
+      "perche": "Excuse me apre con cortesia e Where is...? è la struttura corretta per chiedere un luogo."
+    },
+    {
+      "q": "Un cartello dice «turn left, then go straight». Cosa devi fare?",
+      "opzioni": [
+        "Girare a destra e poi tornare indietro",
+        "Girare a sinistra e poi andare dritto",
+        "Fermarti subito"
+      ],
+      "corretta": 1,
+      "perche": "Left è sinistra, straight è dritto."
+    },
+    {
+      "q": "Qual è la formula più gentile per ordinare un caffè?",
+      "opzioni": [
+        "I want a coffee",
+        "Give me a coffee",
+        "I would like a coffee, please"
+      ],
+      "corretta": 2,
+      "perche": "I would like con please è la forma cortese per ordinare e chiedere."
+    },
+    {
+      "q": "Quale frase è corretta?",
+      "opzioni": [
+        "I can to swim",
+        "I can swim",
+        "I cans swim"
+      ],
+      "corretta": 1,
+      "perche": "Dopo can il verbo va nella forma base, senza to."
+    },
+    {
+      "q": "Come chiedi «quanto costa?» per un singolo oggetto?",
+      "opzioni": [
+        "How much is it?",
+        "How many is it?",
+        "What price you want?"
+      ],
+      "corretta": 0,
+      "perche": "How much is it? è la domanda standard per il prezzo di una cosa."
+    }
+  ]
+},
+{
+  "id": "inglese-per-viaggiare",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Inglese per viaggiare senza pensieri",
+  "livello": "Base",
+  "descrizione": "L'inglese pratico per partire sereno: aeroporto, albergo, mezzi di trasporto, ristorante, shopping e piccoli imprevisti. Ogni lezione ti dà le frasi pronte per una tappa del viaggio, spiegate parola per parola, così sai cosa dire e cosa aspettarti in risposta.",
+  "lezioni": [
+    { "video": "video-lezioni/inglese-per-viaggiare/lezione-1.mp4", "pdf": "pdf-lezioni/inglese-per-viaggiare/lezione-1.pdf",
+      "t": "In aeroporto: check-in, bagagli e imbarco",
+      "testo": "<p>L'aeroporto è la prima prova di inglese del viaggio, ma le domande sono quasi sempre le stesse: documento, bagaglio, posto, gate. Se conosci le frasi standard del check-in e degli annunci principali, attraversi l'aeroporto con calma anche la prima volta, perché riconosci le parole chiave anche dentro frasi lunghe.</p><p>Per procedere, segui questi passi:</p><ol><li>Prepara i documenti e le frasi base: Here is my passport (ecco il mio passaporto), I have a reservation (ho una prenotazione).</li><li>Al banco: I would like a window seat (vorrei un posto finestrino) o an aisle seat (posto corridoio); chiedi Is the flight on time? (Il volo è in orario?).</li><li>Per i bagagli: This is my hand luggage (bagaglio a mano), This bag goes in the hold (questa valigia va in stiva), How many kilos? (Quanti chili?).</li><li>Riconosci gli annunci: boarding (imbarco), gate (uscita di imbarco), delayed (in ritardo), cancelled (cancellato), last call (ultima chiamata).</li><li>Ai controlli usa le frasi semplici: I have a laptop in my bag, Do I need to take off my shoes? (Devo togliere le scarpe?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al check-in a Catania l'impiegata chiede: Window or aisle? Tu rispondi: Window, please. Poi: Any luggage to check in? E tu: Yes, one bag. Here is my passport. In trenta secondi hai finito, senza gesti e senza stress, perché erano esattamente le domande preparate in questa lezione.</p></div><p><strong>Errori da evitare:</strong> arrivare al banco senza documento in mano, confondere departure (partenza) e arrival (arrivo) sui tabelloni, ignorare la parola delayed pensando che tutto vada bene.</p><p>Un consiglio in più: Prima di partire, fai una foto alla carta d'imbarco e segna gate e orario di imbarco: le due informazioni da controllare sono sempre quelle, tutto il resto è contorno.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Window seat è il finestrino, aisle seat è il corridoio.</li><li>Boarding vuol dire imbarco, delayed vuol dire in ritardo.</li><li>Passport e reservation sono le prime due parole del check-in.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-viaggiare/lezione-2.mp4", "pdf": "pdf-lezioni/inglese-per-viaggiare/lezione-2.pdf",
+      "t": "In albergo: prenotare, chiedere e risolvere",
+      "testo": "<p>Dalla prenotazione al check-out, l'albergo parla un inglese gentile e ripetitivo: stanza, notti, colazione, chiave, asciugamani. Questa lezione copre l'arrivo, le richieste durante il soggiorno e i piccoli problemi — acqua calda, aria condizionata, rumore — da segnalare con cortesia per ottenere aiuto subito.</p><p>Per procedere, segui questi passi:</p><ol><li>All'arrivo: I have a booking in the name of... (ho una prenotazione a nome di...), I would like to check in (vorrei fare il check-in).</li><li>Chiedi le cose essenziali: Is breakfast included? (La colazione è inclusa?), What time is breakfast? (A che ora è la colazione?), Where is the lift? (Dov'è l'ascensore?).</li><li>Durante il soggiorno: Can I have another towel, please? (Posso avere un altro asciugamano?), The air conditioning does not work (l'aria condizionata non funziona).</li><li>Per i problemi, tono calmo e fatto preciso: Excuse me, there is no hot water in my room (mi scusi, nella mia stanza non c'è acqua calda).</li><li>Alla partenza: I would like to check out, Can I leave my luggage here until three? (Posso lasciare i bagagli qui fino alle tre?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>La seconda sera scopri che la doccia perde. Scendi alla reception e dici: Excuse me, I am in room twelve. The shower does not work well. Can someone help me, please? Il receptionist capisce subito stanza e problema e manda il tecnico: segnalare bene è metà della soluzione, in qualsiasi lingua.</p></div><p><strong>Errori da evitare:</strong> lasciare i problemi per l'ultimo giorno senza segnalarli, chiedere con tono brusco alzando la voce (non aiuta la comprensione), dimenticare di chiedere l'orario della colazione e perderla il primo giorno.</p><p>Un consiglio in più: Fotografa la chiave elettronica con il numero della stanza e tieni il nome dell'albergo nel telefono: se prendi un taxi o ti perdi, mostrare l'indirizzo risolve tutto senza parlare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Booking e check-in sono le parole dell'arrivo; check-out quelle della partenza.</li><li>Un problema si segnala con stanza, fatto preciso e please.</li><li>Breakfast included e orari vanno chiesti il primo giorno.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-viaggiare/lezione-3.mp4", "pdf": "pdf-lezioni/inglese-per-viaggiare/lezione-3.pdf",
+      "t": "Muoversi in città: taxi, autobus, treno e auto a noleggio",
+      "testo": "<p>In viaggio ci si muove con mezzi che non conosciamo, in città che non conosciamo. Le frasi di questa lezione servono a chiedere una corsa, comprare un biglietto, capire la fermata giusta e noleggiare un'auto senza sorprese, con attenzione a costi e tempi prima di partire, non dopo.</p><p>Per procedere, segui questi passi:</p><ol><li>Per il taxi: Can you take me to this address, please? (Può portarmi a questo indirizzo?), How much is it to the centre? (Quanto costa fino al centro?), Stop here, please.</li><li>Per autobus e metro: Where is the bus stop? (Dov'è la fermata?), Which bus goes to the station? (Quale autobus va alla stazione?), A ticket to..., please.</li><li>Per il treno: What time does the train leave? (A che ora parte il treno?), Which platform? (Quale binario?), Is this seat free? (È libero questo posto?).</li><li>Per il noleggio: I would like to rent a small car for three days, Is insurance included? (L'assicurazione è inclusa?), Where do I return the car? (Dove riconsegno l'auto?).</li><li>Chiedi sempre conferma del prezzo prima: How much is it in total? (Quant'è in totale?) evita quasi tutte le discussioni a fine corsa.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Sali su un taxi a Malta e mostri l'indirizzo sul telefono: Can you take me here, please? How much is it? Il tassista dice fifteen euros. Tu confermi: Fifteen, ok, thank you. Prezzo concordato prima di partire, viaggio tranquillo: la domanda sul prezzo fatta all'inizio vale più di qualsiasi protesta alla fine.</p></div><p><strong>Errori da evitare:</strong> salire su un taxi senza chiedere la tariffa, comprare il biglietto sbagliato per non aver detto la destinazione, non chiedere il binario (platform) e salire sul treno opposto.</p><p>Un consiglio in più: Tieni sempre nel telefono tre indirizzi scritti in inglese: albergo, stazione e aeroporto. Mostrarli scritti elimina gli errori di pronuncia proprio quando sei stanco o di fretta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il prezzo si chiede prima di partire: How much is it in total?</li><li>Platform è il binario, bus stop è la fermata dell'autobus.</li><li>Mostrare l'indirizzo scritto è più sicuro che dettarlo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-viaggiare/lezione-4.mp4", "pdf": "pdf-lezioni/inglese-per-viaggiare/lezione-4.pdf",
+      "t": "Al ristorante e nei negozi: ordinare, provare, pagare",
+      "testo": "<p>Mangiare fuori e fare acquisti sono i momenti più belli del viaggio e quelli con più scambi in inglese. Qui trovi le frasi per prenotare un tavolo, leggere un menu, segnalare allergie, chiedere una taglia diversa e pagare, con le risposte più probabili del cameriere o del commesso già tradotte.</p><p>Per procedere, segui questi passi:</p><ol><li>Per il tavolo: A table for two, please (un tavolo per due), We have a reservation for eight o'clock (abbiamo una prenotazione per le otto).</li><li>Per ordinare: For me, the grilled fish, please; segnala subito le allergie: I am allergic to nuts (sono allergico alla frutta secca).</li><li>Per chiedere consigli: What do you recommend? (Cosa consiglia?), Is this dish spicy? (Questo piatto è piccante?).</li><li>Nei negozi: I am just looking, thank you (sto solo guardando, grazie), Can I try this on? (Posso provarlo?), Do you have a smaller size? (Avete una taglia più piccola?).</li><li>Per pagare: Can I pay by card? (Posso pagare con la carta?), Can I have a receipt, please? (Posso avere una ricevuta?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In un ristorante a Londra vuoi il piatto tipico ma senza piccante. Dici al cameriere: I would like the chicken, but is it spicy? He answers: A little. You say: Not spicy for me, please. Ordine fatto su misura con quattro frasi semplici: comunicare le proprie esigenze è possibile già a livello base, basta avere le parole giuste pronte.</p></div><p><strong>Errori da evitare:</strong> non segnalare allergie pensando di arrangiarsi col menu, dire yes a una domanda non capita (chiedi sempre la ripetizione), dimenticare che le taglie possono differire: prova sempre prima di pagare.</p><p>Un consiglio in più: Impara a memoria la frase delle tue allergie o esigenze alimentari, se ne hai: è l'unica frase del viaggio che deve essere perfetta, tutto il resto può essere approssimativo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>A table for two e la prenotazione con l'orario aprono ogni cena.</li><li>Le allergie si dichiarano subito, con una frase imparata a memoria.</li><li>Can I try this on? e le taglie si chiedono prima di pagare.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-viaggiare/lezione-5.mp4", "pdf": "pdf-lezioni/inglese-per-viaggiare/lezione-5.pdf",
+      "t": "Imprevisti e salute: farmacia, medico e aiuto",
+      "testo": "<p>Nessuno programma un imprevisto, ma un mal di testa, una valigia persa o un documento smarrito possono capitare. Avere pronte le frasi per farmacia, medico e oggetti smarriti trasforma un momento di panico in un problema gestibile. In questa lezione le parole sono poche ma precise, perché in questi casi la chiarezza conta più di tutto.</p><p>Per procedere, segui questi passi:</p><ol><li>Per i sintomi: I have a headache (ho mal di testa), I have a fever (ho la febbre), My back hurts (mi fa male la schiena), I feel dizzy (mi gira la testa).</li><li>In farmacia: I need something for a cold (ho bisogno di qualcosa per il raffreddore), Do I need a prescription? (Serve la ricetta?).</li><li>Per gli oggetti persi: I lost my bag (ho perso la borsa), I lost my passport (ho perso il passaporto), I left my phone on the train (ho lasciato il telefono sul treno).</li><li>Per chiedere aiuto urgente: I need help, please (ho bisogno di aiuto), Can you call an ambulance? (Può chiamare un'ambulanza?), Where is the hospital? (Dov'è l'ospedale?).</li><li>Tieni le informazioni pronte: nome dell'albergo, numero di un familiare e assicurazione di viaggio scritti in inglese nel telefono.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In vacanza a Barcellona ti viene una forte influenza. In farmacia dici: I have a fever and a headache. I need something for the flu, please. Il farmacista capisce, ti dà il prodotto giusto e ti indica il medico più vicino. Tre frasi precise hanno risolto in cinque minuti una situazione che, a gesti, sarebbe durata un'ora.</p></div><p><strong>Errori da evitare:</strong> aspettare che un malessere passi senza chiedere nulla per timore della lingua, non sapere dire a cosa sei allergico (impara anche: I am allergic to penicillin, se è il tuo caso), partire senza assicurazione sanitaria e senza numeri utili salvati.</p><p>Un consiglio in più: Prima di partire scrivi su un biglietto, in inglese: nome, albergo, allergie, farmaci che prendi e numero da chiamare. In un momento difficile, il biglietto parla per te.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>I sintomi base: headache, fever, hurts, dizzy.</li><li>I lost... dichiara un oggetto perso in modo chiaro e immediato.</li><li>Il biglietto con allergie e contatti va preparato prima di partire.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-viaggiare/lezione-6.mp4", "pdf": "pdf-lezioni/inglese-per-viaggiare/lezione-6.pdf",
+      "t": "Telefonate, messaggi e frasi di emergenza gentile",
+      "testo": "<p>L'ultima tappa è comunicare a distanza: scrivere un messaggio all'albergo, telefonare per spostare una prenotazione, chiedere a un passante di ripetere. Qui impari le frasi brevi per messaggi scritti — dove l'inglese può essere semplicissimo — e le formule per guadagnare tempo al telefono senza andare in panico.</p><p>Per procedere, segui questi passi:</p><ol><li>Per i messaggi scritti usa frasi corte e complete: Hello, I arrive at six. Is it ok? Thank you, Maria. La semplicità scritta è sempre compresa.</li><li>Al telefono apri presentandoti: Hello, this is Maria. I have a booking for Friday. I would like to change the day, please.</li><li>Per guadagnare tempo: Just a moment, please (un momento, per favore), Can you repeat that slowly? (Può ripetere lentamente?), Can you write it, please? (Può scriverlo?).</li><li>Per le conferme chiedi sempre lo scritto: Can you send me a message with the details? (Può mandarmi un messaggio con i dettagli?).</li><li>Chiudi ogni scambio con ringraziamento e nome: Thank you very much for your help. Best regards, e il tuo nome nei messaggi formali.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Devi spostare l'arrivo in albergo per un ritardo del volo. Mandi un messaggio: Hello, this is Antonio Rossi. My flight is delayed. I arrive at eleven in the evening, not at six. Is the room ok for late arrival? Thank you. Risposta dopo cinque minuti: No problem, see you at eleven. Un imprevisto risolto con un messaggio di quattro frasi.</p></div><p><strong>Errori da evitare:</strong> scrivere messaggi lunghi e tradotti parola per parola che diventano incomprensibili, al telefono dire yes a tutto per chiudere in fretta, non chiedere mai la conferma scritta di orari e prezzi concordati a voce.</p><p>Un consiglio in più: Salva nel telefono cinque frasi modello con i tuoi dati già inseriti — arrivo in ritardo, cambio giorno, richiesta informazioni — da copiare e adattare: in viaggio il tempo e la calma sono preziosi.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Nei messaggi vince la frase corta e completa.</li><li>Al telefono: repeat slowly e write it, please sono le frasi salvavita.</li><li>Ogni accordo a voce va confermato per iscritto.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Al check-in ti chiedono «Window or aisle?». Cosa ti stanno chiedendo?",
+      "opzioni": [
+        "Se hai il passaporto",
+        "Se vuoi il posto finestrino o corridoio",
+        "Se il volo è in ritardo"
+      ],
+      "corretta": 1,
+      "perche": "Window è finestrino, aisle è corridoio."
+    },
+    {
+      "q": "Sul tabellone il tuo volo è «delayed». Cosa significa?",
+      "opzioni": [
+        "Cancellato per sempre",
+        "In ritardo",
+        "Già partito"
+      ],
+      "corretta": 1,
+      "perche": "Delayed vuol dire in ritardo; cancelled vuol dire cancellato."
+    },
+    {
+      "q": "Come segnali alla reception che in stanza non c'è acqua calda?",
+      "opzioni": [
+        "Excuse me, there is no hot water in my room",
+        "Water no in room now",
+        "Hot water, please, room"
+      ],
+      "corretta": 0,
+      "perche": "La frase completa con stanza e fatto preciso fa capire subito il problema."
+    },
+    {
+      "q": "Qual è la domanda giusta da fare al tassista prima di partire?",
+      "opzioni": [
+        "How much is it to the centre?",
+        "Go fast, please",
+        "Where is my hotel?"
+      ],
+      "corretta": 0,
+      "perche": "Concordare il prezzo prima della corsa evita discussioni all'arrivo."
+    },
+    {
+      "q": "Cosa significa «Which platform?»",
+      "opzioni": [
+        "Quale treno?",
+        "Quale binario?",
+        "Quale biglietto?"
+      ],
+      "corretta": 1,
+      "perche": "Platform è il binario da cui parte il treno."
+    },
+    {
+      "q": "Come chiedi se l'assicurazione è inclusa nel noleggio auto?",
+      "opzioni": [
+        "Insurance car yes?",
+        "Is insurance included?",
+        "How much insurance total car?"
+      ],
+      "corretta": 1,
+      "perche": "Is insurance included? è la domanda corretta e completa."
+    },
+    {
+      "q": "Al ristorante, come dichiari un'allergia alla frutta secca?",
+      "opzioni": [
+        "I am allergic to nuts",
+        "No nuts for the table of my friend",
+        "Nuts are not good today"
+      ],
+      "corretta": 0,
+      "perche": "I am allergic to... è la formula da imparare a memoria per le proprie allergie."
+    },
+    {
+      "q": "Cosa chiedi con «Can I try this on?»",
+      "opzioni": [
+        "Se puoi pagare con carta",
+        "Se puoi provare il capo",
+        "Se c'è una taglia più grande"
+      ],
+      "corretta": 1,
+      "perche": "Try on significa provare un indumento."
+    },
+    {
+      "q": "Come dici che hai la febbre?",
+      "opzioni": [
+        "I have a fever",
+        "I am a fever",
+        "My fever is high person"
+      ],
+      "corretta": 0,
+      "perche": "I have a fever è l'espressione corretta per avere la febbre."
+    },
+    {
+      "q": "Al telefono non hai capito. Quale frase usi?",
+      "opzioni": [
+        "Yes, yes, ok",
+        "Can you repeat that slowly, please?",
+        "Speak Italian, please"
+      ],
+      "corretta": 1,
+      "perche": "Chiedere di ripetere lentamente è la strategia giusta per non accettare alla cieca."
+    }
+  ]
+},
+{
+  "id": "inglese-telefono-lavoro",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Inglese al telefono e al lavoro",
+  "livello": "Intermedio",
+  "descrizione": "Per chi deve rispondere al telefono, prendere appuntamenti, scrivere email e partecipare a brevi conversazioni di lavoro in inglese. Frasi professionali pronte, tono cortese e strategie per capire anche quando la linea è disturbata o l'interlocutore parla in fretta.",
+  "lezioni": [
+    { "video": "video-lezioni/inglese-telefono-lavoro/lezione-1.mp4", "pdf": "pdf-lezioni/inglese-telefono-lavoro/lezione-1.pdf",
+      "t": "Rispondere al telefono: apertura, nome e motivo della chiamata",
+      "testo": "<p>Al telefono manca il linguaggio del corpo: contano solo voce, chiarezza e formule di cortesia. Le telefonate di lavoro in inglese seguono uno schema prevedibile — saluto con nome dell'attività, presentazione, motivo della chiamata — e imparare lo schema significa capire la metà di ogni conversazione prima ancora che inizi.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri con attività e nome: Good morning, Hotel Sole, Maria speaking. How can I help you? (Buongiorno, Hotel Sole, sono Maria. Come posso aiutarla?).</li><li>Quando chiami, presentati subito: Hello, this is Marco from Bisesi Services. I am calling about our meeting on Friday (chiamo per il nostro incontro di venerdì).</li><li>Chiedi la persona giusta con cortesia: Can I speak to Mr. Brown, please? (Posso parlare con il signor Brown?).</li><li>Se la persona non c'è: Can I leave a message? (Posso lasciare un messaggio?) o Can you ask him to call me back? (Può chiedergli di richiamarmi?).</li><li>Detta i contatti lentamente: My number is... e ripeti cifra per cifra; per le email usa at e dot: maria at hotelsole dot it.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il telefono squilla in un B&B di Cefalù: Good morning, Casa del Mare, Giulia speaking. How can I help you? La cliente chiede una camera per agosto. Giulia risponde con calma, prende nome, date e numero dettato lentamente. Apertura professionale, dati completi: la prenotazione è già a metà senza aver mai alzato la voce.</p></div><p><strong>Errori da evitare:</strong> rispondere con un secco «yes?» o solo col nome proprio, parlare velocemente per sembrare sicuri (al telefono la velocità è il nemico numero uno), chiudere senza ricapitolare accordi e nomi.</p><p>Un consiglio in più: Tieni vicino al telefono un foglio con le tue cinque frasi di apertura e chiusura già scritte: nelle prime settimane è un salvagente, dopo un mese non ne avrai più bisogno.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Apertura standard: saluto, attività, nome, How can I help you?</li><li>Chi chiama dichiara subito nome e motivo della chiamata.</li><li>Numeri ed email si dettano lentamente, cifra per cifra.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-telefono-lavoro/lezione-2.mp4", "pdf": "pdf-lezioni/inglese-telefono-lavoro/lezione-2.pdf",
+      "t": "Prendere e spostare appuntamenti al telefono",
+      "testo": "<p>Appuntamenti, consegne e sopralluoghi si fissano al telefono in pochi minuti, ma data, ora e luogo devono essere inequivocabili. Questa lezione dà le formule per proporre un orario, confermarlo, spostarlo e ricapitolare tutto prima di chiudere, che è il passaggio che elimina quasi tutti i malintesi di lavoro.</p><p>Per procedere, segui questi passi:</p><ol><li>Proponi con disponibilità chiara: Are you free on Tuesday at ten? (È libero martedì alle dieci?) o We can meet on Thursday morning (possiamo incontrarci giovedì mattina).</li><li>Conferma con le parole chiave: So, Tuesday the fifth, at ten, at your office (allora, martedì cinque, alle dieci, nel suo ufficio).</li><li>Per spostare: I am sorry, I need to change our appointment (mi dispiace, devo spostare il nostro appuntamento). Can we move it to Friday? (Possiamo spostarlo a venerdì?).</li><li>Per i ritardi avvisa prima: I am running ten minutes late (sono in ritardo di dieci minuti), I will be there at half past (sarò lì alle e mezza).</li><li>Chiudi con la conferma scritta: I will send you an email to confirm (le manderò un'email di conferma).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un fornitore inglese deve consegnare merce in magazzino. Al telefono concordate: Delivery on Monday the twelfth, at nine in the morning. Tu ricapitoli: Monday twelve, nine o'clock, at the warehouse in Termini. He confirms. Poi mandi l'email di conferma. Il lunedì la merce arriva all'ora giusta: ricapitolo più email hanno fatto il lavoro.</p></div><p><strong>Errori da evitare:</strong> fissare un appuntamento dicendo solo «next week» senza giorno e ora precisi, confondere Tuesday (martedì) e Thursday (giovedì): sono la coppia più pericolosa della settimana lavorativa, non ricapitolare mai prima di riagganciare.</p><p>Un consiglio in più: Per Tuesday e Thursday usa un ancoraggio: Tuesday è il giorno dopo Monday, Thursday è il giorno prima di Friday. E nelle conferme scrivi sempre anche la data numerica: Tuesday 12 May non si può confondere.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Un appuntamento è fissato solo con giorno, data, ora e luogo detti per intero.</li><li>Il ricapitolo prima di chiudere elimina i malintesi.</li><li>Tuesday e Thursday si distinguono ancorandoli agli altri giorni.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-telefono-lavoro/lezione-3.mp4", "pdf": "pdf-lezioni/inglese-telefono-lavoro/lezione-3.pdf",
+      "t": "Email di lavoro brevi e corrette",
+      "testo": "<p>Un'email di lavoro in inglese non deve essere lunga né letteraria: deve avere un oggetto chiaro, un saluto adatto, tre-quattro frasi precise e una chiusura cortese. Questa lezione fornisce modelli riutilizzabili per chiedere informazioni, inviare un preventivo, confermare un ordine e sollecitare con gentilezza una risposta.</p><p>Per procedere, segui questi passi:</p><ol><li>Oggetto breve e concreto: Booking confirmation (conferma prenotazione), Price for website (prezzo per il sito), Meeting on Friday (incontro di venerdì).</li><li>Saluto in base al rapporto: Dear Mr. Smith per i formali, Hello Anna per i rapporti già avviati; mai iniziare senza saluto.</li><li>Corpo in frasi corte, una idea per frase: I am writing about... (le scrivo per...), Please find attached... (in allegato trova...), The price is... Delivery is in two weeks.</li><li>Chiusura con azione chiara: Please let me know if this is ok for you (mi faccia sapere se va bene per lei), I look forward to your reply (attendo la sua risposta).</li><li>Firma completa: nome, ruolo, attività, telefono. Una firma ordinata fa sembrare professionale anche un'email di due righe.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Devi inviare un preventivo a un cliente tedesco che scrive in inglese. Oggetto: Price for shop website. Corpo: Dear Mr. Weber, thank you for your message. The price for a one-page website is 99 euros, with three email addresses. Delivery is in ten days. Please let me know if you would like to start. Best regards. Quaranta parole, zero errori, tutte le informazioni: questa è un'email di lavoro perfetta a livello intermedio.</p></div><p><strong>Errori da evitare:</strong> oggetti vuoti o generici come «info», tradurre i convenevoli italiani in frasi lunghissime e confuse, dimenticare l'allegato dopo aver scritto Please find attached: controlla sempre prima di inviare.</p><p>Un consiglio in più: Crea una cartella con i tuoi cinque modelli email più usati già corretti — preventivo, conferma, sollecito gentile, ringraziamento, appuntamento — e parti sempre da quelli invece che da una pagina bianca.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Oggetto concreto, saluto adatto, frasi corte: è la struttura dell'email efficace.</li><li>Please find attached si scrive solo con l'allegato davvero presente.</li><li>I modelli personali riutilizzabili battono la pagina bianca.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-telefono-lavoro/lezione-4.mp4", "pdf": "pdf-lezioni/inglese-telefono-lavoro/lezione-4.pdf",
+      "t": "Riunioni e videochiamate: intervenire con frasi semplici",
+      "testo": "<p>Nelle riunioni in inglese non serve parlare molto: serve capire gli ordini del giorno, intervenire nei momenti giusti con frasi brevi e riassumere le decisioni. Questa lezione prepara le espressioni per aprire, chiedere chiarimenti, esprimere accordo o dubbio con educazione e chiudere con i compiti assegnati.</p><p>Per procedere, segui questi passi:</p><ol><li>Per capire l'ordine: What is the plan for today? (Qual è il programma di oggi?), The first point is... (il primo punto è...).</li><li>Per intervenire: Can I say something? (Posso dire una cosa?), In my opinion... (secondo me...), I agree (sono d'accordo), I am not sure about this point (non sono sicuro su questo punto).</li><li>Per chiarire senza interrompere male: Sorry, can you explain this part again? (Può spiegare di nuovo questa parte?), Do you mean...? (Intende dire...?).</li><li>Per i problemi tecnici, frasi pronte: I cannot hear you well (non la sento bene), The connection is bad (la connessione è scarsa), Can you see my screen? (Vedete il mio schermo?).</li><li>In chiusura fissate i compiti: So, I prepare the list and you call the client. Is that ok? Le decisioni senza nomi e verbi si perdono.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In videochiamata con un partner, arrivi al punto prezzi e non capisci una cifra. Invece di annuire, dici: Sorry, can you repeat the price slowly? And can you write it in the chat, please? La cifra appare in chat, la confermi e la riunione prosegue. Chiedere la scrittura in chat è la mossa professionale che risolve ogni numero dubbio.</p></div><p><strong>Errori da evitare:</strong> restare in silenzio per tutta la riunione per paura di sbagliare, interrompere mentre un altro parla senza formule di cortesia, uscire dalla riunione senza aver capito i propri compiti e non chiedere.</p><p>Un consiglio in più: Prepara prima di ogni riunione tre frasi scritte: la tua opinione sul punto principale, una domanda e la frase per i tuoi compiti. Con tre frasi pronte partecipi davvero, anche a livello intermedio.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Intervenire poco ma chiaro vale più che parlare molto.</li><li>Numeri e accordi dubbi si fanno scrivere in chat o per email.</li><li>Ogni riunione si chiude con compiti, nomi e tempi espliciti.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-telefono-lavoro/lezione-5.mp4", "pdf": "pdf-lezioni/inglese-telefono-lavoro/lezione-5.pdf",
+      "t": "Preventivi, ordini e pagamenti: i numeri detti bene",
+      "testo": "<p>Prezzi, sconti, tempi di consegna e condizioni di pagamento sono il cuore commerciale di ogni telefonata di lavoro. Un numero capito male costa soldi veri. Qui impari a dettare importi senza ambiguità, parlare di sconti e acconti e confermare le condizioni con formule chiare e verificabili.</p><p>Per procedere, segui questi passi:</p><ol><li>Detta gli importi in due modi: one hundred and fifty euros, e poi cifra per cifra se serve: one-five-zero. Per i decimali: ninety-nine euros and fifty cents.</li><li>Parla di condizioni con parole standard: discount (sconto), deposit (acconto), balance (saldo), payment by bank transfer (pagamento con bonifico), invoice (fattura).</li><li>Fissa i tempi: Delivery is in two weeks (consegna in due settimane), We need the deposit this week (ci serve l'acconto questa settimana).</li><li>Conferma i totali chiedendo ripetizione: Can you repeat the total, please? So the total is 300 euros, is that correct?</li><li>Metti sempre per iscritto prezzi e condizioni dopo la telefonata: As discussed, I confirm... (come discusso, confermo...).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al telefono un cliente capisce 150 invece di 115 per un lavoro. Prima di chiudere ricapitoli: The total is one-one-five, one hundred and fifteen euros. Deposit fifty euros this week, balance at delivery. Il cliente corregge la sua nota e paga l'acconto giusto. Trenta secondi di ricapitolo hanno evitato una discussione da 35 euro e un cliente perso.</p></div><p><strong>Errori da evitare:</strong> dettare i prezzi una volta sola e di fretta, usare gesti o esempi vaghi per gli sconti invece di percentuali e totali scritti, concordare pagamenti senza mai confermarli per email.</p><p>Un consiglio in più: Adotta la regola del doppio canale: ciò che si decide a voce sui soldi si riscrive per email entro un'ora. Non è diffidenza, è il metodo che usano tutti i professionisti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Gli importi si dettano anche cifra per cifra quando sono decisivi.</li><li>Deposit è l'acconto, balance è il saldo, invoice è la fattura.</li><li>Prezzi concordati a voce si confermano sempre per iscritto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-telefono-lavoro/lezione-6.mp4", "pdf": "pdf-lezioni/inglese-telefono-lavoro/lezione-6.pdf",
+      "t": "Reclami e problemi: fermezza con cortesia",
+      "testo": "<p>Un ritardo, una consegna sbagliata, un cliente insoddisfatto: al lavoro i problemi si affrontano anche in inglese, e il tono fa la differenza tra una soluzione e una rottura. Questa lezione insegna a descrivere il problema con fatti e date, chiedere una soluzione con fermezza gentile e gestire un reclamo ricevuto senza mettersi sulla difensiva.</p><p>Per procedere, segui questi passi:</p><ol><li>Descrivi fatti, non colpe: The delivery arrived on Wednesday, but two boxes are missing (la consegna è arrivata mercoledì, ma mancano due scatole).</li><li>Chiedi la soluzione con formula chiara: Can you send the missing boxes this week, please? o We need a solution by Friday (ci serve una soluzione entro venerdì).</li><li>Se ricevi un reclamo, prima accogli: I am sorry about this problem. Let me check and I will call you back today (mi dispiace per il problema. Controllo e la richiamo oggi).</li><li>Dai sempre un tempo di risposta e mantienilo: I will send you an answer by tomorrow morning (le manderò una risposta entro domani mattina).</li><li>Escalation gentile se non si risolve: This is urgent for us. Can we speak to the manager, please? (È urgente per noi. Possiamo parlare con il responsabile?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un cliente inglese segnala che la camera prenotata non corrisponde alla conferma. La titolare del B&B risponde: I am very sorry. This is our mistake. Tonight we give you the bigger room at the same price, and tomorrow we prepare your room. Scusa, riconoscimento, soluzione immediata e concreta: il cliente chiude la recensione con quattro stelle invece di una.</p></div><p><strong>Errori da evitare:</strong> giustificarsi a lungo prima di proporre una soluzione, promettere tempi impossibili per chiudere la telefonata, rispondere a un reclamo scritto dopo una settimana: nei problemi la velocità è parte della soluzione.</p><p>Un consiglio in più: Prepara la tua frase di accoglienza reclamo e tienila pronta: scusa breve, controllo, richiamata con orario. Avere la prima frase pronta ti dà la calma per gestire tutto il resto.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>I problemi si descrivono con fatti e date, non con colpe.</li><li>A un reclamo si risponde con scusa, controllo e tempo di risposta dichiarato.</li><li>Ogni promessa di richiamata va mantenuta all'orario detto.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Qual è l'apertura telefonica professionale corretta?",
+      "opzioni": [
+        "Yes, who is it?",
+        "Good morning, Hotel Sole, Maria speaking. How can I help you?",
+        "Hello, I am Maria of the hotel"
+      ],
+      "corretta": 1,
+      "perche": "Saluto, nome dell'attività, nome di chi risponde e offerta di aiuto: è lo schema standard."
+    },
+    {
+      "q": "Come detta correttamente un'email «maria@hotelsole.it» al telefono?",
+      "opzioni": [
+        "maria hotelsole it",
+        "maria at hotelsole dot it",
+        "maria on hotelsole point it"
+      ],
+      "corretta": 1,
+      "perche": "La chiocciola si dice at e il punto si dice dot."
+    },
+    {
+      "q": "Quale coppia di giorni si confonde più facilmente?",
+      "opzioni": [
+        "Monday e Friday",
+        "Tuesday e Thursday",
+        "Wednesday e Sunday"
+      ],
+      "corretta": 1,
+      "perche": "Tuesday (martedì) e Thursday (giovedì) si assomigliano molto nella pronuncia."
+    },
+    {
+      "q": "Cosa fai sempre prima di chiudere una telefonata con un appuntamento fissato?",
+      "opzioni": [
+        "Saluti in fretta",
+        "Ricapitoli giorno, data, ora e luogo",
+        "Chiedi lo sconto"
+      ],
+      "corretta": 1,
+      "perche": "Il ricapitolo finale elimina quasi tutti i malintesi sugli appuntamenti."
+    },
+    {
+      "q": "Nell'email leggi «Please find attached the price list». Cosa ti aspetti?",
+      "opzioni": [
+        "Un appuntamento",
+        "Un allegato con il listino prezzi",
+        "Una telefonata"
+      ],
+      "corretta": 1,
+      "perche": "Please find attached annuncia un documento allegato all'email."
+    },
+    {
+      "q": "Come chiedi educatamente di ripetere una cifra in videochiamata?",
+      "opzioni": [
+        "Repeat! Number!",
+        "Sorry, can you repeat the price slowly, please?",
+        "I don't understand nothing"
+      ],
+      "corretta": 1,
+      "perche": "Sorry più la richiesta cortese e precisa è la formula professionale."
+    },
+    {
+      "q": "Come detti senza ambiguità l'importo 115 euro?",
+      "opzioni": [
+        "One-one-five, one hundred and fifteen euros",
+        "A big price in euros",
+        "More or less one hundred"
+      ],
+      "corretta": 0,
+      "perche": "Ripetere l'importo cifra per cifra e in parole elimina gli errori di ascolto."
+    },
+    {
+      "q": "Cosa significa «deposit» in una trattativa?",
+      "opzioni": [
+        "Lo sconto finale",
+        "L'acconto",
+        "La fattura"
+      ],
+      "corretta": 1,
+      "perche": "Deposit è l'acconto; balance è il saldo."
+    },
+    {
+      "q": "Un cliente presenta un reclamo. Qual è la prima mossa giusta?",
+      "opzioni": [
+        "Giustificarsi a lungo",
+        "Scusarsi, dire che controlli e fissare quando richiamerai",
+        "Passare subito la chiamata a un collega"
+      ],
+      "corretta": 1,
+      "perche": "Accogliere con scusa, controllo e tempo di risposta dichiarato calma il cliente e avvia la soluzione."
+    },
+    {
+      "q": "Dopo aver concordato un prezzo al telefono, cosa fai?",
+      "opzioni": [
+        "Niente, la parola basta sempre",
+        "Lo confermi per email con la formula As discussed, I confirm...",
+        "Aspetti la fattura del cliente"
+      ],
+      "corretta": 1,
+      "perche": "La conferma scritta è la regola professionale per tutto ciò che riguarda i soldi."
+    }
+  ]
+},
+{
+  "id": "inglese-accogliere-turisti",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Inglese per accogliere turisti e clienti",
+  "livello": "Intermedio",
+  "descrizione": "Pensato per B&B, agriturismi, ristoranti, negozi e guide della Sicilia: accogliere, dare informazioni sul territorio, gestire prenotazioni, tavoli, pagamenti e piccoli problemi degli ospiti. Frasi pronte e gentili, con esempi tratti dalle situazioni vere di ogni giorno.",
+  "lezioni": [
+    { "video": "video-lezioni/inglese-accogliere-turisti/lezione-1.mp4", "pdf": "pdf-lezioni/inglese-accogliere-turisti/lezione-1.pdf",
+      "t": "Il benvenuto che fa la differenza: primi due minuti",
+      "testo": "<p>Un ospite giudica l'accoglienza nei primi due minuti: sorriso, saluto con il nome della struttura, una frase sul viaggio e le informazioni essenziali dette senza fretta. L'inglese dell'accoglienza è fatto di formule calde e chiare, che questa lezione ti consegna pronte per B&B, ristoranti e negozi.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri con calore: Welcome to Casa del Sole! I am Anna. How was your trip? (Benvenuti a Casa del Sole! Sono Anna. Com'è andato il viaggio?).</li><li>Registra senza burocrazia parlata: Can I have your documents, please? Just for the registration (posso avere i documenti? Solo per la registrazione).</li><li>Dai le tre informazioni chiave: Your room is on the first floor (la vostra camera è al primo piano), Breakfast is from seven to ten (colazione dalle sette alle dieci), The wifi password is... (la password del wifi è...).</li><li>Orienta l'ospite: The beach is five minutes on foot (la spiaggia è a cinque minuti a piedi), The centre is that way (il centro è da quella parte).</li><li>Chiudi con disponibilità vera: If you need anything, I am here (se vi serve qualcosa, sono qui).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una coppia inglese arriva stanca in un agriturismo vicino a Termini. La titolare li accoglie: Welcome! I am Sara. Your room is ready. Breakfast is from seven thirty to ten, in the garden. If you need anything, I am here. In venti secondi gli ospiti sanno camera, colazione e che possono chiedere: la recensione finale parlerà proprio di questa accoglienza.</p></div><p><strong>Errori da evitare:</strong> sommergere l'ospite appena arrivato con dieci regole e divieti, parlare solo con uno dei due ospiti ignorando l'altro, dare la password wifi a gesti senza scriverla: scrivila sempre su un biglietto.</p><p>Un consiglio in più: Prepara una scheda di benvenuto bilingue con orari, wifi, colazione e numeri utili: la consegni all'arrivo e la ripeti a voce solo nelle parti importanti. Carta e voce insieme non si dimenticano.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Benvenuto, nome, viaggio: i primi trenta secondi sono calore, non burocrazia.</li><li>Camera, colazione e wifi sono le tre informazioni dell'arrivo.</li><li>If you need anything, I am here chiude ogni accoglienza.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-accogliere-turisti/lezione-2.mp4", "pdf": "pdf-lezioni/inglese-accogliere-turisti/lezione-2.pdf",
+      "t": "Spiegare la struttura e i servizi senza giri di parole",
+      "testo": "<p>Gli ospiti vogliono sapere cosa è incluso, cosa si paga a parte e come funzionano le cose di casa: aria condizionata, parcheggio, piscina, lavanderia, late check-out. Spiegarlo in inglese semplice, prima che lo chiedano loro, evita malintesi ai conti e recensioni ingiuste nate solo da informazioni mancate.</p><p>Per procedere, segui questi passi:</p><ol><li>Presenta gli inclusi con una lista parlata breve: Breakfast and parking are included (colazione e parcheggio sono inclusi), The pool is open from nine to seven (la piscina è aperta dalle nove alle sette).</li><li>Dì subito cosa è extra: The city tax is two euros per person per night (la tassa di soggiorno è due euro a persona a notte), Dinner is not included (la cena non è inclusa).</li><li>Spiega i comandi pratici mostrando: This is for the air conditioning, this button is for hot water (questo è per l'aria condizionata, questo pulsante è per l'acqua calda).</li><li>Dai le regole di casa come informazioni, non divieti: Check-out is by ten thirty (il check-out è entro le dieci e mezza), Please be quiet after eleven (per favore, silenzio dopo le undici).</li><li>Verifica la comprensione con una domanda dolce: Is everything clear? Any questions? (È tutto chiaro? Domande?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al check-in spieghi: The room has air conditioning and a small fridge. Breakfast is included, from seven to ten on the terrace. The city tax is separate: two euros per night. Check-out is by ten thirty. Gli ospiti annuiscono: alla partenza nessuno si sorprende per la tassa di soggiorno, perché era stata detta il primo giorno con chiarezza.</p></div><p><strong>Errori da evitare:</strong> nascondere i costi extra sperando che non si notino (si notano, al conto, e rovinano la recensione), spiegare tutto solo a voce a ospiti stanchi dal viaggio senza nulla di scritto, usare divieti secchi dove basta un'informazione con orario.</p><p>Un consiglio in più: Scrivi le cinque informazioni di casa — colazione, wifi, check-out, tassa di soggiorno, parcheggio — su una card in camera in italiano e inglese: gli ospiti la fotografano e smettono di chiedere le stesse cose.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Incluso ed extra si dichiarano all'arrivo, mai al conto.</li><li>Le regole si danno come informazioni con orari precisi.</li><li>La card scritta in camera ripete ciò che la voce ha detto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-accogliere-turisti/lezione-3.mp4", "pdf": "pdf-lezioni/inglese-accogliere-turisti/lezione-3.pdf",
+      "t": "Consigliare il territorio: mare, cibo e cose da vedere",
+      "testo": "<p>L'ospite chiede sempre: cosa vale la pena vedere, dove si mangia bene, qual è la spiaggia più bella? Rispondere in inglese con consigli veri e distanze chiare è il servizio che trasforma un soggiorno in un ricordo e un ricordo in una recensione entusiasta. Qui impari a consigliare con frasi semplici e opinioni oneste.</p><p>Per procedere, segui questi passi:</p><ol><li>Consiglia con struttura fissa: nome, cosa è, distanza, consiglio pratico. The old town is beautiful, ten minutes on foot. Go in the morning, it is less hot.</li><li>Per il mare: The best beach for children is... (la spiaggia migliore per i bambini è...), The water is clear and the beach is sandy (l'acqua è limpida e la spiaggia è di sabbia).</li><li>Per il cibo consiglia piatti locali spiegandoli: Arancine are rice balls with meat or butter (le arancine sono palline di riso con carne o burro), You must try the cannoli (dovete provare i cannoli).</li><li>Avvisa di ciò che serve sapere: Book the restaurant on Saturday (prenotate il ristorante il sabato), The museum is closed on Monday (il museo è chiuso il lunedì).</li><li>Dai alternative per il maltempo: If it rains, visit the cathedral and the market (se piove, visitate la cattedrale e il mercato).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una famiglia chiede cosa fare in due giorni. Rispondi: Today, the beach in the morning and the old town in the evening. Tomorrow, Cefalù: the cathedral is beautiful and the train is twenty minutes. For dinner, try the small restaurant near the square, the fish is very fresh. Programma chiaro, distanze, un consiglio di tavola: gli ospiti partono organizzati e grati.</p></div><p><strong>Errori da evitare:</strong> consigliare solo i posti dei depliant senza opinione personale, promettere distanze a caso («è vicino» per un'ora di auto), dimenticare chiusure e giorni festivi locali che rovinano i piani degli ospiti.</p><p>Un consiglio in più: Prepara la tua top five personale del territorio con una frase inglese per posto, scritta e provata: cinque consigli detti bene valgono più di cinquanta detti male.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni consiglio ha nome, cosa è, distanza e un suggerimento pratico.</li><li>I piatti locali si spiegano con gli ingredienti, in una frase.</li><li>Chiusure e prenotazioni necessarie si dicono insieme al consiglio.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-accogliere-turisti/lezione-4.mp4", "pdf": "pdf-lezioni/inglese-accogliere-turisti/lezione-4.pdf",
+      "t": "Al tavolo e alla cassa: menu, allergie, conti e pagamenti",
+      "testo": "<p>Per ristoranti, bar e negozi il momento critico è tra ordine e pagamento: allergie da capire bene, conti da spiegare voce per voce, pagamenti con carta che non funziona. Questa lezione copre il servizio al tavolo e alla cassa in inglese, con la precisione che serve quando si parla di cibo e di soldi.</p><p>Per procedere, segui questi passi:</p><ol><li>Accogli al tavolo: Good evening, a table for how many? (Buonasera, un tavolo per quante persone?), Would you like something to drink first? (Volete qualcosa da bere per iniziare?).</li><li>Spiega il menu per categorie e piatti del giorno: Today we have fresh fish and homemade pasta (oggi abbiamo pesce fresco e pasta fatta in casa).</li><li>Sulle allergie non improvvisare mai: ripeti la segnalazione ad alta voce — No gluten, ok, I write it for the kitchen (senza glutine, ok, lo scrivo per la cucina) — e conferma il piatto alla consegna.</li><li>Al conto spiega le voci indicando la ricevuta: This is the cover charge (questo è il coperto), The wine is this line (il vino è questa riga), Service is included (il servizio è incluso).</li><li>Per i pagamenti: We accept cards and cash (accettiamo carte e contanti), The card machine is slow today, sorry (il pos è lento oggi, mi scusi).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un ospite celiaco ordina la pasta. Il cameriere ripete: Gluten-free pasta, with tomato, no cheese. Correct? L'ospite conferma sorridendo. Al conto, spieghi il coperto indicando la riga sullo scontrino. Precisione sulle allergie e trasparenza sul conto: sono le due cose che gli ospiti stranieri raccontano nelle recensioni.</p></div><p><strong>Errori da evitare:</strong> prendere alla leggera una segnalazione di allergia senza ripeterla e scriverla, discutere sul conto senza mostrare le voci sulla ricevuta, dire «card no» secco quando il pos non va: si spiega e si offre l'alternativa.</p><p>Un consiglio in più: Traduci il tuo menu con descrizioni brevi degli ingredienti sotto ogni piatto: l'ospite legge da solo, ordina sicuro e il servizio al tavolo diventa il doppio più veloce.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Le allergie si ripetono, si scrivono per la cucina e si confermano al piatto.</li><li>Il conto si spiega indicando le voci sulla ricevuta.</li><li>Un menu tradotto con ingredienti fa metà del lavoro del cameriere.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-accogliere-turisti/lezione-5.mp4", "pdf": "pdf-lezioni/inglese-accogliere-turisti/lezione-5.pdf",
+      "t": "Prenotazioni e messaggi: conferme, modifiche e recensioni",
+      "testo": "<p>Gran parte del lavoro con gli ospiti stranieri avviene per messaggio: richieste di disponibilità, conferme, modifiche di date e, alla fine, la richiesta gentile di una recensione. Messaggi brevi, completi e con tutte le informazioni in un colpo solo riducono i botta e risposta infiniti e danno un'immagine professionale.</p><p>Per procedere, segui questi passi:</p><ol><li>Rispondi alla disponibilità con messaggio completo: Hello, thank you for your message. The room is available from 10 to 14 August. The price is 70 euros per night, breakfast included. To confirm, we need your name and arrival time.</li><li>Per le modifiche conferma sempre la nuova situazione per intero: I confirm the new dates: arrival 12 August, departure 15 August, two guests, one double room.</li><li>Per l'arrivo in ritardo rassicura con istruzioni: No problem for late arrival. The gate code is... Please send a message when you are near (nessun problema per l'arrivo tardi. Il codice del cancello è... Mandate un messaggio quando siete vicini).</li><li>Gestisci le cancellazioni con cortesia scritta: Thank you for telling us. We hope to see you another time (grazie per averci avvisato. Speriamo di vedervi un'altra volta).</li><li>Chiedi la recensione alla partenza, a voce e con un biglietto: If you enjoyed your stay, a review would help us a lot (se vi siete trovati bene, una recensione ci aiuterebbe molto).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una coppia deve spostare le date per un volo cancellato. Rispondi in dieci minuti: Hello Anna, no problem. I confirm the new dates: arrival 20 August, departure 23 August. Same room, same price. See you soon! La coppia conferma con un cuore e, a fine soggiorno, lascia cinque stelle citando la flessibilità: i messaggi ben scritti sono marketing gratuito.</p></div><p><strong>Errori da evitare:</strong> rispondere alle richieste con una sola parola («available») senza prezzo e condizioni, confermare modifiche senza riscrivere date e ospiti per intero, chiedere recensioni in modo insistente o offrirle in cambio di sconti.</p><p>Un consiglio in più: Crea cinque messaggi modello in inglese — disponibilità, conferma, modifica, arrivo tardi, ringraziamento — e salvali nelle note del telefono: rispondere bene in due minuti diventa la norma, anche in alta stagione.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Un messaggio di disponibilità contiene date, prezzo, inclusi e cosa serve per confermare.</li><li>Ogni modifica si conferma riscrivendo la situazione completa.</li><li>La recensione si chiede una volta, con gentilezza, alla partenza.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-accogliere-turisti/lezione-6.mp4", "pdf": "pdf-lezioni/inglese-accogliere-turisti/lezione-6.pdf",
+      "t": "Piccoli problemi degli ospiti: risolvere e rassicurare",
+      "testo": "<p>Acqua calda che manca, chiave che non apre, rumore nella notte, un ospite che non si sente bene: i problemi capitano ovunque, e gli ospiti ricordano soprattutto come sono stati trattati in quel momento. Questa lezione dà le frasi per ascoltare, scusarsi senza colpevolizzarsi, proporre una soluzione con un tempo preciso e verificare che tutto sia risolto.</p><p>Per procedere, segui questi passi:</p><ol><li>Ascolta senza interrompere e riassumi il problema: So, the air conditioning is not working in room three (allora, l'aria condizionata non funziona nella camera tre).</li><li>Scusati in modo semplice e sincero: I am very sorry about this (mi dispiace molto per questo), senza lunghe giustificazioni.</li><li>Proponi soluzione e tempo: The technician comes at five. In the meantime, I give you another room key to rest (il tecnico arriva alle cinque. Nel frattempo vi do la chiave di un'altra camera per riposare).</li><li>Per la salute: Do you need a doctor? (Vi serve un medico?), The pharmacy is open until midnight (la farmacia è aperta fino a mezzanotte), I can call a taxi for the hospital (posso chiamare un taxi per l'ospedale).</li><li>Chiudi verificando: Is everything ok now? (Ora è tutto a posto?), e registra il problema per non ripeterlo con l'ospite successivo.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Alle undici di sera un ospite segnala che la chiave elettronica non apre. Il titolare scende subito, prova la chiave, ne attiva una nuova e dice: I am sorry. This new key works, I checked. Tomorrow morning coffee is on us. Problema risolto in cinque minuti e piccolo gesto di cortesia: l'ospite racconterà la prontezza, non il guasto.</p></div><p><strong>Errori da evitare:</strong> minimizzare il problema («non è niente») mentre per l'ospite è la sua vacanza, promettere il tecnico «subito» senza un orario realistico, risolvere senza verificare alla fine se è davvero tutto a posto.</p><p>Un consiglio in più: Tieni una lista scritta dei problemi più frequenti con la soluzione e la frase inglese corrispondente — tecnico, idraulico, farmacia di turno —: quando capita, non devi improvvisare né parole né soluzioni.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ascolta, riassumi il problema, scusati in una frase.</li><li>Ogni soluzione si annuncia con un tempo preciso e realistico.</li><li>Alla fine si verifica sempre: Is everything ok now?</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Quali sono le tre informazioni essenziali da dare all'arrivo?",
+      "opzioni": [
+        "Prezzo di tutto, regole e divieti",
+        "Camera, orario della colazione e password wifi",
+        "Storia della struttura"
+      ],
+      "corretta": 1,
+      "perche": "Camera, colazione e wifi permettono all'ospite di orientarsi subito."
+    },
+    {
+      "q": "Come comunichi correttamente la tassa di soggiorno?",
+      "opzioni": [
+        "Non la dico, la scoprono al conto",
+        "The city tax is two euros per person per night, said at check-in",
+        "È inclusa anche se non lo è"
+      ],
+      "corretta": 1,
+      "perche": "I costi extra si dichiarano all'arrivo con importo preciso: mai sorprese al conto."
+    },
+    {
+      "q": "Un ospite chiede una spiaggia adatta ai bambini. Quale struttura di consiglio è migliore?",
+      "opzioni": [
+        "«Go to the beach»",
+        "Nome della spiaggia, distanza, tipo di spiaggia e consiglio pratico",
+        "Solo il nome, capirà da solo"
+      ],
+      "corretta": 1,
+      "perche": "Nome, distanza, caratteristiche e consiglio pratico rendono il consiglio davvero utile."
+    },
+    {
+      "q": "Come si spiega un piatto locale come le arancine?",
+      "opzioni": [
+        "Dicendo solo il nome in siciliano",
+        "Arancine are rice balls with meat or butter",
+        "Mostrando la foto senza parole"
+      ],
+      "corretta": 1,
+      "perche": "Spiegare con gli ingredienti in una frase fa capire e desiderare il piatto."
+    },
+    {
+      "q": "Un ospite segnala un'allergia. Qual è la procedura corretta?",
+      "opzioni": [
+        "Annuire e sperare in cucina",
+        "Ripeterla ad alta voce, scriverla per la cucina e confermare il piatto alla consegna",
+        "Consigliare un altro ristorante"
+      ],
+      "corretta": 1,
+      "perche": "Ripetizione, scrittura e conferma sono i tre passaggi di sicurezza sulle allergie."
+    },
+    {
+      "q": "Al conto, come spieghi una voce contestata?",
+      "opzioni": [
+        "Alzando un po' la voce",
+        "Indicando la riga sulla ricevuta e nominandola: This is the cover charge",
+        "Togliendola senza spiegare"
+      ],
+      "corretta": 1,
+      "perche": "Mostrare la voce sulla ricevuta rende la spiegazione verificabile e calma."
+    },
+    {
+      "q": "Un messaggio di disponibilità completo deve contenere:",
+      "opzioni": [
+        "Solo la parola available",
+        "Date, prezzo, cosa è incluso e cosa serve per confermare",
+        "Solo il prezzo"
+      ],
+      "corretta": 1,
+      "perche": "Informazioni complete in un messaggio riducono i botta e risposta e i malintesi."
+    },
+    {
+      "q": "Una coppia sposta le date. Come confermi?",
+      "opzioni": [
+        "«Ok»",
+        "Riscrivendo per intero nuove date, ospiti e camera",
+        "Non serve confermare"
+      ],
+      "corretta": 1,
+      "perche": "La conferma completa della nuova situazione protegge ospite e struttura."
+    },
+    {
+      "q": "Un ospite segnala un guasto alle 23. Qual è la risposta migliore?",
+      "opzioni": [
+        "«Domani vediamo»",
+        "Scusa, intervento subito se possibile e soluzione temporanea con tempi precisi",
+        "Minimizzare: non è niente"
+      ],
+      "corretta": 1,
+      "perche": "Prontezza, soluzione temporanea e tempi dichiarati trasformano il problema in prova di cura."
+    },
+    {
+      "q": "Quando e come si chiede una recensione?",
+      "opzioni": [
+        "A ogni colazione",
+        "Una volta, alla partenza, con gentilezza",
+        "Offrendo uno sconto in cambio"
+      ],
+      "corretta": 1,
+      "perche": "La richiesta singola e gentile alla partenza è corretta e non infastidisce."
+    }
+  ]
+},
+{
+  "id": "spagnolo-da-zero",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Spagnolo da zero per le vacanze",
+  "livello": "Base",
+  "descrizione": "Lo spagnolo essenziale per goderti una vacanza in Spagna o in un paese di lingua spagnola: saluti, hotel, ristorante, spostamenti e shopping. Lo spagnolo si legge quasi come si scrive, e con le frasi di questo corso — spiegate parola per parola — parli dal primo giorno.",
+  "lezioni": [
+    { "video": "video-lezioni/spagnolo-da-zero/lezione-1.mp4", "pdf": "pdf-lezioni/spagnolo-da-zero/lezione-1.pdf",
+      "t": "Saludos: salutare e presentarsi in spagnolo",
+      "testo": "<p>Lo spagnolo è una delle lingue più generose per un italiano: molte parole si capiscono al volo e la pronuncia segue la scrittura. Con i saluti giusti — diversi per ora del giorno e per confidenza — e le frasi per presentarti, puoi iniziare qualsiasi conversazione in vacanza con il piede giusto e un sorriso in più.</p><p>Per procedere, segui questi passi:</p><ol><li>Saluta per ora: Buenos días (buongiorno, la mattina), Buenas tardes (pomeriggio e sera), Buenas noches (per la sera tardi e per andare a dormire).</li><li>Presentati: Hola, me llamo Marco (ciao, mi chiamo Marco), Soy italiano (sono italiano), Soy de Sicilia (sono della Sicilia), Vivo en Palermo (vivo a Palermo).</li><li>Usa il tu e il lei correttamente al primo incontro: ¿Cómo te llamas? è informale, ¿Cómo se llama usted? è formale; con gli adulti appena conosciuti inizia dal formale.</li><li>Inserisci le cortesie sempre: por favor (per favore), gracias (grazie), muchas gracias (grazie mille), perdón (mi scusi), de nada (prego, di nulla).</li><li>Congedati con calore: Mucho gusto (piacere), Hasta luego (a dopo), Hasta mañana (a domani), Que tengas un buen día (buona giornata).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Arrivi in un piccolo hotel a Valencia. Alla reception dici: Buenas tardes, me llamo Luca, soy italiano. Tengo una reserva (ho una prenotazione). La receptionist sorride e risponde lentamente: in Spagna un saluto nella loro lingua, anche semplice, cambia subito il clima dell'accoglienza.</p></div><p><strong>Errori da evitare:</strong> dire Buenas noches come saluto pomeridiano, confondere gracias con prego (de nada è la risposta a gracias), dare del tu a una persona anziana appena conosciuta in un contesto formale.</p><p>Un consiglio in più: Lo spagnolo si pronuncia quasi come si legge: esercitati leggendo ad alta voce i cartelli e i menu. Ogni parola letta bene una volta resta in testa molto più di una studiata in silenzio.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Buenos días, buenas tardes, buenas noches: il saluto segue l'ora.</li><li>Me llamo, soy, vivo en: nome, provenienza e residenza in tre verbi.</li><li>Por favor e gracias aprono tutte le porte anche in spagnolo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-da-zero/lezione-2.mp4", "pdf": "pdf-lezioni/spagnolo-da-zero/lezione-2.pdf",
+      "t": "Números y tiempo: numeri, giorni e orari",
+      "testo": "<p>Prezzi, orari dei treni, appuntamenti per le escursioni: in vacanza i numeri spagnoli servono ogni ora. La buona notizia è che da uno a venti si imparano in fretta e le decine seguono uno schema regolare. Questa lezione aggiunge giorni, mesi e il modo per chiedere e capire l'ora, con attenzione alle parole che si confondono.</p><p>Per procedere, segui questi passi:</p><ol><li>Conta il primo blocco: uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez; poi once, doce, trece, catorce, quince.</li><li>Costruisci le decine: veinte (20), treinta (30), cuarenta (40), cincuenta (50), cien (100); i prezzi si compongono: veinticinco euros (25 euro).</li><li>Impara i giorni: lunes lunedì, martes martedì, miércoles mercoledì, jueves giovedì, viernes venerdì, sábado sabato, domingo domenica; in spagnolo giorni e mesi vanno con la minuscola.</li><li>Impara i mesi: enero, febrero, marzo, abril, mayo, junio, julio, agosto, septiembre, octubre, noviembre, diciembre.</li><li>Chiedi l'ora: ¿Qué hora es? Risposte: Es la una (è l'una), Son las tres (sono le tre), Son las cuatro y media (sono le quattro e mezza), Son las seis menos cuarto (sono le sei meno un quarto).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Devi prendere il treno per l'escursione. In stazione chiedi: ¿A qué hora sale el tren para Sevilla? (A che ora parte il treno per Siviglia?). Ti rispondono: A las nueve y veinte. Biglietto alla mano, confronti l'orario e sali sereno: capire un orario detto in spagnolo è già viaggiare da soli.</p></div><p><strong>Errori da evitare:</strong> confondere seis (6) e siete (7) nell'ascolto veloce — ripetili sempre a coppie quando sono importanti —, scrivere i mesi con la maiuscola come in inglese, usare «es la una» per le altre ore: solo l'una usa es, le altre usano son las.</p><p>Un consiglio in più: Quando ti dicono un prezzo o un orario, ripetilo tu stesso in spagnolo: ¿Veinticinco euros? La conferma ripetuta è la verifica più semplice e fa anche pratica gratuita.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'una si dice Es la una; tutte le altre ore Son las...</li><li>Giorni e mesi in spagnolo si scrivono con la minuscola.</li><li>Prezzi e orari importanti si ripetono per conferma.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-da-zero/lezione-3.mp4", "pdf": "pdf-lezioni/spagnolo-da-zero/lezione-3.pdf",
+      "t": "En el hotel: la camera e le richieste alla reception",
+      "testo": "<p>L'hotel è il primo ambiente dove userai lo spagnolo ogni giorno: check-in, chiavi, colazione, piccole richieste e problemi da segnalare. Le frasi sono poche e sempre le stesse, e il personale è abituato agli stranieri: parlare lentamente con le parole giuste basta per ottenere quasi tutto.</p><p>Per procedere, segui questi passi:</p><ol><li>All'arrivo: Tengo una reserva a nombre de... (ho una prenotazione a nome di...), ¿A qué hora es el desayuno? (A che ora è la colazione?).</li><li>Chiedi gli elementi della camera: la llave (la chiave), la habitación (la camera), el baño (il bagno), una toalla más (un asciugamano in più), otra almohada (un altro cuscino).</li><li>Per i servizi: ¿Hay wifi? ¿Cuál es la contraseña? (C'è il wifi? Qual è la password?), ¿Dónde está el ascensor? (Dov'è l'ascensore?).</li><li>Segnala i problemi con calma: No funciona el aire acondicionado (non funziona l'aria condizionata), No hay agua caliente (non c'è acqua calda).</li><li>Alla partenza: ¿Puedo dejar las maletas aquí hasta las tres? (Posso lasciare le valigie qui fino alle tre?), La cuenta, por favor (il conto, per favore).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>La seconda mattina ti accorgi che mancano gli asciugamani. Alla reception dici: Perdón, en la habitación doce no hay toallas. ¿Puede ayudarnos, por favor? Dieci minuti dopo gli asciugamani sono in camera. Una frase precisa con numero di stanza e richiesta chiara risolve senza stress e senza gesti.</p></div><p><strong>Errori da evitare:</strong> chiedere tutto a gesti quando basterebbero due parole imparate, dimenticare il numero della camera quando segnali un problema, non chiedere mai l'orario del desayuno e perdere la colazione il primo giorno.</p><p>Un consiglio in più: La sera dell'arrivo, scrivi sul telefono tre frasi con i dati del tuo hotel — numero di camera, orario colazione, richiesta più probabile — così al mattino le hai già pronte.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Reserva, habitación e desayuno sono le tre parole dell'arrivo.</li><li>Un problema si segnala con numero di camera e fatto preciso.</li><li>La contraseña è la password: chiedila il primo giorno.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-da-zero/lezione-4.mp4", "pdf": "pdf-lezioni/spagnolo-da-zero/lezione-4.pdf",
+      "t": "En el restaurante: ordinare e gustare senza sorprese",
+      "testo": "<p>Mangiare è il centro della vacanza in Spagna: tapas, paella, orari diversi dai nostri e menu da decifrare. Questa lezione ti dà le frasi per prenotare, ordinare, chiedere ingredienti e allergie e pagare, più le parole dei piatti più comuni, così il ristorante diventa un piacere e non un esame.</p><p>Per procedere, segui questi passi:</p><ol><li>Prenota e siediti: Una mesa para dos, por favor (un tavolo per due), Tengo una reserva para las nueve (ho una prenotazione per le nove) — in Spagna si cena tardi.</li><li>Ordina con formule semplici: Para mí, la paella (per me, la paella), ¿Qué recomienda? (Cosa consiglia?), Sin picante, por favor (senza piccante).</li><li>Impara le parole del menu: entrantes antipasti, primer plato primo, segundo plato secondo, postre dolce, la cuenta il conto, agua acqua, vino vino, cerveza birra.</li><li>Dichiara le allergie con precisione: Soy alérgico al marisco (sono allergico ai crostacei), ¿Tiene gluten? (Contiene glutine?).</li><li>Paga e saluta: ¿Puedo pagar con tarjeta? (Posso pagare con la carta?), Estaba todo muy rico, gracias (era tutto molto buono, grazie) — il complimento che apre i sorrisi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In una tasca di Granada ordini: Para mí, las croquetas y una ensalada. Sin picante, por favor. Para beber, agua. Il cameriere ripete l'ordine e tu confermi. A fine cena: Estaba todo muy rico. La cuenta, por favor. Hai gestito un'intera cena in spagnolo con le frasi di questa lezione, e il cameriere ti consiglia anche il dolce tipico per la prossima volta.</p></div><p><strong>Errori da evitare:</strong> cenare alle diciannove aspettandosi la cucina aperta (in Spagna molti ristoranti aprono alle venti o venti e trenta), non segnalare allergie contando sulla somiglianza col menu italiano, confondere la cuenta (il conto) con il racconto: al ristorante è sempre il conto.</p><p>Un consiglio in più: Fotografa il menu del primo ristorante e studia le dieci parole che non conoscevi: i menu spagnoli si ripetono ovunque, e al terzo ristorante ordinerai senza traduttore.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>In Spagna si cena tardi: la prenotazione guarda l'orario locale.</li><li>Para mí... è la formula semplice per ordinare il proprio piatto.</li><li>La cuenta è il conto; Estaba muy rico è il complimento perfetto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-da-zero/lezione-5.mp4", "pdf": "pdf-lezioni/spagnolo-da-zero/lezione-5.pdf",
+      "t": "Moverse: chiedere la strada, taxi e mezzi pubblici",
+      "testo": "<p>Muoversi in una città spagnola è facile se sai chiedere: dov'è, come si arriva, quanto costa, dove scendere. Le frasi di questa lezione coprono indicazioni a piedi, taxi, autobus e metro, con le risposte più comuni già tradotte, perché capire la risposta conta quanto fare la domanda.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri con cortesia: Perdón, ¿puede ayudarme? (Mi scusi, può aiutarmi?), ¿Dónde está la estación? (Dov'è la stazione?).</li><li>Capisci le indicazioni: a la izquierda a sinistra, a la derecha a destra, todo recto sempre dritto, cruza la calle attraversa la strada, está cerca/lejos è vicino/lontano.</li><li>Per i mezzi: ¿Qué autobús va al centro? (Quale autobus va in centro?), Un billete para el centro, por favor (un biglietto per il centro), ¿Cuál es la próxima parada? (Qual è la prossima fermata?).</li><li>Per il taxi: ¿Puede llevarme a esta dirección? (Può portarmi a questo indirizzo?), ¿Cuánto cuesta hasta el hotel? (Quanto costa fino all'hotel?), Pare aquí, por favor (si fermi qui).</li><li>Se ti perdi, mostra l'indirizzo e chiedi: Estoy perdido, busco esta dirección (mi sono perso, cerco questo indirizzo) — frase onesta che attiva subito l'aiuto.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Madrid devi raggiungere il museo. Chiedi a un passante: Perdón, ¿dónde está el Museo del Prado? Risponde: Todo recto, luego a la derecha. Está cerca, diez minutos a pie. Ringrazi: Muchas gracias. Cammini dritto, giri a destra e in dieci minuti sei all'ingresso: le indicazioni in spagnolo si capiscono quasi tutte, perché le parole chiave sono poche.</p></div><p><strong>Errori da evitare:</strong> annuire a un'indicazione lunga senza averla capita: meglio chiedere ¿Puede repetir, por favor?, confondere izquierda e derecha sotto pressione — pensale indicando mentalmente la mano con cui scrivi —, salire sull'autobus senza chiedere se va nella tua direzione.</p><p>Un consiglio in più: Prima di uscire, salva nel telefono la posizione dell'hotel e impara la frase con il suo nome: Busco el Hotel..., está en la calle... Se tutto il resto fallisce, quella frase ti riporta a casa.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Todo recto, izquierda, derecha: le tre parole di ogni indicazione.</li><li>Estoy perdido è la frase onesta che fa aiutare da chiunque.</li><li>Mostrare l'indirizzo scritto integra ogni indicazione a voce.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-da-zero/lezione-6.mp4", "pdf": "pdf-lezioni/spagnolo-da-zero/lezione-6.pdf",
+      "t": "De compras y ayuda: negozi, mercati e piccoli imprevisti",
+      "testo": "<p>L'ultima lezione unisce shopping e sicurezza: provare un capo, chiedere una taglia, trattare ai mercatini con garbo e gestire i piccoli imprevisti — farmacia, oggetto perso, bisogno di aiuto. Con queste frasi chiudi il corso pronto per una vacanza intera in autonomia, dalla colazione allo shopping dell'ultimo giorno.</p><p>Per procedere, segui questi passi:</p><ol><li>Nei negozi: Solo estoy mirando, gracias (sto solo guardando), ¿Puedo probármelo? (Posso provarlo?), ¿Tiene una talla más pequeña? (Avete una taglia più piccola?).</li><li>Chiedi prezzi e orari: ¿Cuánto cuesta? (Quanto costa?), ¿A qué hora cierra? (A che ora chiude?), ¿Aceptan tarjeta? (Accettate la carta?).</li><li>Al mercato, con garbo: Es muy bonito, pero es un poco caro para mí (è molto bello, ma è un po' caro per me) — la trattativa gentile funziona meglio di quella dura.</li><li>In farmacia: Necesito algo para el dolor de cabeza (ho bisogno di qualcosa per il mal di testa), Tengo fiebre (ho la febbre), ¿Necesito receta? (Serve la ricetta?).</li><li>Per gli imprevisti: He perdido mi bolso (ho perso la borsa), Necesito ayuda, por favor (ho bisogno di aiuto), ¿Dónde hay un hospital? (Dov'è un ospedale?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al mercato di Siviglia vedi una borsa che ti piace. Chiedi: ¿Cuánto cuesta? Ti dicono cuarenta. Rispondi con un sorriso: Es muy bonita, pero es un poco cara para mí. ¿Treinta y cinco? La venditrice ride e accetta. Hai trattato in spagnolo con cortesia, usando esattamente le frasi di questa lezione: la lingua è diventata uno strumento, non un ostacolo.</p></div><p><strong>Errori da evitare:</strong> trattare in modo brusco o in italiano alzando la voce, non provare mai i capi perché le taglie spagnole possono differire, partire per la farmacia senza sapere dire il sintomo principale: dolor de cabeza, fiebre e dolor de espalda coprono quasi tutto.</p><p>Un consiglio in più: Prepara il tuo kit spagnolo da viaggio su un'unica nota del telefono: saluti, hotel, allergie, farmacia e indirizzo dell'albergo. Cinque righe che valgono più di un dizionario intero.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>¿Cuánto cuesta? e ¿Puedo probármelo? sono le frasi chiave dello shopping.</li><li>La trattativa gentile inizia con un complimento, non con un attacco al prezzo.</li><li>Dolor de cabeza e tengo fiebre sono le frasi base della farmacia.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come ti presenti correttamente in spagnolo?",
+      "opzioni": [
+        "Me llamo Marco, soy italiano",
+        "Io chiamo Marco italiano sono",
+        "Mi nombre llamo Marco de Italia"
+      ],
+      "corretta": 0,
+      "perche": "Me llamo per il nome e soy per nazionalità e provenienza."
+    },
+    {
+      "q": "Quale saluto usi alle quattro del pomeriggio?",
+      "opzioni": [
+        "Buenos días",
+        "Buenas tardes",
+        "Buenas noches"
+      ],
+      "corretta": 1,
+      "perche": "Il pomeriggio e la prima sera si salutano con Buenas tardes."
+    },
+    {
+      "q": "Come si dice correttamente «sono le quattro e mezza»?",
+      "opzioni": [
+        "Es las cuatro y media",
+        "Son las cuatro y media",
+        "Son la cuatro media"
+      ],
+      "corretta": 1,
+      "perche": "Tutte le ore tranne l'una usano Son las; y media indica la mezza."
+    },
+    {
+      "q": "Perché «enero» si scrive con la minuscola?",
+      "opzioni": [
+        "È un errore",
+        "In spagnolo mesi e giorni si scrivono con la minuscola",
+        "Solo gennaio fa eccezione"
+      ],
+      "corretta": 1,
+      "perche": "A differenza dell'inglese, lo spagnolo usa la minuscola per giorni e mesi."
+    },
+    {
+      "q": "Alla reception, cosa chiedi con «¿Cuál es la contraseña?»",
+      "opzioni": [
+        "Il numero della camera",
+        "La password del wifi",
+        "L'orario della colazione"
+      ],
+      "corretta": 1,
+      "perche": "Contraseña significa password."
+    },
+    {
+      "q": "Come segnali che non c'è acqua calda?",
+      "opzioni": [
+        "Agua no caliente habitación",
+        "No hay agua caliente",
+        "Quiero agua de la caliente"
+      ],
+      "corretta": 1,
+      "perche": "No hay agua caliente è la frase corretta e completa."
+    },
+    {
+      "q": "Al ristorante, cosa significa «la cuenta»?",
+      "opzioni": [
+        "Il racconto del cameriere",
+        "Il conto",
+        "Il menu dei dolci"
+      ],
+      "corretta": 1,
+      "perche": "La cuenta, por favor è la formula per chiedere il conto."
+    },
+    {
+      "q": "Come dichiari un'allergia ai crostacei?",
+      "opzioni": [
+        "No marisco hoy",
+        "Soy alérgico al marisco",
+        "Marisco no me gusta nada"
+      ],
+      "corretta": 1,
+      "perche": "Soy alérgico a... è la formula precisa per le allergie alimentari."
+    },
+    {
+      "q": "Un passante dice «todo recto, luego a la derecha». Cosa devi fare?",
+      "opzioni": [
+        "Tornare indietro",
+        "Andare sempre dritto e poi girare a destra",
+        "Attraversare e fermarti"
+      ],
+      "corretta": 1,
+      "perche": "Todo recto è sempre dritto, a la derecha è a destra."
+    },
+    {
+      "q": "Al mercato vuoi trattare con garbo. Quale frase è adatta?",
+      "opzioni": [
+        "¡Muy caro! ¡No!",
+        "Es muy bonito, pero es un poco caro para mí",
+        "Cuesta demasiado, adiós"
+      ],
+      "corretta": 1,
+      "perche": "Complimento più osservazione gentile sul prezzo: è la trattativa che funziona."
+    }
+  ]
+},
+{
+  "id": "francese-da-zero",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Francese da zero: basi e pronuncia",
+  "livello": "Base",
+  "descrizione": "Il francese dalle prime parole, senza paura della pronuncia: saluti, numeri, frasi per bar, ristorante, strada e vita quotidiana. Pensato per chi parte da zero e vuole farsi capire in viaggio, al lavoro con clienti francofoni o per semplice piacere, con esercizi pratici e frasi da usare subito.",
+  "lezioni": [
+    { "video": "video-lezioni/francese-da-zero/lezione-1.mp4", "pdf": "pdf-lezioni/francese-da-zero/lezione-1.pdf",
+      "t": "Salutarsi e presentarsi in francese",
+      "testo": "<p>La prima conversazione in francese dura trenta secondi, ma apre tutte le porte: dire buongiorno, presentarsi, chiedere il nome e rispondere con cortesia. Il francese distingue il tu informale (tu) dal Lei formale (vous): con sconosciuti, negozianti e persone anziane si usa vous, ed è già un segno di buona educazione. Imparare bene queste dieci frasi significa non restare mai muti all'inizio di un incontro.</p><p>Per procedere, segui questi passi:</p><ol><li>Saluta secondo l'ora: «Bonjour» di giorno, «Bonsoir» dal tardo pomeriggio, «Salut» solo con amici e coetanei.</li><li>Presentati con la formula semplice: «Je m'appelle…» (mi chiamo) seguita dal tuo nome, senza verbo essere.</li><li>Chiedi il nome in modo formale: «Comment vous appelez-vous?»; in modo informale: «Comment tu t'appelles?».</li><li>Aggiungi da dove vieni: «Je viens d'Italie, de Sicile» e cosa fai: «Je travaille dans un magasin» (lavoro in un negozio).</li><li>Chiudi con cortesia: «Enchanté» se sei uomo, «Enchantée» se sei donna (incantato/incantata), e «À bientôt» (a presto) per salutare.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In una boulangerie di Lione entri e dici: «Bonjour, je m'appelle Marco, je viens d'Italie». La commessa sorride e risponde piano. Non serve un discorso: saluto, nome e provenienza bastano per rompere il ghiaccio e passare all'ordinazione con calma, indicando ciò che vuoi.</p></div><p><strong>Errori da evitare:</strong> usare «Salut» con un funzionario o un cliente anziano, tradurre «mi chiamo» parola per parola con «je suis» seguito dal nome, dimenticare il saluto iniziale ed entrare subito con la richiesta: in Francia il «Bonjour» viene prima di tutto.</p><p>Un consiglio in più: Registra la tua presentazione di quattro frasi sul telefono e riascoltala ogni mattina per una settimana: quando la dirai dal vivo, uscirà senza pensare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>«Bonjour» prima di tutto, «vous» con gli sconosciuti.</li><li>Presentazione-tipo: nome con «Je m'appelle», provenienza, lavoro.</li><li>«Enchanté/Enchantée» chiude l'incontro con eleganza.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-da-zero/lezione-2.mp4", "pdf": "pdf-lezioni/francese-da-zero/lezione-2.pdf",
+      "t": "Numeri, giorni e mesi: orientarsi nel tempo",
+      "testo": "<p>Numeri e calendario servono dal primo giorno: capire un prezzo, un orario di treno, una data di appuntamento. I numeri francesi sono regolari fino a 69, poi diventano curiosi: 70 si dice «soixante-dix» (sessanta-dieci) e 80 «quatre-vingts» (quattro-venti). I giorni della settimana e i mesi somigliano all'italiano, quindi si imparano in fretta: il vero allenamento è riconoscerli all'ascolto, detti velocemente.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara i numeri a blocchi: 1-20 a memoria, poi le decine 30 «trente», 40 «quarante», 50 «cinquante», 60 «soixante».</li><li>Costruisci i composti: 21 «vingt et un», 35 «trente-cinq», 99 «quatre-vingt-dix-neuf»; in Belgio e Svizzera 70 è «septante» e 90 «nonante», più semplici.</li><li>Giorni: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche; si scrivono con la minuscola, come i mesi.</li><li>Mesi: janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.</li><li>Date: si dice «le 5 mai» senza articolo davanti al mese; solo il primo del mese fa eccezione: «le premier mai».</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Devi prendere un treno «le jeudi 12 juin à neuf heures moins le quart». Se riconosci jeudi (giovedì), juin (giugno) e l'ora, hai capito tutto senza tradurre parola per parola. Allenarsi su biglietti e scontrini veri trasforma i numeri da elenco scolastico a strumento di viaggio.</p></div><p><strong>Errori da evitare:</strong> confondere «six» (6) con «dix» (10), scrivere i giorni con la maiuscola come in inglese, dire la data con «premier» per tutti i giorni del mese invece che solo per il primo.</p><p>Un consiglio in più: Conta in francese le cose di casa — gradini, monete, pagine — per due settimane: i numeri diventano automatici solo se li usi fuori dal quaderno.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Fino a 69 numeri regolari; 70 e 90 si costruiscono con somme.</li><li>Giorni e mesi con la minuscola, date con «le» + numero.</li><li>Riconoscere numeri e date all'ascolto è l'obiettivo vero.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-da-zero/lezione-3.mp4", "pdf": "pdf-lezioni/francese-da-zero/lezione-3.pdf",
+      "t": "La pronuncia senza paura: i suoni che non abbiamo",
+      "testo": "<p>La pronuncia francese spaventa gli italiani per tre motivi: le vocali nasali (an, en, on, un), la «u» stretta di «tu» e «rue», e le lettere finali che spesso non si pronunciano. La buona notizia è che le regole sono poche e costanti: la lettera finale di solito tace, la «e» senza accento spesso sparisce, e il legame tra parole (liaison) unisce la consonante finale alla vocale successiva. Con suoni approssimati ma coraggiosi, i francesi capiscono benissimo.</p><p>Per procedere, segui questi passi:</p><ol><li>Lettere finali: in «petit», «grand», «beaucoup» l'ultima lettera quasi sempre non si sente; pronuncia solo ciò che serve.</li><li>Nasali: «bon» (buono) si dice con aria dal naso, senza chiudere la «n»; esercitati con bon, vin, pain, un.</li><li>La «u» di «tu, rue, salut»: labbra come per dire «u» italiana ma suono verso la «i»; è il suono più tipico del francese.</li><li>La «r» francese è di gola, dolce: non rotolata come in italiano, ma non va nemmeno evitata.</li><li>Liaison: in «les amis» la «s» di les si lega e suona come una «z»: «lez-amì»; segna questi legami quando leggi un testo.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al mercato vuoi due baguette: «Deux baguettes, s'il vous plaît». Se dici «deux» con la «u» alla francese e lasci cadere le finali giuste, il fornaio capisce al primo colpo. Nessuno pretende la perfezione: pretende di capirti senza sforzo, e questi tre suoni fanno la differenza.</p></div><p><strong>Errori da evitare:</strong> pronunciare tutte le lettere finali come in italiano, leggere «pain» come «pain» all'inglese, parlare sottovoce per vergogna: a volume basso anche la pronuncia giusta diventa incomprensibile.</p><p>Un consiglio in più: Leggi ad alta voce un menu o una pagina qualsiasi per cinque minuti al giorno, registrando la voce: il confronto dopo un mese mostra progressi che studiando in silenzio non si vedono.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Finali mute, nasali dal naso, «u» stretta: i tre pilastri.</li><li>La liaison lega le parole e rende il discorso fluido.</li><li>Volume chiaro e coraggio valgono più della perfezione.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-da-zero/lezione-4.mp4", "pdf": "pdf-lezioni/francese-da-zero/lezione-4.pdf",
+      "t": "Al bar e al ristorante: ordinare e pagare",
+      "testo": "<p>Sedersi a un tavolo in Francia è un piccolo rituale con frasi prevedibili: chiedere il menu, ordinare, chiedere l'acqua (gratuita, «une carafe d'eau»), il conto. Il cameriere parla in fretta, ma le domande sono quasi sempre le stesse. Chi prepara le risposte prima di sedersi gode il pasto senza ansia e fa anche bella figura, perché ordinare in francese è molto apprezzato.</p><p>Per procedere, segui questi passi:</p><ol><li>Per sederti: «Une table pour deux, s'il vous plaît»; per il menu: «La carte, s'il vous plaît».</li><li>Per ordinare usa «Je voudrais…» (vorrei) seguito dal piatto: è più gentile di «je veux» (voglio).</li><li>Acqua e pane: «Une carafe d'eau, s'il vous plaît» è normale e gratuita; il pane arriva quasi sempre senza chiederlo.</li><li>Cottura della carne: «saignant» al sangue, «à point» media, «bien cuit» ben cotta.</li><li>Conto: «L'addition, s'il vous plaît»; carta o contanti: «Par carte» / «en espèces». La mancia piccola è gradita ma il servizio è già incluso.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In un bistrot ordini: «Je voudrais le plat du jour et une carafe d'eau, s'il vous plaît». Il cameriere chiede «Et comme boisson?» e tu rispondi «Un verre de vin rouge». Tre frasi imparate a memoria hanno gestito l'intero pranzo, dal menu al conto.</p></div><p><strong>Errori da evitare:</strong> tradurre «vorrei» con «je veux», che suona brusco, chiedere il conto con un gesto senza parole, stupirsi dell'acqua in caraffa pensando sia a pagamento.</p><p>Un consiglio in più: Prima di un viaggio, fai la prova generale a casa: una persona fa il cameriere con cinque domande fisse e l'altra ordina un pasto completo. Dieci minuti di gioco valgono un'ora di studio.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>«Je voudrais» è la chiave gentile per ordinare.</li><li>Carafe d'eau gratuita, servizio incluso nel conto.</li><li>Le domande del cameriere sono prevedibili: preparale prima.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-da-zero/lezione-5.mp4", "pdf": "pdf-lezioni/francese-da-zero/lezione-5.pdf",
+      "t": "Chiedere la strada e capire le indicazioni",
+      "testo": "<p>Perdersi in una città francese è normale; ritrovarsi dipende da poche frasi e da saper capire le risposte: a destra, a sinistra, dritto, vicino, lontano. Le indicazioni arrivano veloci, quindi conviene chiedere che vengano ripetute piano e cercare i punti di riferimento: la stazione (la gare), la piazza (la place), il ponte (le pont). Con queste parole si arriva quasi ovunque.</p><p>Per procedere, segui questi passi:</p><ol><li>Per attirare l'attenzione con educazione: «Excusez-moi, monsieur/madame…» e poi la domanda.</li><li>Domande-tipo: «Où est la gare?» (dov'è la stazione), «C'est loin d'ici?» (è lontano da qui?), «C'est à pied?» (si va a piedi?).</li><li>Risposte da riconoscere: «à droite» a destra, «à gauche» a sinistra, «tout droit» sempre dritto, «au coin» all'angolo, «à côté de» accanto a.</li><li>Se non capisci: «Pouvez-vous répéter lentement, s'il vous plaît?» (può ripetere lentamente?) è la frase-salvavita.</li><li>Ringrazia e conferma ripetendo la direzione: «Donc, à droite après le pont. Merci beaucoup!».</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Bordeaux chiedi la stazione: «Tout droit, puis à gauche au deuxième feu». Se riconosci tout droit (dritto) e feu (semaforo), hai la rotta. Ripetendo «droit, puis à gauche» ad alta voce mentre cammini, le indicazioni restano in testa fino all'arrivo.</p></div><p><strong>Errori da evitare:</strong> fingere di aver capito per timidezza e partire nella direzione sbagliata, chiedere indicazioni senza la parola magica iniziale «Excusez-moi», confondere «à droite» (a destra) con «tout droit» (dritto): si somigliano e cambiano tutto.</p><p>Un consiglio in più: Quando ricevi un'indicazione, ripetila subito a chi te l'ha data: è il controllo gratuito che evita mezz'ora di strada sbagliata.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>«Excusez-moi» apre, «Où est…?» chiede, i punti di riferimento guidano.</li><li>Destra, sinistra, dritto: tre parole da riconoscere al volo.</li><li>Ripetere l'indicazione è il controllo prima di partire.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-da-zero/lezione-6.mp4", "pdf": "pdf-lezioni/francese-da-zero/lezione-6.pdf",
+      "t": "Famiglia, lavoro e frasi di ogni giorno",
+      "testo": "<p>Dopo le frasi da turista servono quelle da vita vera: parlare della famiglia, del proprio lavoro, del tempo che fa e dei progetti del fine settimana. Sono le conversazioni con colleghi, vicini e nuovi amici. Il vocabolario è semplice — famille, enfants, travail, maison — e le strutture si ripetono: «j'ai» (ho) per famiglia e oggetti, «je suis» (sono) per professioni e stati d'animo.</p><p>Per procedere, segui questi passi:</p><ol><li>Famiglia: «Je suis marié/mariée» (sposato/a), «J'ai deux enfants» (ho due figli), «mon fils» mio figlio, «ma fille» mia figlia.</li><li>Lavoro: «Je suis chauffeur / vendeur / infirmier» — attenzione: le professioni dopo «je suis» non prendono l'articolo.</li><li>Casa e luogo: «J'habite à Termini Imerese, en Sicile, près de Palerme» con à per le città e en per le regioni femminili e i Paesi come l'Italie.</li><li>Tempo libero: «Le week-end, j'aime cuisiner et me promener» (mi piace cucinare e passeggiare): dopo aimer si usa l'infinito.</li><li>Frasi di cortesia quotidiana: «Bonne journée» buona giornata, «Bon courage» per chi lavora, «À demain» a domani, «Prenez soin de vous» si riguardi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un collega francese ti chiede della famiglia. Rispondi: «Je suis marié, j'ai deux filles. Nous habitons en Sicile, près de la mer». Poche frasi, tutte giuste, e la conversazione continua sul mare e sulle vacanze: è così che una lingua da manuale diventa una lingua da persone.</p></div><p><strong>Errori da evitare:</strong> mettere l'articolo davanti alla professione («je suis un chauffeur»), confondere «j'ai» con «je suis» per età e famiglia, tradurre «ho 40 anni» con «je suis»: in francese l'età si «ha», «j'ai quarante ans».</p><p>Un consiglio in più: Prepara la tua «carta d'identità parlata» in sei frasi — nome, famiglia, casa, lavoro, hobby, un progetto — e aggiornala ogni mese: è il discorso che farai più spesso.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>«J'ai» per avere ed età, «je suis» per essere e professioni senza articolo.</li><li>À per le città, en per Paesi e regioni: la preposizione giusta fa ordine.</li><li>Sei frasi su di te, pronte sempre: è la conversazione più frequente.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come saluti formalmente una persona che non conosci, di giorno?",
+      "opzioni": [
+        "Salut!",
+        "Bonjour, con il vous",
+        "Ciao bello"
+      ],
+      "corretta": 1,
+      "perche": "Con sconosciuti si usa Bonjour e il vous di cortesia."
+    },
+    {
+      "q": "Come dici «mi chiamo Anna»?",
+      "opzioni": [
+        "Je suis Anna",
+        "Je m'appelle Anna",
+        "Mon nom est appeler Anna"
+      ],
+      "corretta": 1,
+      "perche": "La presentazione usa il verbo s'appeler: Je m'appelle."
+    },
+    {
+      "q": "Come si dice 80 in francese standard?",
+      "opzioni": [
+        "Octante",
+        "Quatre-vingts",
+        "Soixante-vingt"
+      ],
+      "corretta": 1,
+      "perche": "80 è quatre-vingts, cioè quattro volte venti."
+    },
+    {
+      "q": "Quale giorno viene dopo mercredi?",
+      "opzioni": [
+        "Mardi",
+        "Jeudi",
+        "Vendredi"
+      ],
+      "corretta": 1,
+      "perche": "La sequenza è lundi, mardi, mercredi, jeudi, vendredi."
+    },
+    {
+      "q": "Nella parola «bon», la parte finale si pronuncia…",
+      "opzioni": [
+        "con la n chiusa come in italiano",
+        "come suono nasale, senza chiudere la n",
+        "non si pronuncia affatto"
+      ],
+      "corretta": 1,
+      "perche": "Le vocali nasali escono dal naso senza chiudere la consonante."
+    },
+    {
+      "q": "Come ordini in modo gentile al ristorante?",
+      "opzioni": [
+        "Je veux le menu",
+        "Je voudrais…, s'il vous plaît",
+        "Donne-moi le menu"
+      ],
+      "corretta": 1,
+      "perche": "Je voudrais è il condizionale gentile per chiedere."
+    },
+    {
+      "q": "Cosa significa «une carafe d'eau»?",
+      "opzioni": [
+        "Una bottiglia a pagamento",
+        "Una caraffa d'acqua, normalmente gratuita",
+        "Un bicchiere di vino"
+      ],
+      "corretta": 1,
+      "perche": "In Francia la caraffa d'acqua del rubinetto è gratuita e normale da chiedere."
+    },
+    {
+      "q": "«Tout droit» significa…",
+      "opzioni": [
+        "a destra",
+        "sempre dritto",
+        "a sinistra"
+      ],
+      "corretta": 1,
+      "perche": "Tout droit è dritto; à droite è a destra: non vanno confusi."
+    },
+    {
+      "q": "Come si chiede di ripetere lentamente?",
+      "opzioni": [
+        "Répète vite!",
+        "Pouvez-vous répéter lentement, s'il vous plaît?",
+        "Je ne parle pas"
+      ],
+      "corretta": 1,
+      "perche": "La formula con Pouvez-vous è cortese ed efficace."
+    },
+    {
+      "q": "Come dici «ho 40 anni»?",
+      "opzioni": [
+        "Je suis quarante ans",
+        "J'ai quarante ans",
+        "Je fais quarante ans"
+      ],
+      "corretta": 1,
+      "perche": "In francese l'età si esprime con avoir: j'ai … ans."
+    }
+  ]
+},
+{
+  "id": "tedesco-da-zero",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Tedesco da zero: basi e pronuncia",
+  "livello": "Base",
+  "descrizione": "Il tedesco senza lo spavento delle parole lunghe: pronuncia regolare, saluti, numeri, frasi per negozi, alberghi e lavoro. Un percorso pratico per chi parte da zero e vuole farsi capire da clienti, colleghi e viaggiatori di lingua tedesca, costruendo frasi semplici ma corrette fin dalla prima lezione.",
+  "lezioni": [
+    { "video": "video-lezioni/tedesco-da-zero/lezione-1.mp4", "pdf": "pdf-lezioni/tedesco-da-zero/lezione-1.pdf",
+      "t": "Salutarsi e presentarsi in tedesco",
+      "testo": "<p>Il tedesco dei saluti è più semplice di quanto si dica: «Guten Morgen» la mattina, «Guten Tag» durante il giorno, «Guten Abend» la sera e «Hallo» tra conoscenti. Anche qui esiste il Lei formale, «Sie», usato con sconosciuti e in ogni contesto di lavoro, e il tu, «du», per amici e familiari. Presentarsi segue uno schema fisso che, una volta imparato, non cambia mai: nome, provenienza, lingua e lavoro.</p><p>Per procedere, segui questi passi:</p><ol><li>Saluti per momento: Morgen (mattina), Tag (giorno), Abend (sera); «Auf Wiedersehen» per congedarsi in modo formale.</li><li>Nome: «Ich heiße…» (mi chiamo) oppure «Mein Name ist…»; per chiedere: «Wie heißen Sie?» formale, «Wie heißt du?» informale.</li><li>Provenienza: «Ich komme aus Italien, aus Sizilien» — aus si usa per Paesi e città di origine.</li><li>Lingue: «Ich spreche ein bisschen Deutsch» (parlo un po' di tedesco) è la frase che ottiene pazienza e sorrisi.</li><li>Cortesia base: «Bitte» per favore e grazie-mille implicito, «Danke» grazie, «Gern geschehen» prego, «Entschuldigung» scusi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In un hotel di Monaco ti presenti: «Guten Tag, ich heiße Luca, ich habe eine Reservierung». Alla reception capiscono subito e rallentano il loro tedesco per aiutarti. Presentarsi bene segnala educazione e buona volontà: il resto della conversazione diventa più semplice.</p></div><p><strong>Errori da evitare:</strong> dare del du a un cliente o a un funzionario, dimenticare «Bitte» nelle richieste (in tedesco suona molto brusco), salutare con «Ciao» chiunque: è solo per amici stretti.</p><p>Un consiglio in più: Impara la presentazione in due versioni, formale e informale, e scegli la formale in caso di dubbio: in Germania un eccesso di cortesia non guasta mai.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Guten Morgen/Tag/Abend secondo l'ora, Sie per il formale.</li><li>Ich heiße, ich komme aus: lo schema della presentazione è fisso.</li><li>Bitte e Danke aprono tutte le porte.</li></ul></div>"
+    },
+    { "video": "video-lezioni/tedesco-da-zero/lezione-2.mp4", "pdf": "pdf-lezioni/tedesco-da-zero/lezione-2.pdf",
+      "t": "Numeri, prezzi e orari",
+      "testo": "<p>I numeri tedeschi hanno una trappola famosa: si dicono al contrario rispetto all'italiano. 24 è «vierundzwanzig», cioè quattro-e-venti: prima le unità, poi le decine. Una volta accettata la regola, prezzi e orari diventano chiari: «Wie viel kostet das?» per i prezzi e «Wie spät ist es?» per l'ora. I tedeschi sono precisi con gli orari, e capire un «halb zwei» (l'una e mezza, letteralmente metà delle due) evita ritardi celebri.</p><p>Per procedere, segui questi passi:</p><ol><li>Numeri 1-12 a memoria: eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf.</li><li>Dal 13 al 19 si aggiunge -zehn: dreizehn, vierzehn; le decine finiscono in -zig: zwanzig, dreißig, vierzig.</li><li>I composti invertono: 21 «einundzwanzig», 57 «siebenundfünfzig»: ascolta prima l'ultima cifra che senti? No: prima senti le unità, poi le decine.</li><li>Prezzi: «Das kostet neunzehn Euro neunundneunzig» (19,99); i centesimi si dicono dopo gli euro.</li><li>Orari: «Es ist halb zwei» = 13:30, perché halb indica metà dell'ora che arriva; «Viertel nach eins» = 13:15, «Viertel vor zwei» = 13:45.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In un negozio il cartellino dice 47 euro: «siebenundvierzig». Se aspetti di sentire il quaranta per primo, perdi il numero. Allenandoti a «invertire» con dieci prezzi al giorno, dopo una settimana il cervello lo fa da solo e gli scontrini tedeschi non hanno più segreti.</p></div><p><strong>Errori da evitare:</strong> leggere i numeri composti in ordine italiano, confondere halb zwei (13:30) con le due e mezza, dimenticare che i prezzi si leggono con le unità prima delle decine sopra il 20.</p><p>Un consiglio in più: Detta a un familiare cinque prezzi in tedesco e fatteli ripetere in cifre: l'esercizio incrociato fissa l'inversione meglio di qualsiasi elenco.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Sopra il 20: unità prima, decine dopo (vierundzwanzig = 24).</li><li>Halb zwei è l'una e mezza: metà verso l'ora successiva.</li><li>Prezzi e orari si allenano con esempi veri ogni giorno.</li></ul></div>"
+    },
+    { "video": "video-lezioni/tedesco-da-zero/lezione-3.mp4", "pdf": "pdf-lezioni/tedesco-da-zero/lezione-3.pdf",
+      "t": "Pronuncia regolare e parole lunghe scomposte",
+      "testo": "<p>La pronuncia tedesca è regolare: quasi ogni lettera si pronuncia sempre allo stesso modo, a differenza dell'inglese. Le parole lunghissime spaventano solo a vista: sono mattoncini uniti, come «Bahnhof» (stazione = corte dei treni) o «Krankenhaus» (ospedale = casa dei malati). Scomporre le parole in pezzi è la tecnica che trasforma il tedesco da muro a puzzle.</p><p>Per procedere, segui questi passi:</p><ol><li>Vocali con Umlaut: ä suona quasi «e», ö si dice con labbra a «o» e suono «e», ü come la u francese stretta.</li><li>Gruppi chiave: «sch» = sc di scena (Schule), «ch» dolce dopo e/i e gutturale dopo a/o/u, «ei» si legge ai, «ie» si legge i lunga, «eu» si legge oi.</li><li>«W» si pronuncia come la v italiana (Wasser = vasser), «V» spesso come f (Vater = fater), «J» come i (ja = ia).</li><li>L'accento cade quasi sempre sulla prima sillaba della radice: BAHN-hof, AR-beiten, ver-STE-hen fa eccezione con i prefissi.</li><li>Davanti a una parola lunga, dividila: Kranken-versicherung = malati-assicurazione; ogni pezzo è una parola che forse già conosci.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>«Geschwindigkeitsbegrenzung» sembra impossibile, finché non la tagli: Geschwindigkeit (velocità) + Begrenzung (limite) = limite di velocità, il cartello stradale. Chi scompone non traduce una parola mostro: somma tre parole normali e arriva al significato.</p></div><p><strong>Errori da evitare:</strong> leggere la w come in inglese, pronunciare ei come si scrive, arrendersi davanti alle parole lunghe senza provare a spezzarle in pezzi noti.</p><p>Un consiglio in più: Tieni un quaderno delle «parole-puzzle»: ogni parola lunga che incontri, scrivila già divisa in mattoncini con la traduzione di ciascuno.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il tedesco si pronuncia come si scrive: regole costanti.</li><li>Le parole lunghe sono somme di parole corte: scomponile.</li><li>W=v, V=f, J=i, ei=ai, ie=i: cinque chiavi aprono la lettura.</li></ul></div>"
+    },
+    { "video": "video-lezioni/tedesco-da-zero/lezione-4.mp4", "pdf": "pdf-lezioni/tedesco-da-zero/lezione-4.pdf",
+      "t": "Nei negozi e al bar: comprare con frasi semplici",
+      "testo": "<p>Comprare in tedesco segue copioni brevi: chiedere se un prodotto c'è, provarlo o pesarlo, chiedere il prezzo e pagare. Nei negozi tedeschi il commesso saluta e chiede «Kann ich Ihnen helfen?» (posso aiutarla?). Sapere rispondere anche solo «Ich schaue mich nur um» (sto solo guardando) toglie ogni imbarazzo e lascia il tempo di pensare alla frase successiva.</p><p>Per procedere, segui questi passi:</p><ol><li>Per chiedere un prodotto: «Haben Sie…?» (avete…?) seguito dal nome; per le quantità: ein Kilo, ein halbes Kilo, eine Flasche, ein Stück.</li><li>Taglie e prova: «Kann ich das anprobieren?» (posso provarlo?), «Die Umkleidekabine» è il camerino, «zu groß/zu klein» troppo grande/piccolo.</li><li>Prezzi e sconti: «Wie viel kostet das?», «Ist das im Angebot?» (è in offerta?), «Das ist zu teuer» (è troppo caro) detto con un sorriso.</li><li>Pagare: «Ich zahle mit Karte» con carta, «bar» in contanti; «Stimmt so» significa «tenga il resto» ed è il modo normale di lasciare la mancia.</li><li>Sacchetto e scontrino: «Eine Tüte, bitte», «Den Bon, bitte» — il Bon è lo scontrino, da conservare per cambi e resi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In una panetteria: «Ich hätte gern zwei Brötchen und ein halbes Kilo Brot, bitte». «Ich hätte gern» (vorrei, letteralmente avrei volentieri) è la formula gentile che sostituisce ordini secchi in ogni negozio. Con quella e i nomi dei prodotti fai la spesa intera.</p></div><p><strong>Errori da evitare:</strong> ordinare con il solo nome del prodotto puntando il dito, buttare lo scontrino prima di uscire (serve per i cambi), confondere Bon (scontrino) con buono sconto.</p><p>Un consiglio in più: «Ich hätte gern…» è la frase passepartout dei negozi: impara dieci nomi di prodotti che compri davvero e la spesa è risolta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ich hätte gern: la formula gentile per chiedere qualsiasi cosa.</li><li>Stimmt so = tenga il resto: mancia senza calcoli.</li><li>Lo scontrino (Bon) si conserva: serve per cambi e garanzie.</li></ul></div>"
+    },
+    { "video": "video-lezioni/tedesco-da-zero/lezione-5.mp4", "pdf": "pdf-lezioni/tedesco-da-zero/lezione-5.pdf",
+      "t": "Muoversi: stazione, mezzi e albergo",
+      "testo": "<p>Viaggiare in Germania significa treni puntuali e annunci da capire: binario (Gleis), ritardo (Verspätung), coincidenza (Anschluss). Le frasi per biglietti e alberghi sono standard e il personale è abituato agli stranieri. Con «einfach» (solo andata) e «hin und zurück» (andata e ritorno) compri qualsiasi biglietto; con «Abfahrt» e «Ankunft» leggi ogni tabellone.</p><p>Per procedere, segui questi passi:</p><ol><li>Biglietto: «Eine Fahrkarte nach Berlin, bitte. Einfach oder hin und zurück?» — rispondi scegliendo; «zweite Klasse» è la seconda classe.</li><li>Tabelloni: Abfahrt partenza, Ankunft arrivo, Gleis binario, Verspätung ritardo, Ausfall cancellato — l'ultima è la parola da non voler leggere.</li><li>In treno: «Ist dieser Platz frei?» (è libero questo posto?), «Ich muss in Frankfurt umsteigen» (devo cambiare a Francoforte).</li><li>Albergo: «Ich habe ein Zimmer reserviert», «Ab wann ist das Frühstück?» (da che ora è la colazione?), «Die Rechnung, bitte» per il conto.</li><li>Problemi: «Der Schlüssel funktioniert nicht» (la chiave non funziona), «Es gibt kein warmes Wasser» (non c'è acqua calda): frasi brevi e chiare risolvono in fretta.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il tabellone segna «Verspätung: 15 Minuten» e l'altoparlante parla veloce. Se conosci Verspätung e Gleis, sai già l'essenziale: ritardo di 15 minuti, stesso binario. Il tedesco dei viaggi è un vocabolario di venti parole che valgono più di mille frasi generiche.</p></div><p><strong>Errori da evitare:</strong> confondere Abfahrt e Ankunft (partenza e arrivo), non annunciare un problema in albergo per timidezza sperando si risolva da solo, dimenticare di convalidare il biglietto dove richiesto (entwerten).</p><p>Un consiglio in più: Studia il tedesco dai luoghi: fai l'elenco delle venti parole della stazione, poi dell'albergo, poi del ristorante. I vocabolari per situazione restano in testa.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Stazione: Gleis, Abfahrt, Ankunft, Verspätung, umsteigen.</li><li>Biglietto einfach o hin und zurück, seconda classe normale.</li><li>Problemi in albergo: frasi brevi, dette subito, si risolvono.</li></ul></div>"
+    },
+    { "video": "video-lezioni/tedesco-da-zero/lezione-6.mp4", "pdf": "pdf-lezioni/tedesco-da-zero/lezione-6.pdf",
+      "t": "Lavoro e cortesia: le frasi che fanno professionali",
+      "testo": "<p>In contesto tedesco la professionalità passa da puntualità e formule precise: fissare un appuntamento (Termin), confermarlo, avvisare di un ritardo. Al telefono ci si presenta con cognome e azienda, mai solo con «pronto». Queste frasi servono a chi lavora con clienti tedeschi in albergo, in negozio o in ufficio, e fanno la differenza tra improvvisazione e affidabilità.</p><p>Per procedere, segui questi passi:</p><ol><li>Telefono: «Firma Bisesi, guten Tag, Sie sprechen mit…» — azienda, saluto, nome: è l'apertura professionale standard.</li><li>Appuntamenti: «Passt Ihnen Montag um zehn Uhr?» (le va bene lunedì alle dieci?), «Ich bestätige den Termin» (confermo l'appuntamento).</li><li>Ritardi: «Ich verspäte mich um zehn Minuten. Es tut mir leid» (faccio dieci minuti di ritardo, mi dispiace): avvisare prima è metà della scusa.</li><li>Email brevi: «Sehr geehrte Frau…» (gentile signora) in apertura, «Mit freundlichen Grüßen» (cordiali saluti) in chiusura.</li><li>Chiarire senza stress: «Können Sie das bitte wiederholen?» (può ripetere?), «Ich habe verstanden» (ho capito), «Einen Moment, bitte» (un momento, per favore).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un cliente tedesco chiama il tuo agriturismo. Rispondi con nome e struttura, confermi «Also, zwei Personen, vom dritten bis zum zehnten Mai» ripetendo i dati, e chiudi con «Vielen Dank für Ihren Anruf». La prenotazione è fatta e il cliente ha già deciso che il posto è serio.</p></div><p><strong>Errori da evitare:</strong> rispondere al telefono di lavoro con un semplice «Hallo?», non confermare mai date e numeri ripetendoli, chiudere le email senza formula di saluto (in tedesco sembra scortese).</p><p>Un consiglio in più: Prepara tre cartoncini vicino al telefono: apertura, conferma dati, chiusura. Il telefono è il momento più difficile in lingua straniera: le frasi pronte tolgono il panico.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Al telefono: azienda, saluto, cognome. Sempre.</li><li>Date e numeri si ripetono per conferma: è professionalità, non lentezza.</li><li>Email: Sehr geehrte… all'inizio, Mit freundlichen Grüßen alla fine.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come si saluta formalmente nel pomeriggio?",
+      "opzioni": [
+        "Hallo du",
+        "Guten Tag",
+        "Tschüss"
+      ],
+      "corretta": 1,
+      "perche": "Guten Tag è il saluto formale diurno; Tschüss è un congedo informale."
+    },
+    {
+      "q": "«Ich komme aus Italien» significa…",
+      "opzioni": [
+        "Vado in Italia",
+        "Vengo dall'Italia",
+        "Parlo italiano"
+      ],
+      "corretta": 1,
+      "perche": "Kommen aus indica la provenienza."
+    },
+    {
+      "q": "Quanto fa «vierundzwanzig»?",
+      "opzioni": [
+        "42",
+        "24",
+        "14"
+      ],
+      "corretta": 1,
+      "perche": "Unità prima delle decine: vier-und-zwanzig = 4+20 = 24."
+    },
+    {
+      "q": "«Es ist halb zwei» che ore sono?",
+      "opzioni": [
+        "Le 14:30",
+        "Le 13:30",
+        "Le 12:30"
+      ],
+      "corretta": 1,
+      "perche": "Halb zwei è metà verso le due: le una e mezza."
+    },
+    {
+      "q": "Come si pronuncia la W tedesca in «Wasser»?",
+      "opzioni": [
+        "Come la w inglese",
+        "Come la v italiana",
+        "Come la u"
+      ],
+      "corretta": 1,
+      "perche": "La W tedesca suona come la v italiana."
+    },
+    {
+      "q": "Una parola lunga tedesca si affronta…",
+      "opzioni": [
+        "memorizzandola lettera per lettera",
+        "scomponendola nei suoi pezzi con significato",
+        "saltandola sempre"
+      ],
+      "corretta": 1,
+      "perche": "Le parole composte sono somme di parole note: Bahnhof, Krankenhaus."
+    },
+    {
+      "q": "La formula gentile per ordinare è…",
+      "opzioni": [
+        "Gib mir…",
+        "Ich hätte gern…",
+        "Ich muss haben…"
+      ],
+      "corretta": 1,
+      "perche": "Ich hätte gern è il vorrei tedesco, gentile e universale."
+    },
+    {
+      "q": "«Stimmt so» alla cassa significa…",
+      "opzioni": [
+        "È sbagliato il conto",
+        "Tenga il resto",
+        "Pago domani"
+      ],
+      "corretta": 1,
+      "perche": "Stimmt so lascia il resto come mancia."
+    },
+    {
+      "q": "«Verspätung» sul tabellone della stazione indica…",
+      "opzioni": [
+        "binario",
+        "ritardo",
+        "biglietto"
+      ],
+      "corretta": 1,
+      "perche": "Verspätung è il ritardo; Gleis è il binario."
+    },
+    {
+      "q": "Come si chiude un'email formale tedesca?",
+      "opzioni": [
+        "Ciao ciao",
+        "Mit freundlichen Grüßen",
+        "Bis bald du"
+      ],
+      "corretta": 1,
+      "perche": "Mit freundlichen Grüßen è la chiusura formale standard."
+    }
+  ]
+},
+{
+  "id": "italiano-per-stranieri",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Italiano per stranieri: vivere e lavorare in Italia",
+  "livello": "Base",
+  "descrizione": "L'italiano pratico per chi si è trasferito in Italia: presentarsi, fare la spesa, andare dal medico, cercare lavoro, affrontare uffici e moduli senza restare bloccato. Frasi semplici e situazioni reali di ogni giorno, pensate per vivere e lavorare in una città italiana con più autonomia e meno paura di sbagliare.",
+  "lezioni": [
+    { "video": "video-lezioni/italiano-per-stranieri/lezione-1.mp4", "pdf": "pdf-lezioni/italiano-per-stranieri/lezione-1.pdf",
+      "t": "Presentarsi e parlare di sé",
+      "testo": "<p>Le prime frasi in italiano servono per dire chi sei, da dove vieni, dove abiti e cosa fai. In Italia le persone chiedono volentieri queste cose, al bar, in negozio, sul lavoro: rispondere con frasi pronte aiuta a fare amicizie e a risolvere pratiche. La struttura è semplice: mi chiamo, sono di, abito a, parlo, lavoro come. Con cinque verbi — essere, avere, abitare, parlare, lavorare — costruisci quasi tutto.</p><p>Per procedere, segui questi passi:</p><ol><li>Nome e origine: «Mi chiamo…, sono di…» per il Paese o la città; per la nazionalità: «Sono marocchino / rumena / ucraino».</li><li>Dove abiti: «Abito a Termini Imerese, in via…, con la mia famiglia / da solo». A si usa con le città.</li><li>Lingue: «Parlo arabo e un po' di italiano. Sto imparando l'italiano» — dirlo fa parlare le persone più piano.</li><li>Lavoro: «Faccio il muratore / la badante / lavoro in un ristorante» oppure «Cerco lavoro come…».</li><li>Se non capisci: «Può ripetere piano, per favore?», «Come si dice … in italiano?», «Può scriverlo?» sono le tre frasi che salvano ogni conversazione.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al mercato una signora ti chiede da dove vieni. Rispondi: «Sono del Bangladesh, abito qui da due anni, lavoro in un magazzino». Lei sorride, ti indica il banco migliore e ti saluta per nome la settimana dopo. Presentarsi bene è il primo passo per non essere più uno straniero anonimo, ma una persona del quartiere.</p></div><p><strong>Errori da evitare:</strong> rispondere solo «sì» e «no» per paura di sbagliare, imparare le frasi a memoria senza cambiare nome e città con i propri dati, vergognarsi dell'accento: in Italia l'accento straniero è normale e spesso simpatico.</p><p>Un consiglio in più: Scrivi la tua presentazione vera in cinque frasi e ripetila finché è naturale; poi cambia un pezzo alla volta (città, lavoro, famiglia) per renderla davvero tua.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Cinque verbi bastano per presentarsi: essere, avere, abitare, parlare, lavorare.</li><li>Dire «sto imparando» fa parlare gli italiani più piano e con più aiuto.</li><li>Le tre frasi di salvataggio: ripetere piano, come si dice, può scriverlo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/italiano-per-stranieri/lezione-2.mp4", "pdf": "pdf-lezioni/italiano-per-stranieri/lezione-2.pdf",
+      "t": "Casa, quartiere e spesa quotidiana",
+      "testo": "<p>Vivere in Italia significa fare la spesa, capire le bollette della casa e parlare con i vicini. Al supermercato e al mercato le parole chiave sono poche: quanto costa, un chilo, mezzo chilo, fresco, in offerta, il resto, lo scontrino. Per la casa servono: affitto, contratto, proprietario, guasto, idraulico, elettricista. Con questo vocabolario risolvi il novanta per cento delle situazioni di ogni settimana.</p><p>Per procedere, segui questi passi:</p><ol><li>Prezzi e quantità: «Quanto costa al chilo?», «Me ne dà mezzo chilo», «È in offerta?», «Posso pagare con la carta?».</li><li>Al banco: «Vorrei del pane, per favore», «Un etto di formaggio» — l'etto sono cento grammi, misura tipica italiana.</li><li>Casa: «Pago l'affitto all'inizio del mese», «C'è un guasto: non c'è acqua calda», «Può chiamare l'idraulico?».</li><li>Bollette e scadenze: luce, gas, acqua, rifiuti; «Quando scade la bolletta?» è la domanda per non pagare more.</li><li>Vicini e quartiere: «Buongiorno» sempre, sulle scale e in ascensore; conoscere edicola, farmacia e fermata del proprio quartiere orienta la vita.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In panetteria chiedi: «Vorrei mezzo chilo di pane e due cornetti. Quanto viene in tutto?». Paghi, controlli il resto e dici «Grazie, buona giornata». È una scena di un minuto, ma contiene quasi tutte le parole della spesa italiana: quantità, prodotti, totale, resto, saluto.</p></div><p><strong>Errori da evitare:</strong> prendere i prodotti al mercato senza chiedere il prezzo e scoprirlo solo alla cassa, buttare lo scontrino (serve per cambi e prove d'acquisto), non segnalare un guasto in casa sperando che passi: i guasti piccoli diventano grandi.</p><p>Un consiglio in più: Impara i nomi dei venti prodotti che compri ogni settimana, scritti su una lista bilingue sul telefono: la spesa diventa l'allenamento quotidiano gratuito.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Etto, chilo, resto, scontrino: il vocabolario della spesa è breve.</li><li>Guasti e bollette si gestiscono con poche frasi precise, dette subito.</li><li>La lista della spesa bilingue è una lezione al giorno senza studiare.</li></ul></div>"
+    },
+    { "video": "video-lezioni/italiano-per-stranieri/lezione-3.mp4", "pdf": "pdf-lezioni/italiano-per-stranieri/lezione-3.pdf",
+      "t": "Salute: medico, farmacia e pronto soccorso",
+      "testo": "<p>Parlare di salute è la situazione più importante e più stressante in una lingua nuova: bisogna spiegare dove fa male, da quando e cosa si è preso. Le frasi sono semplici e il personale sanitario è abituato: «Ho mal di…», «Ho la febbre», «Sono allergico a…». Preparare queste frasi prima di stare male — insieme al nome dei propri farmaci — è una forma di sicurezza per sé e per la famiglia.</p><p>Per procedere, segui questi passi:</p><ol><li>Dal medico: «Ho mal di testa / di schiena / di denti», «Ho la febbre da due giorni», «Ho la tosse e il raffreddore».</li><li>Allergie e farmaci: «Sono allergico alla penicillina», «Prendo questa medicina ogni giorno» mostrando la scatola o la foto.</li><li>In farmacia: «Ha qualcosa per il mal di gola?», «Serve la ricetta?» — alcuni farmaci si vendono solo con la ricetta del medico.</li><li>Documenti sanitari: tessera sanitaria e medico di base sono le due basi; l'esenzione, se spetta, va chiesta e rinnovata.</li><li>Emergenze: il numero unico è 112; al pronto soccorso dire nome, età, sintomo principale e allergie, in questo ordine.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In farmacia mostri la foto della medicina finita e dici: «Prendo questa per la pressione, è finita. Serve la ricetta?». Il farmacista controlla e ti spiega che serve il medico di base: hai risolto in due frasi, senza gesti e senza malintesi su un farmaco importante.</p></div><p><strong>Errori da evitare:</strong> prendere farmaci consigliati da amici senza medico né farmacista, non dire le allergie per fretta, aspettare giorni con febbre alta o dolore forte per paura di non farsi capire: la salute viene prima della lingua.</p><p>Un consiglio in più: Prepara una «scheda salute» sul telefono: allergie, farmaci con foto delle scatole, gruppo sanguigno se lo sai, numero del medico. In emergenza la mostri, anche senza parlare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Sintomo + da quando + allergie: l'ordine giusto dal medico.</li><li>Ricetta: alcuni farmaci la richiedono, in farmacia te lo dicono subito.</li><li>Emergenza 112 e scheda salute sul telefono sempre pronta.</li></ul></div>"
+    },
+    { "video": "video-lezioni/italiano-per-stranieri/lezione-4.mp4", "pdf": "pdf-lezioni/italiano-per-stranieri/lezione-4.pdf",
+      "t": "Cercare lavoro e parlare sul posto di lavoro",
+      "testo": "<p>Il lavoro è il motivo principale per imparare l'italiano in fretta: annunci, colloqui semplici, turni e istruzioni di sicurezza. Gli annunci usano parole fisse — cercasi, esperienza, patente, disponibilità, contratto — e al colloquio le domande si ripetono: cosa sai fare, da quando sei in Italia, hai i documenti in regola. Sul lavoro, capire «indossa i guanti», «stai attento», «pausa alle…» è anche una questione di sicurezza.</p><p>Per procedere, segui questi passi:</p><ol><li>Leggere gli annunci: «Cercasi cameriere con esperienza», «Si offre contratto», «Richiesta patente B», «Lavoro su turni».</li><li>Presentarsi per un lavoro: «Ho esperienza come…», «Ho lavorato due anni in…», «Sono disponibile subito / anche nei fine settimana».</li><li>Documenti: permesso di soggiorno, codice fiscale e documento d'identità sono le richieste normali; diffida di chi chiede soldi per farti lavorare.</li><li>Turni e orari: «A che ora inizio?», «Quando è la pausa?», «Gli straordinari sono pagati?» sono domande legittime e normali.</li><li>Sicurezza: guanti, casco, scarpe antinfortunistiche; se un'istruzione non è chiara, «Può farmi vedere come si fa?» protegge te e gli altri.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A un colloquio per un magazzino dici: «Ho lavorato tre anni in logistica nel mio Paese, ho la patente B e sono disponibile ai turni». Il responsabile capisce esperienza, patente e disponibilità in dieci secondi. Non serve un italiano perfetto: servono le informazioni giuste, nell'ordine giusto.</p></div><p><strong>Errori da evitare:</strong> accettare lavori senza contratto «per iniziare» senza mai regolarizzare, pagare agenzie che promettono posti di lavoro, nascondere di non aver capito un'istruzione pericolosa per paura di sembrare lenti.</p><p>Un consiglio in più: Prepara il tuo «discorso lavoro» di quattro frasi — esperienza, documenti, patente, disponibilità — e tienilo aggiornato: è la risposta a quasi ogni colloquio semplice.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Annunci: cercasi, esperienza, patente, turni, contratto sono le parole chiave.</li><li>Chi chiede soldi per farti lavorare va evitato: è un segnale di truffa.</li><li>Non capire un'istruzione di sicurezza va detto subito, sempre.</li></ul></div>"
+    },
+    { "video": "video-lezioni/italiano-per-stranieri/lezione-5.mp4", "pdf": "pdf-lezioni/italiano-per-stranieri/lezione-5.pdf",
+      "t": "Uffici e moduli: comune, posta, banca",
+      "testo": "<p>La burocrazia italiana spaventa anche gli italiani, ma ha un linguaggio ripetitivo: documento, modulo, firma, copia, appuntamento, sportello, numero di protocollo. In Comune si fanno residenza e carta d'identità; in posta si spedisce e si paga; in banca si apre il conto con documento e codice fiscale. La regola d'oro: portare sempre originali e copie, e chiedere «Manca qualcosa?» prima di andare via.</p><p>Per procedere, segui questi passi:</p><ol><li>Allo sportello: «Buongiorno, devo fare la residenza / rinnovare il documento», «Ho un appuntamento alle…», «Quale modulo devo compilare?».</li><li>Compilare: nome, cognome, data e luogo di nascita, indirizzo, firma — quasi tutti i moduli chiedono questi dati in quest'ordine.</li><li>Parole utili: «fotocopia» (copia), «originale», «scade il…» per le date di scadenza, «in allegato» per i documenti aggiunti.</li><li>Pagamenti: bollettino, bonifico, ricevuta; conservare la ricevuta è la prova del pagamento, per anni.</li><li>Se qualcosa non è chiaro: «Può segnarmi cosa devo portare la prossima volta?» e farsi scrivere l'elenco evita viaggi a vuoto.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In Comune per la residenza porti passaporto, contratto di casa e codice fiscale, originali e copie. L'impiegata controlla e dice che manca solo un modulo, che compili sul posto. Preparazione e la domanda «Manca qualcosa?» ti hanno risparmiato un secondo viaggio e una mattinata di fila.</p></div><p><strong>Errori da evitare:</strong> andare in ufficio senza copie dei documenti, buttare le ricevute dei pagamenti, firmare moduli senza aver capito cosa si firma: chiedere spiegazioni è un diritto, non un disturbo.</p><p>Un consiglio in più: Tieni una cartellina «documenti Italia» con copie di tutto: documento, permesso, codice fiscale, contratto di casa e di lavoro. Aggiornarla a ogni pratica nuova fa risparmiare ore.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Modulo = dati personali + firma: l'ordine è quasi sempre lo stesso.</li><li>Originali e copie sempre, ricevute conservate: sono le prove.</li><li>«Manca qualcosa?» prima di lasciare lo sportello evita viaggi a vuoto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/italiano-per-stranieri/lezione-6.mp4", "pdf": "pdf-lezioni/italiano-per-stranieri/lezione-6.pdf",
+      "t": "Trasporti, scuola ed emergenze di ogni giorno",
+      "testo": "<p>L'ultima tappa è l'autonomia completa: prendere autobus e treni, parlare con la scuola dei figli, gestire piccoli imprevisti. I biglietti si comprano in tabaccheria, in edicola o con le app, e spesso vanno convalidati. A scuola le parole chiave sono riunione, colloquio con gli insegnanti, assenza da giustificare, mensa. Sapere queste frasi trasforma un genitore straniero in un genitore presente, e un viaggiatore confuso in uno autonomo.</p><p>Per procedere, segui questi passi:</p><ol><li>Mezzi: «Un biglietto per Palermo, per favore», «Da quale binario parte?», «L'autobus passa ogni quanto?», «Devo convalidare il biglietto?».</li><li>Ritardi e cambi: «È in ritardo?», «Dove devo cambiare?», «Questa è la fermata per il centro?» — chiedere all'autista o ai passeggeri è normale.</li><li>Scuola: «Sono il padre / la madre di…», «Mio figlio è assente perché ha la febbre», «Quando c'è il colloquio con gli insegnanti?».</li><li>Giustifiche e permessi: le assenze si comunicano alla scuola secondo le sue regole; chiedere «Come devo giustificare l'assenza?» il primo giorno evita problemi dopo.</li><li>Piccole emergenze quotidiane: «Ho perso le chiavi / il portafoglio», «Può chiamare un taxi?», «Dov'è la stazione di polizia più vicina?» sono frasi da avere pronte prima che servano.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Sull'autobus non sei sicuro della fermata. Chiedi: «Scusi, per l'ospedale è la prossima?». Una signora risponde «Tra due fermate, la avviso io» e ti avvisa davvero. In Italia chiedere informazioni sui mezzi è una scena quotidiana: nessuno si stupisce, quasi tutti aiutano.</p></div><p><strong>Errori da evitare:</strong> viaggiare senza convalidare il biglietto dove è richiesto (la multa è alta), non comunicare le assenze a scuola pensando che «tanto si capisce», restare in silenzio durante un imprevisto invece di usare le frasi pronte.</p><p>Un consiglio in più: Scrivi sul telefono le tue cinque frasi di emergenza personale — indirizzo di casa, numero di un familiare, medico, scuola, lavoro — e imparale a memoria: servono proprio quando sei agitato.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Biglietto e convalida: la coppia che evita le multe.</li><li>A scuola: assenze comunicate e colloqui seguiti rendono presenti.</li><li>Le frasi di emergenza si preparano a mente fredda, per i momenti caldi.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come ti presenti correttamente?",
+      "opzioni": [
+        "Mi chiamo…, sono di…, abito a…",
+        "Io nome è…",
+        "Chiamare me è…"
+      ],
+      "corretta": 0,
+      "perche": "Mi chiamo, sono di, abito a: è lo schema corretto e completo."
+    },
+    {
+      "q": "Cosa dici se non capisci una frase?",
+      "opzioni": [
+        "Niente, annuisco",
+        "Può ripetere piano, per favore?",
+        "Parlo più forte nella mia lingua"
+      ],
+      "corretta": 1,
+      "perche": "Chiedere di ripetere piano è la strategia giusta e cortese."
+    },
+    {
+      "q": "Un etto di formaggio sono…",
+      "opzioni": [
+        "un chilo",
+        "cento grammi",
+        "dieci grammi"
+      ],
+      "corretta": 1,
+      "perche": "L'etto è l'unità tipica italiana da 100 grammi."
+    },
+    {
+      "q": "Cosa fai appena scopri un guasto in casa?",
+      "opzioni": [
+        "Aspetto che passi",
+        "Lo segnalo subito al proprietario con parole chiare",
+        "Riparo l'impianto elettrico da solo"
+      ],
+      "corretta": 1,
+      "perche": "Segnalare subito evita danni maggiori e chiarisce le responsabilità."
+    },
+    {
+      "q": "Dal medico, qual è l'ordine utile delle informazioni?",
+      "opzioni": [
+        "Nome del vicino, sintomo, ricetta",
+        "Sintomo, da quando, allergie e farmaci",
+        "Solo il sintomo, urlando"
+      ],
+      "corretta": 1,
+      "perche": "Sintomo, durata, allergie e farmaci aiutano il medico a decidere bene."
+    },
+    {
+      "q": "Il numero unico di emergenza in Italia è…",
+      "opzioni": [
+        "118",
+        "112",
+        "115"
+      ],
+      "corretta": 1,
+      "perche": "Il 112 è il numero unico europeo, attivo anche in Italia."
+    },
+    {
+      "q": "In un annuncio, «cercasi» significa…",
+      "opzioni": [
+        "si vende",
+        "si cerca personale",
+        "si affitta"
+      ],
+      "corretta": 1,
+      "perche": "Cercasi introduce le offerte di lavoro."
+    },
+    {
+      "q": "Chi ti chiede soldi per farti assumere…",
+      "opzioni": [
+        "è normale",
+        "è un segnale di truffa da evitare",
+        "va pagato subito"
+      ],
+      "corretta": 1,
+      "perche": "Il lavoro non si compra: chi chiede soldi promettendo assunzioni truffa."
+    },
+    {
+      "q": "Prima di lasciare uno sportello, la domanda chiave è…",
+      "opzioni": [
+        "«Manca qualcosa?»",
+        "«È gratis?»",
+        "«Posso andare?»"
+      ],
+      "corretta": 0,
+      "perche": "Verificare cosa manca evita di tornare una seconda volta."
+    },
+    {
+      "q": "Perché il biglietto dell'autobus spesso va convalidato?",
+      "opzioni": [
+        "Per farlo costare di più",
+        "Perché senza convalida è come non averlo e scatta la multa",
+        "Solo per i turisti"
+      ],
+      "corretta": 1,
+      "perche": "La convalida attiva il biglietto: senza, si rischia la sanzione."
+    }
+  ]
+},
+{
+  "id": "conversazione-inglese",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Conversazione inglese serale",
+  "livello": "Intermedio",
+  "descrizione": "Un corso serale per sbloccare l'inglese parlato: chiacchiere leggere, raccontare la propria giornata, esprimere opinioni, telefonare e cavarsela in viaggio. Per chi l'inglese lo ha studiato a scuola ma si blocca quando deve parlare: qui si allena la conversazione vera, con strategie per non restare mai senza parole.",
+  "lezioni": [
+    { "video": "video-lezioni/conversazione-inglese/lezione-1.mp4", "pdf": "pdf-lezioni/conversazione-inglese/lezione-1.pdf",
+      "t": "Small talk: rompere il ghiaccio senza stress",
+      "testo": "<p>La conversazione inglese comincia quasi sempre con lo small talk: due minuti di chiacchiere leggere su meteo, weekend e lavoro prima di entrare in argomento. Non è tempo perso: è il modo anglosassone di creare fiducia. Le domande sono prevedibili — «How's it going?», «What do you do?» — e le risposte sicure sono brevi, positive e chiuse da una contro-domanda che rimanda la palla.</p><p>Per procedere, segui questi passi:</p><ol><li>Rispondi alle formule con formule: «How are you?» → «Fine, thanks. And you?»; «How's it going?» → «Pretty good, thanks».</li><li>Meteo, il rompighiaccio universale: «Lovely day, isn't it?», «It's so hot today!» — basta una frase e un sorriso.</li><li>Weekend, l'altro classico: «Did you have a good weekend?» e «Any plans for the weekend?» con risposte di una riga.</li><li>Lavoro in leggerezza: «What do you do?» → «I work in a shop / I'm a driver» senza elenchi di mansioni.</li><li>Rimanda sempre una domanda: chi risponde e basta sembra chiuso; chi chiede a sua volta tiene viva la conversazione.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In ascensore un collega straniero dice «Morning! How's it going?». Rispondi «Good, thanks. Busy day?». Lui ride: «Very busy!». Sono passati dieci secondi e avete già parlato: lo small talk è fatto di scambi così, non di discorsi, e chi lo capisce smette di temerlo.</p></div><p><strong>Errori da evitare:</strong> prendere «How are you?» come una domanda medica e raccontare i propri problemi, rispondere solo «yes» o «no» senza rilanciare, tradurre dall'italiano frasi lunghe che arrivano quando il momento è già passato.</p><p>Un consiglio in più: Prepara cinque risposte pronte alle cinque domande più comuni e usale senza vergogna: anche i madrelingua rispondono con frasi fatte, è la natura dello small talk.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Small talk: frasi brevi, tono positivo, sempre una contro-domanda.</li><li>Meteo e weekend sono i due rompighiaccio universali.</li><li>«How are you?» è un saluto, non una domanda vera.</li></ul></div>"
+    },
+    { "video": "video-lezioni/conversazione-inglese/lezione-2.mp4", "pdf": "pdf-lezioni/conversazione-inglese/lezione-2.pdf",
+      "t": "Raccontare la giornata: present simple e past simple",
+      "testo": "<p>Raccontare cosa fai di solito e cosa hai fatto ieri copre metà delle conversazioni reali. Per le abitudini serve il present simple con gli avverbi di frequenza (usually, always, never), per i fatti conclusi il past simple. Il segreto è la struttura fissa: quando, dove, cosa, con chi. Chi racconta in quest'ordine viene capito anche con qualche errore di grammatica.</p><p>Per procedere, segui questi passi:</p><ol><li>Abitudini: «I usually get up at six and have breakfast at home» — terza persona singola con la -s: «She works in Palermo».</li><li>Frequenza: always, usually, often, sometimes, never vanno prima del verbo (ma dopo be: «I am always tired»).</li><li>Ieri e scorso: «Yesterday I went to the beach», «Last week we visited my parents» — i verbi irregolari più usati sono pochi: go-went, see-saw, have-had, buy-bought.</li><li>Collega le frasi: first, then, after that, finally danno al racconto un filo che aiuta chi ascolta.</li><li>Dettagli che vivacizzano: «It was great / a bit boring / really funny» — una valutazione breve chiude bene ogni episodio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>«What did you do yesterday?» — «I worked in the morning, then I cooked lunch for my family, and in the afternoon we went for a walk by the sea. It was lovely.» Quattro frasi, tre tempi giusti, racconto completo. La conversazione serale è fatta di mini-racconti così, non di temi.</p></div><p><strong>Errori da evitare:</strong> dimenticare la -s alla terza persona (he work), usare il present per fatti finiti ieri, bloccarsi su un verbo irregolare invece di aggirarlo con un verbo che si conosce.</p><p>Un consiglio in più: Ogni sera, racconta a voce alta la tua giornata in tre frasi inglesi mentre lavi i piatti: è l'esercizio serale che dà il nome a questo corso, e funziona.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Abitudini = present simple; fatti finiti = past simple.</li><li>Ordine del racconto: quando, dove, cosa, con chi.</li><li>First, then, finally: tre parole che tengono insieme tutto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/conversazione-inglese/lezione-3.mp4", "pdf": "pdf-lezioni/conversazione-inglese/lezione-3.pdf",
+      "t": "Dare opinioni e dissentire con gentilezza",
+      "testo": "<p>Conversare significa anche dire la propria: consigliare un ristorante, commentare un film, discutere di lavoro. In inglese il dissenso diretto suona duro, quindi si ammorbidisce: «I see your point, but…», «I'm not sure about that». Conoscere le formule dell'accordo, del dubbio e del disaccordo gentile trasforma una discussione rischiosa in uno scambio piacevole.</p><p>Per procedere, segui questi passi:</p><ol><li>Accordo pieno e parziale: «I totally agree», «That's true», «You're right, and also…».</li><li>Opinione personale: «I think that…», «In my opinion…», «For me, the best part is…» introducono senza imporre.</li><li>Dubbio elegante: «I'm not really sure», «Maybe, but…», «It depends» — la risposta che in inglese risolve moltissime domande.</li><li>Disaccordo gentile: «I see what you mean, but I prefer…», «Actually, I had a different experience» — mai un secco «You are wrong».</li><li>Consigliare: «You should try…», «If I were you, I'd…», «It's worth visiting» per raccomandare luoghi ed esperienze.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un amico propone un ristorante costoso. Invece di «No, it's bad», dici: «I see your point, the food is good, but for me it's a bit expensive. What about that small place near the harbour?». Hai dissentito, motivato e proposto: conversazione salvata e amicizia intatta.</p></div><p><strong>Errori da evitare:</strong> tradurre «non sono d'accordo» con un brusco «I don't agree» senza ammorbidire, dire «according to me» (si dice in my opinion), usare must per consigliare a un amico: suona come un ordine.</p><p>Un consiglio in più: Quando dissenti, usa lo schema in tre tempi: riconoscimento («I see your point»), ma («but»), proposta («what about…?»). È una formula che funziona in ogni lingua, in inglese è quasi obbligatoria.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Opinioni con I think e In my opinion, mai according to me.</li><li>Il dissenso si ammorbidisce: riconoscimento, but, proposta.</li><li>It depends e I'm not sure sono risposte complete, non fughe.</li></ul></div>"
+    },
+    { "video": "video-lezioni/conversazione-inglese/lezione-4.mp4", "pdf": "pdf-lezioni/conversazione-inglese/lezione-4.pdf",
+      "t": "Telefonate e videochiamate in inglese",
+      "testo": "<p>Al telefono manca il corpo: niente gesti, niente labiale, audio spesso imperfetto. È il livello più difficile della conversazione e richiede frasi di servizio speciali: presentarsi, chiedere di ripetere, fare lo spelling, lasciare messaggi. La buona notizia è che le telefonate di lavoro seguono copioni rigidi, e chi li conosce sembra fluente anche con un inglese medio.</p><p>Per procedere, segui questi passi:</p><ol><li>Apertura: «Hello, this is Marco speaking» oppure «Good morning, Bisesi speaking» — mai rispondere solo «Yes?».</li><li>Chiedere di qualcuno: «Could I speak to Mr. Brown, please?», «Is Anna there?» in tono informale.</li><li>Non capire è normale: «Sorry, could you repeat that, please?», «Could you speak more slowly?», «The line is bad» per i problemi audio.</li><li>Spelling: le lettere si dettano con l'alfabeto internazionale (A as in Alpha, B as in Bravo) o con parole semplici: «B as in Berlin».</li><li>Chiusura e messaggi: «I'll call you back tomorrow», «Could you ask him to call me?», «Thanks for calling. Bye!».</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Devi prenotare per telefono e l'addetto chiede il cognome. Fai lo spelling: «B as in Berlin, I, S as in Spain, E, S, I». Dall'altra parte ripetono giusto. Lo spelling è il momento in cui più italiani si bloccano; allenarlo una volta lo rende un automatismo per sempre.</p></div><p><strong>Errori da evitare:</strong> dire «repeat please» senza could you (suona come un ordine), dettare email e nomi senza spelling sperando che capiscano, chiudere riattaccando dopo «ok» senza i saluti di chiusura.</p><p>Un consiglio in più: Scrivi su un foglio vicino al telefono le tue sei frasi di servizio e il tuo spelling personale (nome, cognome, email): al telefono non c'è tempo di tradurre, solo di leggere.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Al telefono ci si presenta con nome: this is … speaking.</li><li>Could you repeat / speak slowly: le richieste gentili che salvano la chiamata.</li><li>Spelling pronto su un foglio: nomi ed email si dettano, non si sperano.</li></ul></div>"
+    },
+    { "video": "video-lezioni/conversazione-inglese/lezione-5.mp4", "pdf": "pdf-lezioni/conversazione-inglese/lezione-5.pdf",
+      "t": "In viaggio: risolvere imprevisti parlando",
+      "testo": "<p>In viaggio l'inglese serve quando qualcosa va storto: un ritardo, una prenotazione sbagliata, un bagaglio perso, un malessere. Sono conversazioni sotto stress, dove contano calma e frasi corte: problema, dettaglio, richiesta. Il personale di hotel, aeroporti e stazioni ascolta problemi tutto il giorno: chi li espone in modo chiaro e gentile ottiene aiuto più in fretta.</p><p>Per procedere, segui questi passi:</p><ol><li>Struttura salvavita: «Excuse me, I have a problem. My flight is delayed / my booking is wrong / I lost my bag».</li><li>Hotel: «There is no hot water in my room», «The key doesn't work», «Could I have another towel, please?».</li><li>Salute leggera: «I feel sick», «I have a headache», «Is there a pharmacy near here?»; per il serio si chiama aiuto, non si chiacchiera.</li><li>Trasporti: «Which platform for the train to…?», «Is this seat free?», «I think this is my seat» con il biglietto in mano.</li><li>Reclami calmi: «I'm sorry, but I booked a double room and this is a single» — fatto, confronto, niente accuse: «Could you check, please?».</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Arrivi in hotel e la camera è diversa dalla prenotazione. Alla reception: «Excuse me, I booked a room with a sea view, but this one faces the street. Could you check my booking, please?». Frase calma, prova alla mano, richiesta chiara: dieci minuti dopo hai la camera giusta e un sorriso.</p></div><p><strong>Errori da evitare:</strong> alzare la voce pensando che il volume aiuti la comprensione, mescolare italiano e inglese nella stessa frase sotto stress, non portare mai le prove (email di prenotazione, biglietto) quando si contesta qualcosa.</p><p>Un consiglio in più: Prima di partire, prepara la «pagina degli imprevisti»: dieci frasi per hotel, trasporti e salute con i tuoi dati veri. In viaggio si legge, non si inventa.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Imprevisto = problema + dettaglio + richiesta, con calma.</li><li>Le prove (prenotazione, biglietto) parlano insieme a te.</li><li>Le frasi di emergenza si preparano prima di partire.</li></ul></div>"
+    },
+    { "video": "video-lezioni/conversazione-inglese/lezione-6.mp4", "pdf": "pdf-lezioni/conversazione-inglese/lezione-6.pdf",
+      "t": "Tenere viva la conversazione: domande e ascolto attivo",
+      "testo": "<p>La conversazione non è un monologo a turni: vive di domande di approfondimento e segnali di ascolto. In inglese i segnali sono brevi — «Really?», «And then?», «That sounds great!» — ma fanno capire che segui e invogliano l'altro a raccontare. Chi fa buone domande sembra più fluente di chi parla tanto, perché le domande sono corte e il racconto dell'altro riempie lo spazio.</p><p>Per procedere, segui questi passi:</p><ol><li>Domande aperte con le 5W: What happened?, Where did you go?, How was it?, Why?, Who was there? — non si risponde con un sì.</li><li>Follow-up naturali: «And what happened next?», «How did you feel?», «What did you do?» mantengono il filo senza cambiare argomento.</li><li>Segnali di ascolto: «Really?», «Wow!», «No way!», «I see», «That makes sense» — brevi, frequenti, sinceri.</li><li>Rilanciare con esperienza propria breve: «The same happened to me last year…» e poi restituire la parola: «And you?».</li><li>Chiudere bene: «It was great talking to you», «Let's keep in touch», «See you soon» — le conversazioni si lasciano con una porta aperta.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una conoscente racconta: «I moved to London last year». Invece di «Ok», chiedi: «Really? How was it at the beginning?». Lei racconta cinque minuti, tu ascolti con «Wow» e «And then?», e alla fine hai fatto una vera conversazione parlando in tutto venti parole. Questo è il trucco dei buoni conversatori in ogni lingua.</p></div><p><strong>Errori da evitare:</strong> fare domande a raffica tipo interrogatorio senza mai reagire, interrompere per raccontare la propria storia più grande, annuire in silenzio per minuti: senza segnali di ascolto l'altro pensa di annoiare.</p><p>Un consiglio in più: Il rapporto d'oro è 70/30: settanta per cento ascolto e domande, trenta parlato. Se torni a casa avendo «parlato poco», spesso hai conversato meglio di tutti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Domande aperte con le 5W: la conversazione si alimenta da sola.</li><li>Really?, And then?, That sounds great: i segnali che tengono vivo il dialogo.</li><li>Ascoltare il 70% e parlare il 30% è la proporzione dei bravi conversatori.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "«How are you?» in ascensore richiede…",
+      "opzioni": [
+        "il racconto dei tuoi problemi",
+        "una risposta breve e positiva con contro-domanda",
+        "il silenzio"
+      ],
+      "corretta": 1,
+      "perche": "È una formula di saluto: breve, positiva, con «And you?» di ritorno."
+    },
+    {
+      "q": "Quale frase rilancia meglio la conversazione?",
+      "opzioni": [
+        "Yes.",
+        "Really? And what happened next?",
+        "Ok bye."
+      ],
+      "corretta": 1,
+      "perche": "Reazione più domanda aperta: il mix che tiene vivo il dialogo."
+    },
+    {
+      "q": "«She ___ in a bank.»",
+      "opzioni": [
+        "work",
+        "works",
+        "working"
+      ],
+      "corretta": 1,
+      "perche": "Terza persona singolare del present simple: verbo con la -s."
+    },
+    {
+      "q": "Ieri sera: «Yesterday we ___ a great film.»",
+      "opzioni": [
+        "see",
+        "saw",
+        "seen"
+      ],
+      "corretta": 1,
+      "perche": "Past simple di see è saw, per fatti conclusi."
+    },
+    {
+      "q": "Come esprimi un'opinione personale?",
+      "opzioni": [
+        "According to me…",
+        "In my opinion…",
+        "For my head…"
+      ],
+      "corretta": 1,
+      "perche": "La formula corretta è In my opinion oppure I think."
+    },
+    {
+      "q": "Il dissenso più gentile è…",
+      "opzioni": [
+        "You are wrong.",
+        "I see your point, but I prefer something cheaper.",
+        "No."
+      ],
+      "corretta": 1,
+      "perche": "Riconoscimento, but, alternativa: il dissenso inglese si ammorbidisce."
+    },
+    {
+      "q": "Al telefono ti presenti con…",
+      "opzioni": [
+        "Yes?",
+        "Hello, this is Marco speaking.",
+        "Pronto chi è?"
+      ],
+      "corretta": 1,
+      "perche": "This is … speaking è la presentazione telefonica standard."
+    },
+    {
+      "q": "Non hai capito al telefono. Dici…",
+      "opzioni": [
+        "Repeat!",
+        "Could you repeat that, please?",
+        "Speak English better"
+      ],
+      "corretta": 1,
+      "perche": "Could you repeat that, please? è gentile ed efficace."
+    },
+    {
+      "q": "In hotel la camera è sbagliata. L'approccio giusto?",
+      "opzioni": [
+        "Urlare alla reception",
+        "Esporre fatto e richiesta con calma: Could you check, please?",
+        "Dormirci e lamentarsi online"
+      ],
+      "corretta": 1,
+      "perche": "Problema, dettaglio, richiesta cortese: gli imprevisti si risolvono così."
+    },
+    {
+      "q": "Qual è la proporzione d'oro della conversazione?",
+      "opzioni": [
+        "90% parlare, 10% ascoltare",
+        "70% ascolto e domande, 30% parlato",
+        "50% monologhi a testa"
+      ],
+      "corretta": 1,
+      "perche": "Domande e ascolto attivo fanno sembrare fluenti e tengono vivo lo scambio."
+    }
+  ]
+},
+{
+  "id": "inglese-curriculum-colloqui",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Inglese per curriculum e colloqui",
+  "livello": "Intermedio",
+  "descrizione": "L'inglese che serve per lavorare: scrivere un CV chiaro in inglese, una breve email di candidatura e affrontare un colloquio con risposte preparate e credibili. Per chi cerca lavoro in hotel, turismo, logistica, assistenza clienti o aziende internazionali in Sicilia e da remoto, senza inventare livelli che non ha.",
+  "lezioni": [
+    { "video": "video-lezioni/inglese-curriculum-colloqui/lezione-1.mp4", "pdf": "pdf-lezioni/inglese-curriculum-colloqui/lezione-1.pdf",
+      "t": "Il CV in inglese: struttura e sezioni",
+      "testo": "<p>Un CV inglese è più breve e diretto di quello italiano: una o due pagine, sezioni con titoli standard (Personal Profile, Work Experience, Education, Skills, Languages) ed elenchi puntati che iniziano con verbi. Foto, data di nascita e indirizzo completo spesso non si mettono, soprattutto per aziende britanniche e internazionali. Ogni riga deve rispondere a una domanda: cosa sai fare e dove lo hai dimostrato.</p><p>Per procedere, segui questi passi:</p><ol><li>Intestazione sobria: nome, ruolo desiderato (Job title), città, email professionale e telefono; niente dati sensibili inutili.</li><li>Personal Profile: 3-4 righe che riassumono esperienza, punti forti e obiettivo (la lezione 2 lo costruisce).</li><li>Work Experience in ordine inverso: ruolo, azienda, città, date (Jan 2022 – Present), 3-4 punti per lavoro con risultati concreti.</li><li>Education e Skills: titoli di studio con equivalente comprensibile, competenze tecniche elencate per nome (Excel, gestionale, lingue con livello).</li><li>Languages oneste: «Italian: native; English: intermediate (B1), spoken and written» — i livelli si verificano al colloquio, sempre.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un CV italiano di quattro pagine con tutta la storia scolastica diventa, in inglese, una pagina e mezza: profilo, due esperienze con risultati («served 80 customers a day»), competenze e lingue. Il selezionatore lo legge in trenta secondi e trova subito ciò che cerca: è questo il lavoro del CV, non raccontare tutta la vita.</p></div><p><strong>Errori da evitare:</strong> tradurre parola per parola il CV italiano inclusi voto e dettagli che all'estero non servono, scrivere «excellent English» con un livello scolastico, lasciare date senza mesi e ruoli senza azienda.</p><p>Un consiglio in più: Costruisci il CV inglese come documento autonomo, non come traduzione: parti dalle sezioni standard e riempile con i fatti più forti della tua esperienza.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>CV inglese: breve, sezioni standard, punti elenco con verbi.</li><li>Esperienze in ordine cronologico inverso, con risultati misurabili.</li><li>Livelli linguistici onesti: si verificano sempre al colloquio.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-curriculum-colloqui/lezione-2.mp4", "pdf": "pdf-lezioni/inglese-curriculum-colloqui/lezione-2.pdf",
+      "t": "Verbi d'azione e risultati: scrivere le esperienze",
+      "testo": "<p>In inglese le esperienze si scrivono con verbi d'azione al passato: managed, organised, helped, sold, trained, solved. Ogni punto elenco segue la formula azione + cosa + risultato: «Trained 3 new colleagues» dice più di «responsabile della formazione». I numeri rendono credibili le frasi: persone servite, pezzi gestiti, percentuali, tempi. Chi non ha numeri può usare frequenze e contesti: daily, weekly, team of five.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli il verbo dal lavoro vero: vendite (sold, advised customers), uffici (prepared documents, answered emails), magazzino (loaded, checked stock), cura (assisted, supported).</li><li>Aggiungi l'oggetto concreto: cosa, per chi, con quali strumenti («using Excel and the company software»).</li><li>Chiudi col risultato: numeri quando li hai («reduced waiting time»), altrimenti esito visibile («no errors in monthly reports»).</li><li>Una riga per fatto, massimo quattro per ruolo: il CV è un indice, il colloquio è il racconto.</li><li>Coerenza dei tempi: passato per i lavori finiti (managed), infinito/presente solo nel profilo e nelle competenze attuali.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>«Lavoravo in reception» diventa: «Welcomed guests at a 40-room hotel reception; managed bookings and check-ins; answered phone and email enquiries in Italian and English». Tre verbi, tre fatti verificabili, un livello di inglese dimostrato già sulla carta. La differenza tra i due CV è la differenza tra essere chiamati o scartati.</p></div><p><strong>Errori da evitare:</strong> elenchi di aggettivi senza fatti («dinamico, motivato, solare»), verbi tutti uguali (did, did, did), risultati inventati o gonfiati che al colloquio non si sanno raccontare.</p><p>Un consiglio in più: Per ogni esperienza, prima scrivi in italiano tre cose che hai davvero fatto e un numero vero; poi traduci solo quelle. I fatti prima, l'inglese dopo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Formula del punto elenco: verbo d'azione + fatto + risultato.</li><li>I numeri veri rendono il CV credibile e memorabile.</li><li>Massimo quattro punti per ruolo: il resto si racconta a voce.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-curriculum-colloqui/lezione-3.mp4", "pdf": "pdf-lezioni/inglese-curriculum-colloqui/lezione-3.pdf",
+      "t": "Email e lettera di candidatura in inglese",
+      "testo": "<p>La candidatura via email in inglese segue forme precise: oggetto chiaro con ruolo e nome, apertura formale «Dear Mr/Ms…» o «Dear Hiring Manager» se non si conosce il nome, tre paragrafi brevi (perché scrivo, cosa offro, chiusura con disponibilità) e firma completa. L'email è il primo campione del tuo inglese scritto: breve, corretta e senza errori di battitura vale più di un CV brillante allegato a un messaggio sciatto.</p><p>Per procedere, segui questi passi:</p><ol><li>Oggetto: «Application for Receptionist position – Mario Rossi» — ruolo e nome, nient'altro.</li><li>Apertura: «Dear Ms. Bianchi,» con il cognome se lo conosci; «Dear Hiring Manager,» se non lo conosci; mai «Dear Sir/Madam» se puoi evitarlo.</li><li>Paragrafo 1: «I am writing to apply for the position of… advertised on…» — motivo e fonte dell'annuncio in una frase.</li><li>Paragrafo 2: due-tre righe con esperienza e competenze aderenti all'annuncio, rimandando al CV allegato («Please find my CV attached»).</li><li>Chiusura: «I would welcome the opportunity to discuss…» e «Thank you for your time and consideration. Kind regards,» più nome, telefono e città.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Oggetto: «Application for Customer Assistant – Laura Verdi». Corpo di otto righe: candidatura per l'annuncio visto, tre anni di assistenza clienti, inglese B2 e italiano madrelingua, disponibilità immediata, ringraziamento. L'azienda la legge in venti secondi e apre l'allegato: obiettivo raggiunto, senza una parola di troppo.</p></div><p><strong>Errori da evitare:</strong> allegare il CV senza scrivere nulla nel corpo email, usare «Dear Sir» a un'azienda moderna o tradurre «in attesa di riscontro» con formule italiane incomprensibili, indirizzi email poco professionali con soprannomi.</p><p>Un consiglio in più: Prepara un modello personale di email con i tuoi dati e due righe variabili (ruolo e azienda): personalizzare un modello è veloce, riscrivere da zero ogni volta produce errori.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Oggetto con ruolo e nome: il selezionatore archivia a colpo d'occhio.</li><li>Tre paragrafi brevi: motivo, valore, chiusura con disponibilità.</li><li>L'email è il primo test del tuo inglese scritto: rileggila tre volte.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-curriculum-colloqui/lezione-4.mp4", "pdf": "pdf-lezioni/inglese-curriculum-colloqui/lezione-4.pdf",
+      "t": "Il colloquio: presentarsi in sessanta secondi",
+      "testo": "<p>La prima domanda è quasi sempre «Tell me about yourself» e la risposta decide il tono di tutto il colloquio. Sessanta secondi ben costruiti seguono lo schema presente-passato-futuro: cosa fai ora, esperienza rilevante che hai, perché vuoi questo lavoro. Prepararla a memoria nella struttura (non parola per parola) permette di iniziare calmi, e la calma iniziale rende più facili anche le domande dopo.</p><p>Per procedere, segui questi passi:</p><ol><li>Presente (15 secondi): ruolo attuale o situazione: «I currently work as a shop assistant in Termini Imerese».</li><li>Passato rilevante (30 secondi): esperienza collegata al ruolo, con un risultato: «Before that, I worked for three years in a hotel, where I…».</li><li>Futuro e motivo (15 secondi): «Now I am looking for… because…» legato all'azienda, non solo a te.</li><li>Allenamento: dilla ad alta voce cronometrando; se supera i 90 secondi, taglia dettagli: il colloquio approfondirà.</li><li>Se sei senza lavoro: «I have recently completed… / I am currently looking for my next role in…» — frasi dignitose e vere, senza giustificazioni lunghe.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>«I currently work in a small hotel reception. I have four years of experience with guests, bookings and payments, and I speak English with international guests every day. Now I would like to join a bigger team and grow in hospitality.» Cinquanta secondi, tre informazioni, zero improvvisazione: il selezionatore passa alle domande vere con un'ottima impressione.</p></div><p><strong>Errori da evitare:</strong> raccontare la vita dall'infanzia, parlare di stipendio e orari nella presentazione, dire «my English is perfect» e poi bloccarsi alla seconda domanda: la presentazione deve promettere solo ciò che mantieni.</p><p>Un consiglio in più: Registra la tua presentazione sul telefono e riascoltala: se suona naturale a te, suonerà naturale anche a loro. Aggiornala a ogni candidatura importante.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Tell me about yourself = presente, passato rilevante, motivo futuro.</li><li>Sessanta-novanta secondi: oltre, l'attenzione cade.</li><li>La presentazione promette solo ciò che il colloquio può confermare.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-curriculum-colloqui/lezione-5.mp4", "pdf": "pdf-lezioni/inglese-curriculum-colloqui/lezione-5.pdf",
+      "t": "Le domande frequenti e le risposte che convincono",
+      "testo": "<p>I colloqui in inglese girano intorno a dieci domande prevedibili: punti di forza, un punto debole vero ma gestito, una difficoltà risolta, lavoro di squadra, perché proprio quell'azienda. Le risposte convincenti usano esempi brevi con la struttura STAR semplificata: situazione, cosa ho fatto, risultato. Il punto debole va scelto reale ma non centrale per il ruolo, e sempre chiuso da cosa stai facendo per migliorarlo.</p><p>Per procedere, segui questi passi:</p><ol><li>Strengths con prova: «I am reliable: in two years I never missed a shift» — qualità più fatto, mai aggettivo solo.</li><li>Weakness gestito: «I used to be slow with Excel, so I took a course and now I prepare our weekly reports» — problema, azione, progresso.</li><li>Esempio STAR breve: «Once a guest's booking was lost (situation). I found him a room nearby at the same price (action). He left a positive review (result)».</li><li>Why us: una frase sull'azienda vera (settore, sede, reputazione) e una su di te: «I want to work in hospitality, and your hotel is known for…».</li><li>Domande trappola gentili: «Where do you see yourself in five years?» → crescita nel ruolo e nel settore, non «in your chair» né fughe programmate.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Alla domanda sul punto debole, un candidato risponde: «My English pronunciation is not perfect yet. I am taking an evening course and I practise with guests every day». È onesto, mostra impegno e — detto in un inglese chiaro — smentisce in parte il difetto stesso. I selezionatori premiano questa combinazione più di qualsiasi perfezione dichiarata.</p></div><p><strong>Errori da evitare:</strong> punto debole finto («sono troppo perfezionista») che nessun selezionatore crede più, criticare ex datori e colleghi, risposte di una parola alle domande aperte.</p><p>Un consiglio in più: Scrivi le tue cinque risposte con esempi veri e leggile ad alta voce ogni settimana: al colloquio non dovrai inventare, solo ricordare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni qualità va provata con un fatto: aggettivo + esempio.</li><li>Punto debole: vero, non centrale, con l'azione di miglioramento.</li><li>STAR in tre frasi: situazione, azione, risultato.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-curriculum-colloqui/lezione-6.mp4", "pdf": "pdf-lezioni/inglese-curriculum-colloqui/lezione-6.pdf",
+      "t": "Domande tue, condizioni e chiusura del colloquio",
+      "testo": "<p>Alla fine il selezionatore chiede «Do you have any questions?» e rispondere «No» è l'errore più comune: le domande mostrano interesse e raccolgono informazioni vere su turni, squadra e prossimi passi. Sulle condizioni si chiede con tatto: prima il ruolo e la crescita, poi — se il tema non emerge — inquadramento e tempi di risposta. La chiusura e l'email di ringraziamento del giorno dopo lasciano l'ultima impressione, spesso decisiva a parità di candidati.</p><p>Per procedere, segui questi passi:</p><ol><li>Domande sul ruolo: «What would a typical day look like?», «Who would I work with?», «Is training provided?».</li><li>Domande sul percorso: «What are the next steps in the selection process?», «When will I hear from you?» — legittime e attese.</li><li>Condizioni con tatto: «Could you tell me about the contract type and the working hours?» dopo aver parlato del ruolo, mai come prima domanda.</li><li>Stipendio se richiesto: dai una fascia motivata («Based on my experience, I was thinking of a range around…») dopo aver capito mansioni e contratto.</li><li>Chiusura e seguito: «Thank you for your time. I really enjoyed learning more about the role» e, entro 24 ore, email breve: «Thank you for the interview yesterday. I am very interested in the position and I look forward to hearing from you. Kind regards».</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Due candidati simili, un solo posto in reception. La seconda manda la mattina dopo un'email di tre righe: ringrazia, cita una cosa detta al colloquio («I especially liked how you organise the front desk team») e conferma l'interesse. Quando il responsabile decide, quel nome è il più fresco nella memoria — e prende il posto.</p></div><p><strong>Errori da evitare:</strong> fare come prima domanda «Quanto si guadagna e quante ferie ci sono?», rispondere «No questions» per timidezza, sparire dopo il colloquio senza alcun seguito sperando che basti la simpatia.</p><p>Un consiglio in più: Prepara sempre tre domande tue prima di entrare: è la parte del colloquio che controlli al cento per cento, e dimostra preparazione meglio di qualsiasi frase imparata.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>«No questions» è una risposta che costa punti: prepara tre domande.</li><li>Condizioni dopo il ruolo, con tatto e frasi pronte.</li><li>Email di ringraziamento entro 24 ore: breve, specifica, decisiva.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "In un CV inglese, l'esperienza più recente va…",
+      "opzioni": [
+        "alla fine",
+        "per prima, in ordine cronologico inverso",
+        "omessa"
+      ],
+      "corretta": 1,
+      "perche": "Si parte dall'esperienza più recente e si va indietro."
+    },
+    {
+      "q": "La formula migliore per un punto elenco è…",
+      "opzioni": [
+        "aggettivi senza fatti",
+        "verbo d'azione + fatto + risultato",
+        "frasi lunghissime"
+      ],
+      "corretta": 1,
+      "perche": "Verbi come managed, sold, trained con risultati concreti convincono."
+    },
+    {
+      "q": "Dichiarare «excellent English» senza averlo…",
+      "opzioni": [
+        "è normale e consigliato",
+        "è un rischio: il colloquio lo verifica subito",
+        "non ha conseguenze"
+      ],
+      "corretta": 1,
+      "perche": "I livelli si dichiarano onesti: vengono sempre verificati."
+    },
+    {
+      "q": "L'oggetto dell'email di candidatura deve contenere…",
+      "opzioni": [
+        "solo «CV»",
+        "ruolo e nome del candidato",
+        "una frase lunga di presentazione"
+      ],
+      "corretta": 1,
+      "perche": "Application for [ruolo] – [Nome] è lo standard chiaro."
+    },
+    {
+      "q": "Se non conosci il nome del destinatario, apri con…",
+      "opzioni": [
+        "Dear Sir/Madam sempre",
+        "Dear Hiring Manager,",
+        "Hey there,"
+      ],
+      "corretta": 1,
+      "perche": "Dear Hiring Manager è l'apertura corretta senza un nome."
+    },
+    {
+      "q": "«Tell me about yourself» si risponde in…",
+      "opzioni": [
+        "dieci minuti dalla nascita",
+        "60-90 secondi: presente, passato rilevante, motivo",
+        "due parole"
+      ],
+      "corretta": 1,
+      "perche": "Struttura presente-passato-futuro in circa un minuto."
+    },
+    {
+      "q": "Un buon punto di forza è detto come…",
+      "opzioni": [
+        "«Sono bravissimo»",
+        "qualità più fatto che la prova",
+        "elenco di dieci aggettivi"
+      ],
+      "corretta": 1,
+      "perche": "«I am reliable: in two years I never missed a shift» convince perché prova."
+    },
+    {
+      "q": "Il punto debole migliore da dichiarare?",
+      "opzioni": [
+        "«Sono troppo perfezionista»",
+        "Un punto vero, non centrale, con l'azione per migliorarlo",
+        "«Non ho punti deboli»"
+      ],
+      "corretta": 1,
+      "perche": "Debolezza reale e gestita mostra onestà e impegno."
+    },
+    {
+      "q": "Alla domanda «Do you have any questions?» rispondi…",
+      "opzioni": [
+        "«No, grazie»",
+        "con domande preparate su ruolo, squadra e prossimi passi",
+        "«Quanto si guadagna?» come unica domanda"
+      ],
+      "corretta": 1,
+      "perche": "Le domande preparate mostrano interesse e raccolgono informazioni utili."
+    },
+    {
+      "q": "Dopo il colloquio, entro 24 ore è utile…",
+      "opzioni": [
+        "non farsi più sentire",
+        "inviare una breve email di ringraziamento specifica",
+        "chiamare ogni giorno"
+      ],
+      "corretta": 1,
+      "perche": "La thank-you email breve e specifica lascia l'ultima impressione positiva."
+    }
+  ]
 }
 ];
 
@@ -3310,220 +4680,914 @@ window.ACC_CORSI = [
 // Formato compatto: [id, titolo, livello] per area.
 window.ACC_ARRIVI = {
   "informatica-pc": [
-    ["word-senza-segreti", "Word senza segreti: lettere e documenti in ordine", "Base"],
-    ["excel-vita-quotidiana", "Excel per la vita di tutti i giorni", "Base"],
-    ["fogli-calcolo-negozio", "Fogli di calcolo per il negozio: listini e conti", "Intermedio"],
-    ["presentazioni-semplici", "Presentazioni semplici che si capiscono", "Base"],
-    ["pc-zero-assoluto", "Il PC per chi parte da zero assoluto", "Base"],
-    ["stampante-scanner-facili", "Stampante e scanner senza impazzire", "Base"],
-    ["tablet-facile", "Tablet facile per leggere e navigare", "Base"],
-    ["computer-terza-eta", "Computer per la terza età: passo dopo passo", "Base"],
-    ["organizzare-casa-digitale", "Organizzare ricette, foto e documenti di casa", "Base"]
+    [
+      "word-senza-segreti",
+      "Word senza segreti: lettere e documenti in ordine",
+      "Base"
+    ],
+    [
+      "excel-vita-quotidiana",
+      "Excel per la vita di tutti i giorni",
+      "Base"
+    ],
+    [
+      "fogli-calcolo-negozio",
+      "Fogli di calcolo per il negozio: listini e conti",
+      "Intermedio"
+    ],
+    [
+      "presentazioni-semplici",
+      "Presentazioni semplici che si capiscono",
+      "Base"
+    ],
+    [
+      "pc-zero-assoluto",
+      "Il PC per chi parte da zero assoluto",
+      "Base"
+    ],
+    [
+      "stampante-scanner-facili",
+      "Stampante e scanner senza impazzire",
+      "Base"
+    ],
+    [
+      "tablet-facile",
+      "Tablet facile per leggere e navigare",
+      "Base"
+    ],
+    [
+      "computer-terza-eta",
+      "Computer per la terza età: passo dopo passo",
+      "Base"
+    ],
+    [
+      "organizzare-casa-digitale",
+      "Organizzare ricette, foto e documenti di casa",
+      "Base"
+    ]
   ],
   "social-marketing": [
-    ["tiktok-piccole-attivita", "TikTok per le piccole attività", "Base"],
-    ["youtube-canale-attivita", "YouTube: il canale della tua attività", "Intermedio"],
-    ["linkedin-professionisti", "LinkedIn per professionisti e negozi", "Intermedio"],
-    ["reel-video-brevi", "Reel e video brevi che portano clienti", "Base"],
-    ["scrivere-post-letti", "Scrivere post che si fanno leggere", "Base"],
-    ["pubblicita-social-piccoli-budget", "Pubblicità sui social con piccoli budget", "Intermedio"],
-    ["recensioni-passaparola", "Recensioni e passaparola online", "Base"],
-    ["marketplace-sicurezza", "Vendere su Marketplace in sicurezza", "Base"],
-    ["statistiche-social-semplici", "Statistiche dei social senza mal di testa", "Intermedio"]
+    [
+      "tiktok-piccole-attivita",
+      "TikTok per le piccole attività",
+      "Base"
+    ],
+    [
+      "youtube-canale-attivita",
+      "YouTube: il canale della tua attività",
+      "Intermedio"
+    ],
+    [
+      "linkedin-professionisti",
+      "LinkedIn per professionisti e negozi",
+      "Intermedio"
+    ],
+    [
+      "reel-video-brevi",
+      "Reel e video brevi che portano clienti",
+      "Base"
+    ],
+    [
+      "scrivere-post-letti",
+      "Scrivere post che si fanno leggere",
+      "Base"
+    ],
+    [
+      "pubblicita-social-piccoli-budget",
+      "Pubblicità sui social con piccoli budget",
+      "Intermedio"
+    ],
+    [
+      "recensioni-passaparola",
+      "Recensioni e passaparola online",
+      "Base"
+    ],
+    [
+      "marketplace-sicurezza",
+      "Vendere su Marketplace in sicurezza",
+      "Base"
+    ],
+    [
+      "statistiche-social-semplici",
+      "Statistiche dei social senza mal di testa",
+      "Intermedio"
+    ]
   ],
   "patente": [
-    ["patente-a-teoria", "Patente A: teoria per le due ruote", "Base"],
-    ["patente-c-teoria", "Patente C: teoria per i mezzi pesanti", "Intermedio"],
-    ["cqc-ripasso", "CQC merci e persone: ripasso teoria", "Avanzato"],
-    ["patente-punti", "Patente a punti: come non perderli", "Base"],
-    ["neopatentati-regole", "Neopatentati: regole e limiti del primo anno", "Base"],
-    ["revisione-documenti-auto", "Revisione e documenti: le scadenze dell'auto", "Base"]
+    [
+      "patente-a-teoria",
+      "Patente A: teoria per le due ruote",
+      "Base"
+    ],
+    [
+      "patente-c-teoria",
+      "Patente C: teoria per i mezzi pesanti",
+      "Intermedio"
+    ],
+    [
+      "cqc-ripasso",
+      "CQC merci e persone: ripasso teoria",
+      "Avanzato"
+    ],
+    [
+      "patente-punti",
+      "Patente a punti: come non perderli",
+      "Base"
+    ],
+    [
+      "neopatentati-regole",
+      "Neopatentati: regole e limiti del primo anno",
+      "Base"
+    ],
+    [
+      "revisione-documenti-auto",
+      "Revisione e documenti: le scadenze dell'auto",
+      "Base"
+    ]
   ],
   "sicurezza-online": [
-    ["pagare-online-sicurezza", "Pagare online in sicurezza: carte e app", "Base"],
-    ["figli-nipoti-online", "Figli e nipoti online: regole serene", "Base"],
-    ["privacy-facebook-instagram", "Privacy su Facebook e Instagram", "Base"],
-    ["aggiornamenti-antivirus", "Aggiornamenti e antivirus spiegati semplici", "Base"],
-    ["acquisti-online-diritti", "Acquisti online: diritti e resi", "Base"],
-    ["notizie-false-rete", "Riconoscere le notizie false in rete", "Base"],
-    ["cie-app-io", "Identità digitale: CIE e app IO", "Base"],
-    ["conservare-documenti-importanti", "Conservare password e documenti importanti", "Intermedio"]
+    [
+      "pagare-online-sicurezza",
+      "Pagare online in sicurezza: carte e app",
+      "Base"
+    ],
+    [
+      "figli-nipoti-online",
+      "Figli e nipoti online: regole serene",
+      "Base"
+    ],
+    [
+      "privacy-facebook-instagram",
+      "Privacy su Facebook e Instagram",
+      "Base"
+    ],
+    [
+      "aggiornamenti-antivirus",
+      "Aggiornamenti e antivirus spiegati semplici",
+      "Base"
+    ],
+    [
+      "acquisti-online-diritti",
+      "Acquisti online: diritti e resi",
+      "Base"
+    ],
+    [
+      "notizie-false-rete",
+      "Riconoscere le notizie false in rete",
+      "Base"
+    ],
+    [
+      "cie-app-io",
+      "Identità digitale: CIE e app IO",
+      "Base"
+    ],
+    [
+      "conservare-documenti-importanti",
+      "Conservare password e documenti importanti",
+      "Intermedio"
+    ]
   ],
   "lingue": [
-    ["inglese-da-zero", "Inglese da zero: le prime 500 parole", "Base"],
-    ["inglese-per-viaggiare", "Inglese per viaggiare senza pensieri", "Base"],
-    ["inglese-telefono-lavoro", "Inglese al telefono e al lavoro", "Intermedio"],
-    ["inglese-accogliere-turisti", "Inglese per accogliere turisti e clienti", "Intermedio"],
-    ["spagnolo-da-zero", "Spagnolo da zero per le vacanze", "Base"],
-    ["francese-da-zero", "Francese da zero: basi e pronuncia", "Base"],
-    ["tedesco-da-zero", "Tedesco da zero: basi e pronuncia", "Base"],
-    ["italiano-per-stranieri", "Italiano per stranieri: vivere e lavorare in Italia", "Base"],
-    ["inglese-per-bambini", "Inglese per bambini: giocare e imparare", "Base"],
-    ["conversazione-inglese", "Conversazione inglese serale", "Intermedio"],
-    ["inglese-curriculum-colloqui", "Inglese per curriculum e colloqui", "Intermedio"],
-    ["portoghese-da-zero", "Portoghese da zero", "Base"],
-    ["greco-per-vacanze", "Greco per le vacanze", "Base"],
-    ["inglese-salute", "Inglese della salute: visite e farmacia", "Base"],
-    ["inglese-email-messaggi", "Inglese per email e messaggi", "Intermedio"],
-    ["spagnolo-accogliere-clienti", "Spagnolo per accogliere clienti", "Intermedio"],
-    ["francese-per-viaggiare", "Francese per viaggiare", "Base"],
-    ["inglese-avanzato-notizie", "Inglese avanzato: leggere giornali e notizie", "Avanzato"]
+    [
+      "inglese-per-bambini",
+      "Inglese per bambini: giocare e imparare",
+      "Base"
+    ],
+    [
+      "portoghese-da-zero",
+      "Portoghese da zero",
+      "Base"
+    ],
+    [
+      "greco-per-vacanze",
+      "Greco per le vacanze",
+      "Base"
+    ],
+    [
+      "inglese-salute",
+      "Inglese della salute: visite e farmacia",
+      "Base"
+    ],
+    [
+      "inglese-email-messaggi",
+      "Inglese per email e messaggi",
+      "Intermedio"
+    ],
+    [
+      "spagnolo-accogliere-clienti",
+      "Spagnolo per accogliere clienti",
+      "Intermedio"
+    ],
+    [
+      "francese-per-viaggiare",
+      "Francese per viaggiare",
+      "Base"
+    ],
+    [
+      "inglese-avanzato-notizie",
+      "Inglese avanzato: leggere giornali e notizie",
+      "Avanzato"
+    ]
   ],
   "foto-video": [
-    ["fotografia-smartphone-zero", "Fotografia con lo smartphone da zero", "Base"],
-    ["foto-famiglia-ritratti", "Foto di famiglia: ritratti riusciti", "Base"],
-    ["video-telefono-montaggio", "Video con il telefono: girare e montare", "Base"],
-    ["foto-prodotti-vendita", "Foto per vendere online: prodotti in vetrina", "Intermedio"],
-    ["ritocco-foto-semplice", "Ritoccare le foto senza complicazioni", "Base"],
-    ["video-ricordi-famiglia", "Video ricordi: dal telefono al film di famiglia", "Base"],
-    ["fotografia-paesaggi-viaggi", "Fotografia di paesaggi e viaggi", "Intermedio"],
-    ["riprese-per-social", "Riprese per i social: inquadrature che funzionano", "Base"],
-    ["digitalizzare-album-famiglia", "Vecchie foto: digitalizzare l'album di famiglia", "Base"],
-    ["fotografia-cibo", "Fotografia di cibo per ricette e social", "Base"],
-    ["montaggio-video-semplice", "Montaggio video semplice per tutti", "Base"],
-    ["dirette-video-telecamera", "Dirette video: parlare alla telecamera", "Intermedio"],
-    ["foto-notturne", "Foto notturne e con poca luce", "Intermedio"],
-    ["drone-foto-alto", "Drone e foto dall'alto: le regole base", "Intermedio"]
+    [
+      "fotografia-smartphone-zero",
+      "Fotografia con lo smartphone da zero",
+      "Base"
+    ],
+    [
+      "foto-famiglia-ritratti",
+      "Foto di famiglia: ritratti riusciti",
+      "Base"
+    ],
+    [
+      "video-telefono-montaggio",
+      "Video con il telefono: girare e montare",
+      "Base"
+    ],
+    [
+      "foto-prodotti-vendita",
+      "Foto per vendere online: prodotti in vetrina",
+      "Intermedio"
+    ],
+    [
+      "ritocco-foto-semplice",
+      "Ritoccare le foto senza complicazioni",
+      "Base"
+    ],
+    [
+      "video-ricordi-famiglia",
+      "Video ricordi: dal telefono al film di famiglia",
+      "Base"
+    ],
+    [
+      "fotografia-paesaggi-viaggi",
+      "Fotografia di paesaggi e viaggi",
+      "Intermedio"
+    ],
+    [
+      "riprese-per-social",
+      "Riprese per i social: inquadrature che funzionano",
+      "Base"
+    ],
+    [
+      "digitalizzare-album-famiglia",
+      "Vecchie foto: digitalizzare l'album di famiglia",
+      "Base"
+    ],
+    [
+      "fotografia-cibo",
+      "Fotografia di cibo per ricette e social",
+      "Base"
+    ],
+    [
+      "montaggio-video-semplice",
+      "Montaggio video semplice per tutti",
+      "Base"
+    ],
+    [
+      "dirette-video-telecamera",
+      "Dirette video: parlare alla telecamera",
+      "Intermedio"
+    ],
+    [
+      "foto-notturne",
+      "Foto notturne e con poca luce",
+      "Intermedio"
+    ],
+    [
+      "drone-foto-alto",
+      "Drone e foto dall'alto: le regole base",
+      "Intermedio"
+    ]
   ],
   "cucina": [
-    ["cucina-casa-basi", "Cucina di casa: le basi per partire", "Base"],
-    ["pasta-fresca-casa", "Pasta fresca fatta in casa", "Base"],
-    ["pizza-focacce-casa", "Pizza e focacce in casa", "Base"],
-    ["dolci-semplici", "Dolci semplici che riescono sempre", "Base"],
-    ["cucina-siciliana", "Cucina siciliana della tradizione", "Intermedio"],
-    ["cucinare-settimana", "Cucinare per la settimana: menù e spesa", "Base"],
-    ["conserve-marmellate", "Conserve, marmellate e sottoli", "Base"],
-    ["cucina-leggera", "Cucina leggera senza rinunce", "Base"],
-    ["pane-fatto-casa", "Pane fatto in casa", "Base"],
-    ["cucina-per-chi-vive-solo", "Cucina per due e per chi vive solo", "Base"],
-    ["ricette-veloci-lavoro", "Ricette veloci per chi lavora", "Base"],
-    ["cucina-per-bambini", "Cucina per bambini: piatti sereni", "Base"],
-    ["antipasti-aperitivi", "Antipasti e aperitivi in casa", "Base"],
-    ["pesce-scegliere-cucinare", "Pesce: sceglierlo e cucinarlo bene", "Intermedio"],
-    ["cucina-vegetariana-famiglia", "Cucina vegetariana per tutta la famiglia", "Base"],
-    ["dispensa-senza-sprechi", "Organizzare la dispensa e non sprecare", "Base"]
+    [
+      "cucina-casa-basi",
+      "Cucina di casa: le basi per partire",
+      "Base"
+    ],
+    [
+      "pasta-fresca-casa",
+      "Pasta fresca fatta in casa",
+      "Base"
+    ],
+    [
+      "pizza-focacce-casa",
+      "Pizza e focacce in casa",
+      "Base"
+    ],
+    [
+      "dolci-semplici",
+      "Dolci semplici che riescono sempre",
+      "Base"
+    ],
+    [
+      "cucina-siciliana",
+      "Cucina siciliana della tradizione",
+      "Intermedio"
+    ],
+    [
+      "cucinare-settimana",
+      "Cucinare per la settimana: menù e spesa",
+      "Base"
+    ],
+    [
+      "conserve-marmellate",
+      "Conserve, marmellate e sottoli",
+      "Base"
+    ],
+    [
+      "cucina-leggera",
+      "Cucina leggera senza rinunce",
+      "Base"
+    ],
+    [
+      "pane-fatto-casa",
+      "Pane fatto in casa",
+      "Base"
+    ],
+    [
+      "cucina-per-chi-vive-solo",
+      "Cucina per due e per chi vive solo",
+      "Base"
+    ],
+    [
+      "ricette-veloci-lavoro",
+      "Ricette veloci per chi lavora",
+      "Base"
+    ],
+    [
+      "cucina-per-bambini",
+      "Cucina per bambini: piatti sereni",
+      "Base"
+    ],
+    [
+      "antipasti-aperitivi",
+      "Antipasti e aperitivi in casa",
+      "Base"
+    ],
+    [
+      "pesce-scegliere-cucinare",
+      "Pesce: sceglierlo e cucinarlo bene",
+      "Intermedio"
+    ],
+    [
+      "cucina-vegetariana-famiglia",
+      "Cucina vegetariana per tutta la famiglia",
+      "Base"
+    ],
+    [
+      "dispensa-senza-sprechi",
+      "Organizzare la dispensa e non sprecare",
+      "Base"
+    ]
   ],
   "casa-faidate": [
-    ["piccole-riparazioni-casa", "Piccole riparazioni in casa", "Base"],
-    ["pittura-stanza", "Pittura: ridipingere una stanza bene", "Base"],
-    ["idraulica-base", "Idraulica di base: rubinetti e scarichi", "Base"],
-    ["elettricita-casa-sicura", "Elettricità in casa: cosa fare e cosa no", "Base"],
-    ["montare-mobili-mensole", "Montare mobili e mensole", "Base"],
-    ["isolare-casa", "Isolare casa dal freddo e dal caldo", "Intermedio"],
-    ["giardino-balcone", "Giardino sul balcone", "Base"],
-    ["orto-vaso-giardino", "Orto in vaso e in giardino", "Base"],
-    ["pulizie-casa-metodo", "Pulizie di casa: metodo e prodotti giusti", "Base"],
-    ["decluttering-ordine", "Decluttering: ordine in casa senza stress", "Base"],
-    ["sicurezza-casa-anziani-bambini", "Sicurezza in casa per anziani e bambini", "Base"],
-    ["attrezzi-base-cassetta", "Attrezzi base: la cassetta che serve davvero", "Base"],
-    ["riparare-crepe-muri", "Riparare crepe e piccoli danni ai muri", "Base"],
-    ["risparmiare-luce-gas", "Risparmiare su luce e gas con gesti semplici", "Base"]
+    [
+      "piccole-riparazioni-casa",
+      "Piccole riparazioni in casa",
+      "Base"
+    ],
+    [
+      "pittura-stanza",
+      "Pittura: ridipingere una stanza bene",
+      "Base"
+    ],
+    [
+      "idraulica-base",
+      "Idraulica di base: rubinetti e scarichi",
+      "Base"
+    ],
+    [
+      "elettricita-casa-sicura",
+      "Elettricità in casa: cosa fare e cosa no",
+      "Base"
+    ],
+    [
+      "montare-mobili-mensole",
+      "Montare mobili e mensole",
+      "Base"
+    ],
+    [
+      "isolare-casa",
+      "Isolare casa dal freddo e dal caldo",
+      "Intermedio"
+    ],
+    [
+      "giardino-balcone",
+      "Giardino sul balcone",
+      "Base"
+    ],
+    [
+      "orto-vaso-giardino",
+      "Orto in vaso e in giardino",
+      "Base"
+    ],
+    [
+      "pulizie-casa-metodo",
+      "Pulizie di casa: metodo e prodotti giusti",
+      "Base"
+    ],
+    [
+      "decluttering-ordine",
+      "Decluttering: ordine in casa senza stress",
+      "Base"
+    ],
+    [
+      "sicurezza-casa-anziani-bambini",
+      "Sicurezza in casa per anziani e bambini",
+      "Base"
+    ],
+    [
+      "attrezzi-base-cassetta",
+      "Attrezzi base: la cassetta che serve davvero",
+      "Base"
+    ],
+    [
+      "riparare-crepe-muri",
+      "Riparare crepe e piccoli danni ai muri",
+      "Base"
+    ],
+    [
+      "risparmiare-luce-gas",
+      "Risparmiare su luce e gas con gesti semplici",
+      "Base"
+    ]
   ],
   "lavoro-carriera": [
-    ["cercare-lavoro-oggi", "Cercare lavoro oggi: da dove partire", "Base"],
-    ["curriculum-che-si-legge", "Curriculum che si fa leggere", "Base"],
-    ["colloquio-senza-paura", "Il colloquio di lavoro senza paura", "Base"],
-    ["linkedin-trovare-lavoro", "LinkedIn per trovare lavoro", "Intermedio"],
-    ["lettere-presentazione", "Lettere di presentazione efficaci", "Base"],
-    ["cambiare-lavoro-40-50", "Cambiare lavoro a 40 e 50 anni", "Intermedio"],
-    ["lavorare-da-casa", "Lavorare da casa: organizzazione e strumenti", "Base"],
-    ["parlare-in-pubblico", "Parlare in pubblico senza tremare", "Intermedio"],
-    ["email-lavoro-chiare", "Scrivere email di lavoro chiare", "Base"],
-    ["gestione-tempo-lavoro", "Gestione del tempo per chi lavora", "Base"],
-    ["aprire-piccola-attivita", "Aprire una piccola attività: i primi passi", "Intermedio"],
-    ["partita-iva-senza-paura", "Partita IVA senza paura", "Intermedio"],
-    ["vendere-telefono-persona", "Vendere con il telefono e di persona", "Intermedio"],
-    ["accoglienza-front-office", "Accogliere i clienti: l'arte del front office", "Base"],
-    ["cameriere-sala-basi", "Cameriere e sala: le basi del mestiere", "Base"],
-    ["portiere-reception-mestiere", "Portiere e reception: il mestiere dell'accoglienza", "Base"]
+    [
+      "cercare-lavoro-oggi",
+      "Cercare lavoro oggi: da dove partire",
+      "Base"
+    ],
+    [
+      "curriculum-che-si-legge",
+      "Curriculum che si fa leggere",
+      "Base"
+    ],
+    [
+      "colloquio-senza-paura",
+      "Il colloquio di lavoro senza paura",
+      "Base"
+    ],
+    [
+      "linkedin-trovare-lavoro",
+      "LinkedIn per trovare lavoro",
+      "Intermedio"
+    ],
+    [
+      "lettere-presentazione",
+      "Lettere di presentazione efficaci",
+      "Base"
+    ],
+    [
+      "cambiare-lavoro-40-50",
+      "Cambiare lavoro a 40 e 50 anni",
+      "Intermedio"
+    ],
+    [
+      "lavorare-da-casa",
+      "Lavorare da casa: organizzazione e strumenti",
+      "Base"
+    ],
+    [
+      "parlare-in-pubblico",
+      "Parlare in pubblico senza tremare",
+      "Intermedio"
+    ],
+    [
+      "email-lavoro-chiare",
+      "Scrivere email di lavoro chiare",
+      "Base"
+    ],
+    [
+      "gestione-tempo-lavoro",
+      "Gestione del tempo per chi lavora",
+      "Base"
+    ],
+    [
+      "aprire-piccola-attivita",
+      "Aprire una piccola attività: i primi passi",
+      "Intermedio"
+    ],
+    [
+      "partita-iva-senza-paura",
+      "Partita IVA senza paura",
+      "Intermedio"
+    ],
+    [
+      "vendere-telefono-persona",
+      "Vendere con il telefono e di persona",
+      "Intermedio"
+    ],
+    [
+      "accoglienza-front-office",
+      "Accogliere i clienti: l'arte del front office",
+      "Base"
+    ],
+    [
+      "cameriere-sala-basi",
+      "Cameriere e sala: le basi del mestiere",
+      "Base"
+    ],
+    [
+      "portiere-reception-mestiere",
+      "Portiere e reception: il mestiere dell'accoglienza",
+      "Base"
+    ]
   ],
   "soldi-documenti": [
-    ["bilancio-famiglia", "Bilancio di famiglia senza stress", "Base"],
-    ["risparmiare-ogni-mese", "Risparmiare ogni mese: metodo semplice", "Base"],
-    ["conti-carte-bonifici", "Conti, carte e bonifici spiegati chiari", "Base"],
-    ["pensione-posizione", "Pensione: capire la propria posizione", "Intermedio"],
-    ["dichiarazione-redditi-basi", "Dichiarazione dei redditi: le basi", "Intermedio"],
-    ["isee-bonus-agevolazioni", "ISEE e bonus: orientarsi tra le agevolazioni", "Base"],
-    ["mutuo-prima-casa", "Mutuo prima casa: capire prima di firmare", "Intermedio"],
-    ["assicurazioni-quali-servono", "Assicurazioni: quali servono davvero", "Base"],
-    ["successioni-documenti", "Successioni e documenti di famiglia", "Intermedio"],
-    ["bollette-leggerle", "Bollette: leggerle e contestarle", "Base"],
-    ["debiti-rate-ordine", "Debiti e rate: rimettere ordine", "Intermedio"],
-    ["truffe-finanziarie", "Truffe finanziarie: riconoscerle e difendersi", "Base"],
-    ["investimenti-parole", "Investimenti: le parole da conoscere", "Intermedio"],
-    ["archivio-documenti-casa", "Documenti importanti: archivio di casa", "Base"],
-    ["spese-condominiali", "Spese condominiali senza sorprese", "Base"]
+    [
+      "bilancio-famiglia",
+      "Bilancio di famiglia senza stress",
+      "Base"
+    ],
+    [
+      "risparmiare-ogni-mese",
+      "Risparmiare ogni mese: metodo semplice",
+      "Base"
+    ],
+    [
+      "conti-carte-bonifici",
+      "Conti, carte e bonifici spiegati chiari",
+      "Base"
+    ],
+    [
+      "pensione-posizione",
+      "Pensione: capire la propria posizione",
+      "Intermedio"
+    ],
+    [
+      "dichiarazione-redditi-basi",
+      "Dichiarazione dei redditi: le basi",
+      "Intermedio"
+    ],
+    [
+      "isee-bonus-agevolazioni",
+      "ISEE e bonus: orientarsi tra le agevolazioni",
+      "Base"
+    ],
+    [
+      "mutuo-prima-casa",
+      "Mutuo prima casa: capire prima di firmare",
+      "Intermedio"
+    ],
+    [
+      "assicurazioni-quali-servono",
+      "Assicurazioni: quali servono davvero",
+      "Base"
+    ],
+    [
+      "successioni-documenti",
+      "Successioni e documenti di famiglia",
+      "Intermedio"
+    ],
+    [
+      "bollette-leggerle",
+      "Bollette: leggerle e contestarle",
+      "Base"
+    ],
+    [
+      "debiti-rate-ordine",
+      "Debiti e rate: rimettere ordine",
+      "Intermedio"
+    ],
+    [
+      "truffe-finanziarie",
+      "Truffe finanziarie: riconoscerle e difendersi",
+      "Base"
+    ],
+    [
+      "investimenti-parole",
+      "Investimenti: le parole da conoscere",
+      "Intermedio"
+    ],
+    [
+      "archivio-documenti-casa",
+      "Documenti importanti: archivio di casa",
+      "Base"
+    ],
+    [
+      "spese-condominiali",
+      "Spese condominiali senza sorprese",
+      "Base"
+    ]
   ],
   "musica": [
-    ["chitarra-da-zero", "Chitarra da zero: i primi accordi", "Base"],
-    ["pianoforte-adulti-zero", "Pianoforte da zero per adulti", "Base"],
-    ["cantare-coro-soli", "Cantare in coro e da soli", "Base"],
-    ["leggere-musica", "Leggere la musica senza conservatorio", "Base"],
-    ["ukulele-allegro", "Ukulele: lo strumento allegro", "Base"],
-    ["musica-per-bambini", "Musica per bambini: ritmo e giochi", "Base"],
-    ["ascoltare-classica", "Ascoltare la musica classica con piacere", "Base"],
-    ["fisarmonica-basi", "Fisarmonica: le basi", "Base"],
-    ["playlist-occasioni", "Creare playlist per ogni occasione", "Base"],
-    ["registrare-voce-casa", "Registrare la propria voce in casa", "Intermedio"],
-    ["storia-canzone-italiana", "Storia della canzone italiana", "Base"],
-    ["tamburello-ritmi-siciliani", "Tamburello e ritmi popolari siciliani", "Base"]
+    [
+      "chitarra-da-zero",
+      "Chitarra da zero: i primi accordi",
+      "Base"
+    ],
+    [
+      "pianoforte-adulti-zero",
+      "Pianoforte da zero per adulti",
+      "Base"
+    ],
+    [
+      "cantare-coro-soli",
+      "Cantare in coro e da soli",
+      "Base"
+    ],
+    [
+      "leggere-musica",
+      "Leggere la musica senza conservatorio",
+      "Base"
+    ],
+    [
+      "ukulele-allegro",
+      "Ukulele: lo strumento allegro",
+      "Base"
+    ],
+    [
+      "musica-per-bambini",
+      "Musica per bambini: ritmo e giochi",
+      "Base"
+    ],
+    [
+      "ascoltare-classica",
+      "Ascoltare la musica classica con piacere",
+      "Base"
+    ],
+    [
+      "fisarmonica-basi",
+      "Fisarmonica: le basi",
+      "Base"
+    ],
+    [
+      "playlist-occasioni",
+      "Creare playlist per ogni occasione",
+      "Base"
+    ],
+    [
+      "registrare-voce-casa",
+      "Registrare la propria voce in casa",
+      "Intermedio"
+    ],
+    [
+      "storia-canzone-italiana",
+      "Storia della canzone italiana",
+      "Base"
+    ],
+    [
+      "tamburello-ritmi-siciliani",
+      "Tamburello e ritmi popolari siciliani",
+      "Base"
+    ]
   ],
   "benessere-sport": [
-    ["camminare-ogni-giorno", "Camminare ogni giorno: il metodo dolce", "Base"],
-    ["ginnastica-dolce-casa", "Ginnastica dolce a casa", "Base"],
-    ["stretching-postura", "Stretching e postura per chi sta seduto", "Base"],
-    ["yoga-principianti-casa", "Yoga per principianti a casa", "Base"],
-    ["respirazione-rilassamento", "Respirazione e rilassamento", "Base"],
-    ["mangiare-equilibrato", "Mangiare equilibrato senza diete strane", "Base"],
-    ["dormire-meglio", "Dormire meglio: abitudini che aiutano", "Base"],
-    ["allenamento-due-manubri", "Allenamento con due manubri a casa", "Intermedio"],
-    ["bici-per-tutti", "Bici per tutti: partire in sicurezza", "Base"],
-    ["nuoto-da-adulti", "Nuoto: partire da adulti", "Base"],
-    ["memoria-mente-attiva", "Memoria e mente attiva dopo i 60 anni", "Base"],
-    ["schiena-in-forma", "Schiena in forma: esercizi guidati", "Base"],
-    ["nordic-walking", "Nordic walking: bastoncini e tecnica", "Base"],
-    ["meditazione-iniziare", "Meditazione per iniziare", "Base"]
+    [
+      "camminare-ogni-giorno",
+      "Camminare ogni giorno: il metodo dolce",
+      "Base"
+    ],
+    [
+      "ginnastica-dolce-casa",
+      "Ginnastica dolce a casa",
+      "Base"
+    ],
+    [
+      "stretching-postura",
+      "Stretching e postura per chi sta seduto",
+      "Base"
+    ],
+    [
+      "yoga-principianti-casa",
+      "Yoga per principianti a casa",
+      "Base"
+    ],
+    [
+      "respirazione-rilassamento",
+      "Respirazione e rilassamento",
+      "Base"
+    ],
+    [
+      "mangiare-equilibrato",
+      "Mangiare equilibrato senza diete strane",
+      "Base"
+    ],
+    [
+      "dormire-meglio",
+      "Dormire meglio: abitudini che aiutano",
+      "Base"
+    ],
+    [
+      "allenamento-due-manubri",
+      "Allenamento con due manubri a casa",
+      "Intermedio"
+    ],
+    [
+      "bici-per-tutti",
+      "Bici per tutti: partire in sicurezza",
+      "Base"
+    ],
+    [
+      "nuoto-da-adulti",
+      "Nuoto: partire da adulti",
+      "Base"
+    ],
+    [
+      "memoria-mente-attiva",
+      "Memoria e mente attiva dopo i 60 anni",
+      "Base"
+    ],
+    [
+      "schiena-in-forma",
+      "Schiena in forma: esercizi guidati",
+      "Base"
+    ],
+    [
+      "nordic-walking",
+      "Nordic walking: bastoncini e tecnica",
+      "Base"
+    ],
+    [
+      "meditazione-iniziare",
+      "Meditazione per iniziare",
+      "Base"
+    ]
   ],
   "scrittura-lettura": [
-    ["scrivere-email-messaggi", "Scrivere bene le email e i messaggi", "Base"],
-    ["italiano-senza-errori", "Italiano senza errori: ripasso gentile", "Base"],
-    ["storia-famiglia-scritta", "Scrivere la storia della propria famiglia", "Base"],
-    ["diario-scrittura-benessere", "Diario e scrittura per stare meglio", "Base"],
-    ["racconti-brevi", "Racconti brevi: scrivere la prima storia", "Intermedio"],
-    ["poesia-per-tutti", "Poesia per tutti: leggere e scrivere versi", "Base"],
-    ["leggere-di-piu", "Leggere di più: il metodo dei 20 minuti", "Base"],
-    ["scrivere-social-senza-errori", "Scrivere per i social senza errori", "Base"],
-    ["lettere-biglietti", "Lettere e biglietti che lasciano il segno", "Base"],
-    ["club-del-libro", "Il club del libro: leggere insieme", "Base"],
-    ["scrivere-recensioni-utili", "Scrivere recensioni utili e gentili", "Base"],
-    ["grammatica-lavoro", "Grammatica pratica per il lavoro", "Intermedio"]
+    [
+      "scrivere-email-messaggi",
+      "Scrivere bene le email e i messaggi",
+      "Base"
+    ],
+    [
+      "italiano-senza-errori",
+      "Italiano senza errori: ripasso gentile",
+      "Base"
+    ],
+    [
+      "storia-famiglia-scritta",
+      "Scrivere la storia della propria famiglia",
+      "Base"
+    ],
+    [
+      "diario-scrittura-benessere",
+      "Diario e scrittura per stare meglio",
+      "Base"
+    ],
+    [
+      "racconti-brevi",
+      "Racconti brevi: scrivere la prima storia",
+      "Intermedio"
+    ],
+    [
+      "poesia-per-tutti",
+      "Poesia per tutti: leggere e scrivere versi",
+      "Base"
+    ],
+    [
+      "leggere-di-piu",
+      "Leggere di più: il metodo dei 20 minuti",
+      "Base"
+    ],
+    [
+      "scrivere-social-senza-errori",
+      "Scrivere per i social senza errori",
+      "Base"
+    ],
+    [
+      "lettere-biglietti",
+      "Lettere e biglietti che lasciano il segno",
+      "Base"
+    ],
+    [
+      "club-del-libro",
+      "Il club del libro: leggere insieme",
+      "Base"
+    ],
+    [
+      "scrivere-recensioni-utili",
+      "Scrivere recensioni utili e gentili",
+      "Base"
+    ],
+    [
+      "grammatica-lavoro",
+      "Grammatica pratica per il lavoro",
+      "Intermedio"
+    ]
   ],
   "auto-motori": [
-    ["manutenzione-auto-base", "Manutenzione auto fai da te: i controlli base", "Base"],
-    ["capire-meccanico", "Capire il meccanico: guasti e preventivi", "Base"],
-    ["auto-elettrica-scelta", "Auto elettrica: guida alla scelta", "Intermedio"],
-    ["guidare-risparmiando", "Guidare risparmiando carburante", "Base"],
-    ["gomme-sicurezza", "Gomme e sicurezza: tutto quello che conta", "Base"],
-    ["viaggiare-auto-preparazione", "Viaggiare in auto: preparare il viaggio", "Base"],
-    ["moto-manutenzione-base", "Moto: manutenzione di base", "Base"],
-    ["auto-usata-senza-fregature", "Acquistare un'auto usata senza fregature", "Intermedio"],
-    ["assicurazione-auto-polizza", "Assicurazione auto: leggere la polizza", "Base"],
-    ["camper-viaggi-lenti", "Camper e viaggi lenti: le basi", "Base"],
-    ["guida-estero-patente-internazionale", "Patente internazionale e guida all'estero", "Base"]
+    [
+      "manutenzione-auto-base",
+      "Manutenzione auto fai da te: i controlli base",
+      "Base"
+    ],
+    [
+      "capire-meccanico",
+      "Capire il meccanico: guasti e preventivi",
+      "Base"
+    ],
+    [
+      "auto-elettrica-scelta",
+      "Auto elettrica: guida alla scelta",
+      "Intermedio"
+    ],
+    [
+      "guidare-risparmiando",
+      "Guidare risparmiando carburante",
+      "Base"
+    ],
+    [
+      "gomme-sicurezza",
+      "Gomme e sicurezza: tutto quello che conta",
+      "Base"
+    ],
+    [
+      "viaggiare-auto-preparazione",
+      "Viaggiare in auto: preparare il viaggio",
+      "Base"
+    ],
+    [
+      "moto-manutenzione-base",
+      "Moto: manutenzione di base",
+      "Base"
+    ],
+    [
+      "auto-usata-senza-fregature",
+      "Acquistare un'auto usata senza fregature",
+      "Intermedio"
+    ],
+    [
+      "assicurazione-auto-polizza",
+      "Assicurazione auto: leggere la polizza",
+      "Base"
+    ],
+    [
+      "camper-viaggi-lenti",
+      "Camper e viaggi lenti: le basi",
+      "Base"
+    ],
+    [
+      "guida-estero-patente-internazionale",
+      "Patente internazionale e guida all'estero",
+      "Base"
+    ]
   ],
   "giardinaggio-animali": [
-    ["orto-balcone-principianti", "Orto sul balcone per principianti", "Base"],
-    ["erbe-aromatiche", "Erbe aromatiche in cucina e sul davanzale", "Base"],
-    ["potare-alberi-frutto", "Potare alberi da frutto", "Intermedio"],
-    ["fiori-tutto-anno", "Fiori tutto l'anno: il calendario del giardino", "Base"],
-    ["cane-in-famiglia", "Il cane in famiglia: le basi", "Base"],
-    ["gatto-in-casa", "Il gatto in casa: cure e convivenza", "Base"],
-    ["galline-giardino", "Galline in giardino: partire bene", "Base"],
-    ["api-miele-introduzione", "Api e miele: introduzione all'apicoltura", "Intermedio"],
-    ["piante-grasse", "Piante grasse e succulente", "Base"],
-    ["compost-giardino", "Compost e riciclo in giardino", "Base"],
-    ["difendere-piante-parassiti", "Difendere le piante dai parassiti in modo naturale", "Base"],
-    ["acquario-dolce-principianti", "Acquario dolce per principianti", "Base"]
+    [
+      "orto-balcone-principianti",
+      "Orto sul balcone per principianti",
+      "Base"
+    ],
+    [
+      "erbe-aromatiche",
+      "Erbe aromatiche in cucina e sul davanzale",
+      "Base"
+    ],
+    [
+      "potare-alberi-frutto",
+      "Potare alberi da frutto",
+      "Intermedio"
+    ],
+    [
+      "fiori-tutto-anno",
+      "Fiori tutto l'anno: il calendario del giardino",
+      "Base"
+    ],
+    [
+      "cane-in-famiglia",
+      "Il cane in famiglia: le basi",
+      "Base"
+    ],
+    [
+      "gatto-in-casa",
+      "Il gatto in casa: cure e convivenza",
+      "Base"
+    ],
+    [
+      "galline-giardino",
+      "Galline in giardino: partire bene",
+      "Base"
+    ],
+    [
+      "api-miele-introduzione",
+      "Api e miele: introduzione all'apicoltura",
+      "Intermedio"
+    ],
+    [
+      "piante-grasse",
+      "Piante grasse e succulente",
+      "Base"
+    ],
+    [
+      "compost-giardino",
+      "Compost e riciclo in giardino",
+      "Base"
+    ],
+    [
+      "difendere-piante-parassiti",
+      "Difendere le piante dai parassiti in modo naturale",
+      "Base"
+    ],
+    [
+      "acquario-dolce-principianti",
+      "Acquario dolce per principianti",
+      "Base"
+    ]
   ]
 };
 
