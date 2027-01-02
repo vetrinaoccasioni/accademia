@@ -1,6 +1,6 @@
 // Service worker Accademia Bisesi Gianluca — cache leggera per avvio rapido dell'app installata.
 // Nota: i moduli Firebase arrivano da CDN esterni e non vengono messi in cache qui.
-var CACHE = "accademia-v5";
+var CACHE = "accademia-v7";
 var PAGINE = [
   "./",
   "./index.html",
