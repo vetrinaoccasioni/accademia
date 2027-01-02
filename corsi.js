@@ -4673,6 +4673,1376 @@ window.ACC_CORSI = [
       "perche": "La thank-you email breve e specifica lascia l'ultima impressione positiva."
     }
   ]
+},
+{
+  "id": "word-senza-segreti",
+  "area": "informatica-pc",
+  "stato": "attivo",
+  "titolo": "Word senza segreti: lettere e documenti in ordine",
+  "livello": "Base",
+  "descrizione": "Impara a scrivere documenti puliti e professionali con Word (e programmi simili gratuiti): lettere, preventivi, avvisi e curriculum. Formattazione semplice, elenchi, tabelle, intestazioni, salvataggio in PDF e stampa senza sorprese, spiegati passo passo per chi parte da zero.",
+  "lezioni": [
+    { "video": "video-lezioni/word-senza-segreti/lezione-1.mp4", "pdf": "pdf-lezioni/word-senza-segreti/lezione-1.pdf",
+      "t": "La pagina bianca senza paura: scrivere e salvare bene",
+      "testo": "<p>Aprire Word e trovarsi davanti la pagina bianca spaventa solo la prima volta. In realtà bastano tre cose per partire bene: scrivere il testo senza pensare all'aspetto, salvare subito il file con un nome chiaro e conoscere i cinque pulsanti che userai sempre. Chi salva bene all'inizio non perde mai ore di lavoro dopo.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri Word e crea un documento vuoto; scrivi prima tutto il testo di seguito, senza fermarti a sistemare spazi e grandezze: la forma si dà alla fine.</li><li>Salva subito con File > Salva con nome: scegli la cartella Documenti e un nome che si capisca tra un anno, per esempio «Lettera comune acqua 2027-01».</li><li>Impara i pulsanti essenziali della scheda Home: Grassetto, Corsivo, Sottolineato, Dimensione carattere e Allineamento (sinistra, centro, destra, giustificato).</li><li>Usa il tasto Invio solo per andare a capo a fine paragrafo; per gli spazi tra le righe usa le funzioni di paragrafo, non tanti Invio vuoti.</li><li>Ogni dieci minuti premi Ctrl+S: il salvataggio veloce diventa un riflesso e ti salva da qualsiasi blocco del computer.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Devi scrivere una lettera al Comune per una pratica dell'acqua. Apri Word, scrivi il testo completo in dieci minuti senza curare l'aspetto, salvi subito come «Lettera Comune Termini pratica acqua» nella cartella Documenti e solo dopo sistemi titolo e spazi. Risultato: lettera pronta, file ritrovabile tra sei mesi e zero rischio di perdere il lavoro per un salto di corrente.</p></div><p><strong>Errori da evitare:</strong> scrivere tutto in maiuscolo per fare prima (in un documento sembra un urlo e si legge male), salvare sul desktop con nomi come «documento1» o «nuovo» che dopo una settimana non dicono più nulla, chiudere il programma senza salvare fidandosi della memoria.</p><p>Un consiglio in più: Crea nella cartella Documenti tre sottocartelle — Lettere, Preventivi, Documenti di casa — e salva ogni file nella sua cartella fin dal primo salvataggio: l'ordine nasce all'inizio, non si rincorre dopo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Prima il testo, poi la forma: si scrive tutto e si sistema alla fine.</li><li>Nome chiaro e cartella giusta al primo salvataggio fanno ritrovare tutto.</li><li>Ctrl+S ogni pochi minuti è l'assicurazione contro ogni imprevisto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/word-senza-segreti/lezione-2.mp4", "pdf": "pdf-lezioni/word-senza-segreti/lezione-2.pdf",
+      "t": "Caratteri e paragrafi: far leggere bene un documento",
+      "testo": "<p>Un documento si legge bene quando titoli, testo e spazi hanno un ordine visivo chiaro. Non servono effetti speciali: servono un carattere leggibile, titoli più grandi del testo, righe non troppo lunghe e spazi regolari tra i paragrafi. Questa lezione ti dà le misure giuste da usare sempre, per lettere, avvisi e relazioni.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli un carattere semplice e leggibile: Calibri, Arial o Times New Roman; per il testo usa dimensione 11 o 12, per i titoli 14-16 in grassetto.</li><li>Tieni un solo carattere per tutto il documento (al massimo due: uno per i titoli, uno per il testo): i documenti con cinque caratteri diversi sembrano disordinati.</li><li>Allinea il testo a sinistra per lettere e documenti brevi; usa il giustificato solo per relazioni lunghe, perché crea spazi irregolari tra le parole.</li><li>Imposta l'interlinea a 1,15 o 1,5 dal menu Paragrafo: le righe respirano e il documento si legge con meno fatica, specie per chi ha gli occhiali.</li><li>Dai spazio prima dei titoli (menu Paragrafo > Spaziatura prima) invece di premere Invio più volte: così gli spazi restano uguali anche se modifichi il testo.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un'associazione deve mandare l'avviso dell'assemblea ai soci. Il segretario scrive tutto con Calibri 12, il titolo «Avviso di assemblea» in grassetto 16 centrato, interlinea 1,5 e uno spazio prima di ogni punto dell'ordine del giorno. L'avviso, stampato e fotografato per WhatsApp, si legge benissimo anche sullo schermo piccolo del telefono: forma semplice, risultato professionale.</p></div><p><strong>Errori da evitare:</strong> usare il sottolineato per i titoli (è un retaggio della macchina da scrivere e in digitale indica i collegamenti), scrivere paragrafi lunghissimi senza mai andare a capo, mescolare allineamento centrato e a sinistra senza un criterio.</p><p>Un consiglio in più: Prepara il tuo stile personale e riusalo sempre: stesso carattere, stesse misure, stessi spazi. Quando tutti i tuoi documenti si somigliano, chi li riceve riconosce subito che sono tuoi e in ordine.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Un carattere per il testo, misure fisse: 11-12 per il testo, 14-16 per i titoli.</li><li>Interlinea 1,15-1,5 e spazi dai comandi di paragrafo, mai da Invii ripetuti.</li><li>La leggibilità viene dall'ordine, non dagli effetti speciali.</li></ul></div>"
+    },
+    { "video": "video-lezioni/word-senza-segreti/lezione-3.mp4", "pdf": "pdf-lezioni/word-senza-segreti/lezione-3.pdf",
+      "t": "Elenchi, numerazioni e tabelle che si capiscono",
+      "testo": "<p>Quando un documento contiene punti, prezzi o scadenze, il testo in fila si legge male: servono elenchi puntati, elenchi numerati e piccole tabelle. Sono gli strumenti che trasformano una pagina confusa in un documento che si consulta in dieci secondi. Imparerai quando usare ciascun tipo e come costruirli senza impazzire.</p><p>Per procedere, segui questi passi:</p><ol><li>Usa l'elenco puntato quando l'ordine non conta (materiali, documenti da portare, caratteristiche) e l'elenco numerato quando l'ordine conta (passaggi, scadenze, classifiche).</li><li>Crea l'elenco con i pulsanti Elenchi della scheda Home prima di scrivere, oppure seleziona le righe già scritte e applica l'elenco dopo.</li><li>Per prezzi, orari e dati in colonna usa una tabella: Inserisci > Tabella, scegli colonne e righe, scrivi i dati e adatta la larghezza trascinando i bordi.</li><li>Nella prima riga della tabella metti le intestazioni in grassetto (Voce, Quantità, Prezzo) e ripeti sempre la stessa struttura per documenti simili.</li><li>Allinea i numeri a destra e i testi a sinistra nelle tabelle: i numeri in colonna allineati si confrontano a colpo d'occhio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Per la festa del quartiere serve la lista della spesa con quantità e prezzi stimati. Invece di un testo unico, fai una tabella di tre colonne — Prodotto, Quantità, Prezzo previsto — con dieci righe: al supermercato spunti le righe una a una e a casa confronti gli scontrini con le stime. La stessa tabella, il mese dopo, diventa il modello per la spesa della sagra.</p></div><p><strong>Errori da evitare:</strong> fare gli elenchi a mano con trattini e spazi (alla prima modifica si scombinano tutti), creare tabelle enormi con celle vuote per «fare spazio», scrivere i numeri centrati in colonna che rendono impossibile confrontare i prezzi.</p><p>Un consiglio in più: Se un elenco supera le sette voci, chiediti se una parte può diventare una tabella: oltre le sette righe, l'occhio si perde e la tabella con le colonne aiuta molto di più.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Puntato se l'ordine non conta, numerato se l'ordine conta.</li><li>Prezzi, orari e dati ripetuti stanno meglio in tabella che nel testo.</li><li>Intestazioni in grassetto e numeri a destra: la tabella si legge in dieci secondi.</li></ul></div>"
+    },
+    { "video": "video-lezioni/word-senza-segreti/lezione-4.mp4", "pdf": "pdf-lezioni/word-senza-segreti/lezione-4.pdf",
+      "t": "Intestazione, piè di pagina e numerazione delle pagine",
+      "testo": "<p>I documenti di più pagine hanno bisogno di due compagni discreti: l'intestazione in alto (titolo del documento, nome dell'attività) e il piè di pagina in basso (numero di pagina, data). Si impostano una volta sola e Word li ripete su tutte le pagine: è la differenza tra un fascicolo amatoriale e uno che si può consegnare a un ufficio.</p><p>Per procedere, segui questi passi:</p><ol><li>Fai doppio clic nella parte alta della pagina per aprire l'intestazione e scrivi titolo del documento e, se serve, nome e località dell'attività.</li><li>Fai doppio clic in basso per il piè di pagina e inserisci il numero di pagina da Inserisci > Numero di pagina: Word aggiorna i numeri da solo se aggiungi pagine.</li><li>Aggiungi nel piè di pagina la data del documento o la dicitura «Pagina» seguita dal numero automatico, mai scritto a mano pagina per pagina.</li><li>Per la prima pagina diversa (per esempio una copertina senza numeri) usa l'opzione «Diversa per la prima pagina» nelle impostazioni di intestazione.</li><li>Chiudi intestazione e piè di pagina con doppio clic sul testo centrale e controlla l'anteprima di stampa prima di stampare tutto il fascicolo.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>L'amministratore di un condominio prepara la relazione annuale di dodici pagine per l'assemblea. Imposta in alto «Condominio Via Roma 12 — Relazione 2026» e in basso i numeri di pagina automatici. Durante l'assemblea, quando dice «guardate a pagina 7», tutti trovano subito il punto giusto: dodici pagine ordinate valgono più di qualsiasi discorso.</p></div><p><strong>Errori da evitare:</strong> scrivere i numeri di pagina a mano nel testo (alla prima pagina aggiunta sono tutti sbagliati), mettere nell'intestazione troppe informazioni che rubano spazio al documento, dimenticare la data nei documenti che avranno versioni successive.</p><p>Un consiglio in più: Per i documenti che aggiorni nel tempo, scrivi nel piè di pagina anche la versione, per esempio «Versione del 15 gennaio 2027»: in una riunione, tutti capiscono subito se stanno leggendo la copia giusta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Intestazione e piè di pagina si impostano una volta e valgono per tutto il documento.</li><li>I numeri di pagina vanno sempre inseriti con il comando automatico.</li><li>Titolo in alto, pagina e data in basso: il fascicolo diventa professionale.</li></ul></div>"
+    },
+    { "video": "video-lezioni/word-senza-segreti/lezione-5.mp4", "pdf": "pdf-lezioni/word-senza-segreti/lezione-5.pdf",
+      "t": "Correggere, trovare errori e usare il controllo ortografico",
+      "testo": "<p>Anche il documento più curato nasconde refusi: una doppia mancata, uno spazio di troppo, un nome scritto in due modi. Word ti aiuta con il controllo ortografico (le sottolineature rosse e blu) e con lo strumento Trova e sostituisci, che corregge lo stesso errore in tutto il documento con un clic. Usarli prima di inviare fa la differenza tra dilettante e professionista.</p><p>Per procedere, segui questi passi:</p><ol><li>Presta attenzione alle sottolineature: rosse per possibili errori di ortografia, blu per grammatica e stile; fai clic destro sulla parola per vedere i suggerimenti.</li><li>Aggiungi al dizionario i nomi propri che usi sempre (il tuo cognome, il nome dell'attività, i paesi vicini): Word smetterà di segnalarli come errori.</li><li>Usa Ctrl+F per trovare una parola in tutto il documento e controllare che sia scritta sempre allo stesso modo, specie nomi e cognomi dei clienti.</li><li>Con Trova e sostituisci (Ctrl+H) correggi in un colpo solo un errore ripetuto, per esempio un cognome scritto male in tutto un contratto.</li><li>Prima dell'invio, rileggi il documento ad alta voce o stampato: l'occhio sullo schermo perdona errori che sulla carta saltano subito all'occhio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un preventivo per un cliente di cognome «Lo Cascio» viene scritto tre volte come «Lo Cassio». Con Trova e sostituisci il negoziante corregge tutte le occorrenze in cinque secondi, prima di inviare il PDF. Il cliente riceve un documento col suo nome giusto ovunque: un dettaglio piccolo che dice molto sulla cura del lavoro.</p></div><p><strong>Errori da evitare:</strong> ignorare tutte le sottolineature rosse perché «tanto si capisce», sostituire una parola corta in tutto il documento senza controllare (può finire dentro altre parole), fidarsi solo del correttore automatico per i nomi propri, che lui non conosce.</p><p>Un consiglio in più: Tieni una lista personale degli errori che fai più spesso — per te potrebbero essere «qual è» con l'apostrofo o «un pò» con l'accento — e cercali con Ctrl+F in ogni documento importante prima di inviarlo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Rosso è ortografia, blu è grammatica: le sottolineature si leggono, non si ignorano.</li><li>Trova e sostituisci corregge lo stesso errore ovunque, in un colpo solo.</li><li>Nomi e cognomi dei clienti si verificano sempre due volte.</li></ul></div>"
+    },
+    { "video": "video-lezioni/word-senza-segreti/lezione-6.mp4", "pdf": "pdf-lezioni/word-senza-segreti/lezione-6.pdf",
+      "t": "Da Word al PDF: inviare, stampare e archiviare",
+      "testo": "<p>Un documento è finito solo quando arriva bene a destinazione: per email si manda in PDF (così nessuno lo modifica e si vede uguale su ogni telefono), per la stampa si controlla l'anteprima, per l'archivio si salva con nome e data chiari. Questa lezione chiude il cerchio: dal file sul tuo computer al documento consegnato e ritrovabile.</p><p>Per procedere, segui questi passi:</p><ol><li>Esporta in PDF con File > Salva con nome e formato PDF (oppure File > Esporta): il PDF conserva caratteri e impaginazione su qualsiasi dispositivo.</li><li>Invia sempre il PDF, non il file Word, quando il documento non deve essere modificato: lettere, preventivi, avvisi e contratti firmati.</li><li>Prima di stampare apri l'anteprima di stampa (Ctrl+P) e controlla margini, pagine e che nessun titolo resti solo in fondo alla pagina precedente.</li><li>Scegli stampa fronte-retro per i fascicoli lunghi e scala «Adatta alla pagina» solo se il documento esce tagliato: meglio sistemare i margini.</li><li>Archivia il PDF inviato nella stessa cartella del file Word, con lo stesso nome più la data di invio: tra un anno saprai esattamente cosa hai mandato e quando.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una piccola attività invia il preventivo per un sito web: file Word curato, esportato in PDF, controllato in anteprima e mandato per email col nome «Preventivo sito — Negozio Aurora — 2027-01-02.pdf». Il cliente lo apre dal telefono, lo legge perfettamente e lo firma. La copia archiviata in cartella permette, a distanza di mesi, di ritrovare in dieci secondi prezzi e condizioni promesse.</p></div><p><strong>Errori da evitare:</strong> inviare il file Word modificabile per un preventivo (prezzi e clausole possono cambiare senza che tu lo sappia), stampare senza anteprima scoprendo a stampa finita che manca una pagina, archiviare solo il PDF e buttare il Word: alla prima modifica dovrai riscrivere tutto.</p><p>Un consiglio in più: Adotta la regola dei due file: per ogni documento importante tieni il Word (per modificarlo) e il PDF (per come è stato inviato). Due file con lo stesso nome, due formati: l'archivio perfetto per chi lavora da solo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Per inviare si usa il PDF: si vede uguale ovunque e non si modifica.</li><li>L'anteprima di stampa si controlla sempre prima di stampare.</li><li>Word per modificare, PDF per consegnare: si archiviano entrambi.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Qual è il primo passo giusto quando apri un documento nuovo?",
+      "opzioni": [
+        "Sistemare subito colori ed effetti",
+        "Scrivere tutto il testo e salvare subito con un nome chiaro",
+        "Stampare una pagina di prova"
+      ],
+      "corretta": 1,
+      "perche": "Testo prima, forma dopo; il salvataggio con nome chiaro evita perdite e confusione."
+    },
+    {
+      "q": "Quale dimensione è adatta per il testo normale di una lettera?",
+      "opzioni": [
+        "Dimensione 8",
+        "Dimensione 11 o 12",
+        "Dimensione 20"
+      ],
+      "corretta": 1,
+      "perche": "11-12 è la misura leggibile standard per il corpo del testo; i titoli stanno a 14-16."
+    },
+    {
+      "q": "Quando si usa l'elenco numerato invece di quello puntato?",
+      "opzioni": [
+        "Quando l'ordine dei punti conta, come passaggi e scadenze",
+        "Sempre, perché è più bello",
+        "Solo nei documenti lunghi"
+      ],
+      "corretta": 0,
+      "perche": "Il numerato indica una sequenza: se l'ordine non conta basta l'elenco puntato."
+    },
+    {
+      "q": "Per prezzi e quantità ripetuti, cosa conviene usare?",
+      "opzioni": [
+        "Un paragrafo lungo",
+        "Una tabella con intestazioni",
+        "Solo grassetto a caso"
+      ],
+      "corretta": 1,
+      "perche": "La tabella con colonne e intestazioni rende prezzi e quantità confrontabili a colpo d'occhio."
+    },
+    {
+      "q": "Come si inseriscono correttamente i numeri di pagina?",
+      "opzioni": [
+        "A mano, pagina per pagina",
+        "Con il comando automatico Numero di pagina nel piè di pagina",
+        "Solo sulla prima pagina"
+      ],
+      "corretta": 1,
+      "perche": "Il numero automatico si aggiorna da solo quando il documento cresce o si accorcia."
+    },
+    {
+      "q": "Cosa segnala una sottolineatura rossa in Word?",
+      "opzioni": [
+        "Un possibile errore di ortografia",
+        "Una parola da stampare in rosso",
+        "Un collegamento a internet"
+      ],
+      "corretta": 0,
+      "perche": "Rosso = ortografia da verificare; blu = suggerimenti di grammatica e stile."
+    },
+    {
+      "q": "A cosa serve Trova e sostituisci (Ctrl+H)?",
+      "opzioni": [
+        "A cercare immagini su internet",
+        "A correggere lo stesso errore in tutto il documento in un colpo solo",
+        "A cambiare stampante"
+      ],
+      "corretta": 1,
+      "perche": "Sostituisce tutte le occorrenze di una parola o frase, per esempio un cognome scritto male."
+    },
+    {
+      "q": "In quale formato conviene inviare un preventivo per email?",
+      "opzioni": [
+        "Nel file Word modificabile",
+        "In PDF",
+        "In una foto dello schermo"
+      ],
+      "corretta": 1,
+      "perche": "Il PDF si vede uguale su ogni dispositivo e non può essere modificato dal destinatario."
+    },
+    {
+      "q": "Cosa fai prima di stampare un fascicolo di più pagine?",
+      "opzioni": [
+        "Controllo l'anteprima di stampa",
+        "Stampo subito due copie",
+        "Chiudo il documento"
+      ],
+      "corretta": 0,
+      "perche": "L'anteprima mostra margini, pagine mancanti e titoli orfani prima di sprecare carta."
+    },
+    {
+      "q": "Qual è la regola dei due file per l'archivio?",
+      "opzioni": [
+        "Tenere solo il PDF e cancellare il resto",
+        "Tenere il Word per le modifiche e il PDF per come è stato inviato",
+        "Tenere dieci copie con nomi diversi"
+      ],
+      "corretta": 1,
+      "perche": "Word e PDF con lo stesso nome: uno si modifica, l'altro testimonia cosa è stato consegnato."
+    }
+  ]
+},
+{
+  "id": "excel-vita-quotidiana",
+  "area": "informatica-pc",
+  "stato": "attivo",
+  "titolo": "Excel per la vita di tutti i giorni",
+  "livello": "Base",
+  "descrizione": "I fogli di calcolo spiegati con esempi di casa: bilancio familiare, lista della spesa con i totali, scadenze e piccole raccolte di dati. Celle, somme automatiche, formule semplici, ordinamento e stampa: quanto basta per far fare i conti al computer invece che alla calcolatrice.",
+  "lezioni": [
+    { "video": "video-lezioni/excel-vita-quotidiana/lezione-1.mp4", "pdf": "pdf-lezioni/excel-vita-quotidiana/lezione-1.pdf",
+      "t": "Celle, righe e colonne: la mappa del foglio",
+      "testo": "<p>Un foglio di calcolo è una griglia ordinata: le colonne hanno lettere (A, B, C), le righe hanno numeri (1, 2, 3) e ogni casella — la cella — ha un indirizzo, come B4. Dentro le celle puoi scrivere testi, numeri e date, e il foglio li tratta in modi diversi: capire questa mappa è il primo passo per non aver più paura di Excel.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri Excel e osserva la griglia: individua la barra della formula in alto, dove si vede e si modifica il contenuto della cella selezionata.</li><li>Fai clic su alcune celle e guarda il loro indirizzo nella casella Nome in alto a sinistra: A1 è la prima cella, C5 è colonna C, riga 5.</li><li>Scrivi nella prima riga le intestazioni delle tue colonne (per esempio Data, Descrizione, Importo) e sotto, una riga per ogni voce.</li><li>Distingui i tipi di contenuto: i testi si allineano a sinistra, i numeri a destra, le date vengono riconosciute se scritte come 02/01/2027.</li><li>Salva il file con nome chiaro e formato Excel: da qui in poi lavorerai sempre sullo stesso foglio, aggiungendo righe.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Per tenere i conti di casa, apri un foglio e scrivi tre intestazioni: Data, Descrizione, Importo. Ogni spesa diventa una riga: «02/01/2027, Spesa supermercato, 64,50». Dopo un mese hai una tabella ordinata e leggibile, non più un quaderno di appunti sparsi: è il punto di partenza di ogni bilancio familiare fatto bene.</p></div><p><strong>Errori da evitare:</strong> scrivere numeri e testo nella stessa cella («64 euro spesa») perché Excel non può sommare parole, usare più righe per la stessa voce, lasciare righe vuote in mezzo alla tabella perché l'ordinamento poi si spezza.</p><p>Un consiglio in più: Pensa al foglio come a un registro: una riga per ogni fatto, una colonna per ogni tipo di informazione. Se rispetti questa regola semplice, il foglio resta utile per anni.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni cella ha un indirizzo: lettera della colonna e numero della riga.</li><li>Una riga per voce, una colonna per tipo di dato: è la regola d'oro.</li><li>Numeri puri nelle celle: le parole impediscono i calcoli.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-vita-quotidiana/lezione-2.mp4", "pdf": "pdf-lezioni/excel-vita-quotidiana/lezione-2.pdf",
+      "t": "La somma automatica e le prime formule",
+      "testo": "<p>La potenza di Excel è una: fa i conti lui. Con la somma automatica totalizzi una colonna in due clic, e con tre formule semplici — SOMMA, MEDIA, CONTA.PIÙ in versione base — rispondi a domande come «quanto ho speso questo mese?» o «qual è la spesa media?». Le formule iniziano sempre con il segno uguale e si aggiornano da sole quando cambi i numeri.</p><p>Per procedere, segui questi passi:</p><ol><li>Seleziona la cella sotto una colonna di numeri e premi il pulsante Somma automatica (Σ) nella scheda Home: Excel propone l'intervallo e tu confermi con Invio.</li><li>Scrivi a mano la tua prima formula: =SOMMA(C2:C31) somma tutti gli importi dalla riga 2 alla riga 31 della colonna C.</li><li>Calcola la media con =MEDIA(C2:C31) per sapere la spesa media per uscita o per settimana.</li><li>Conta le voci con =CONTA.NUMERI(C2:C31) oppure conta le righe di testo con CONTA.VALORI nella colonna delle descrizioni.</li><li>Cambia un importo qualsiasi e osserva: totale e media si aggiornano da soli. È questa la magia da sfruttare ogni giorno.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Nel foglio delle spese di casa, sotto la colonna Importo scrivi =SOMMA e ottieni il totale del mese: 1.240 euro. Con =MEDIA scopri che ogni spesa al supermercato vale in media 58 euro. Due formule e già sai due cose vere sulle tue abitudini, senza calcolatrice e senza errori di trascrizione.</p></div><p><strong>Errori da evitare:</strong> scrivere i totali a mano con la calcolatrice (al primo numero cambiato il totale è già sbagliato), dimenticare il segno uguale all'inizio della formula, sommare anche la riga delle intestazioni se contiene numeri scritti come testo.</p><p>Un consiglio in più: Non imparare formule a memoria: impara il gesto. Seleziona la colonna, guarda il pulsante Somma automatica e lascia che sia Excel a proporre: correggere una proposta è più facile che partire da zero.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni formula inizia con il segno uguale e si aggiorna da sola.</li><li>SOMMA totalizza, MEDIA fa la media, CONTA conta le voci.</li><li>Mai totali scritti a mano: li deve calcolare il foglio.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-vita-quotidiana/lezione-3.mp4", "pdf": "pdf-lezioni/excel-vita-quotidiana/lezione-3.pdf",
+      "t": "Il bilancio di casa: entrate, uscite e categorie",
+      "testo": "<p>Un bilancio familiare utile non è un foglio pieno di numeri, ma tre risposte chiare: quanto entra, quanto esce, dove vanno i soldi. Con due colonne in più — Tipo (entrata/uscita) e Categoria (spesa, bollette, auto, svago) — il foglio delle spese diventa uno strumento per decidere, non solo per registrare.</p><p>Per procedere, segui questi passi:</p><ol><li>Aggiungi al foglio spese le colonne Tipo e Categoria e compila ogni riga con costanza: la categoria si sceglie da un elenco fisso di cinque-sei voci, sempre le stesse.</li><li>A fine mese filtra per categoria (seleziona la tabella e usa Dati > Filtro) e somma le uscite di ciascuna categoria per vedere dove vanno i soldi.</li><li>Crea un piccolo riepilogo in un secondo foglio: Entrate totali, Uscite totali, Differenza; collegalo alle somme del primo foglio con formule come =SOMMA(Foglio1!C2:C100).</li><li>Confronta due mesi affiancati: la categoria che cresce senza motivo è la prima da guardare, non quella che costa di più in assoluto.</li><li>Fissa un tetto realistico per le categorie flessibili (svago, uscite) e colora di rosso la cella quando il totale lo supera: il foglio ti avvisa prima del conto corrente.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una famiglia scopre dal bilancio che la categoria «uscite e svago» è passata da 180 a 340 euro in due mesi, mentre le bollette sono stabili. Non servono sacrifici enormi: fissano un tetto di 250 euro e lo controllano ogni settimana sul foglio. Dopo tre mesi la differenza tra entrate e uscite torna positiva, senza rinunce drastiche.</p></div><p><strong>Errori da evitare:</strong> creare venti categorie diverse (alla fine non si capisce più nulla), registrare le spese solo quando ci si ricorda (il bilancio diventa una bugia gentile), guardare solo il totale senza le categorie, che sono quelle che permettono di decidere.</p><p>Un consiglio in più: Registra le spese la sera stessa, in due minuti, magari fotografando gli scontrini durante il giorno. Un bilancio aggiornato poco ma sempre batte un bilancio perfetto fatto una volta l'anno.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Entrate, uscite e categorie: tre risposte, non cento numeri.</li><li>Poche categorie, sempre le stesse, rendono i mesi confrontabili.</li><li>Il riepilogo con la differenza dice se il mese chiude in positivo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-vita-quotidiana/lezione-4.mp4", "pdf": "pdf-lezioni/excel-vita-quotidiana/lezione-4.pdf",
+      "t": "Ordinare, filtrare e trovare quello che cerchi",
+      "testo": "<p>Quando le righe diventano cento, scorrere a mano non basta più: Excel sa ordinare (per data, per importo, in ordine alfabetico) e filtrare (mostrare solo le righe che ti interessano). Sono le due funzioni che trasformano un elenco lungo in uno strumento di consultazione veloce, per spese, contatti e scadenze.</p><p>Per procedere, segui questi passi:</p><ol><li>Seleziona una cella dentro la tabella e usa Dati > Ordina: scegli la colonna (Data o Importo) e l'ordine crescente o decrescente.</li><li>Attiva i filtri con Dati > Filtro: compaiono freccine sulle intestazioni per mostrare solo una categoria, un mese o un tipo di movimento.</li><li>Usa Trova (Ctrl+F) per cercare una parola in tutto il foglio, per esempio il nome di un negozio o di una bolletta.</li><li>Per le scadenze, ordina per data crescente: le prossime da pagare salgono in cima e non sfuggono più.</li><li>Prima di ordinare, assicurati che ogni riga sia completa: righe mezze vuote si separano dai loro dati e creano confusione.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Devi ritrovare quanto hai pagato di bolletta della luce a settembre. Nel foglio spese attivi il filtro sulla categoria «Bollette», poi trovi «Enel settembre» con Ctrl+F in tre secondi: importo e data sono lì, senza sfogliare estratti conto e cassetti. Lo stesso gesto funziona per garanzie, pagamenti e appuntamenti annotati nel foglio.</p></div><p><strong>Errori da evitare:</strong> ordinare una sola colonna lasciando ferme le altre (i dati si mescolano e le righe si rompono: Excel chiede sempre di espandere la selezione, e va fatto), filtrare e poi dimenticare il filtro attivo credendo che i dati siano spariti, scrivere la stessa voce in modi diversi che il filtro considera cose diverse.</p><p>Un consiglio in più: Scrivi le voci sempre con le stesse parole: «Bolletta luce» sempre uguale, mai una volta «luce», una «Enel», una «bolletta energia». I filtri premiano la costanza e puniscono le varianti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ordina per data o importo, filtra per categoria: l'elenco si consulta in secondi.</li><li>Quando ordini, espandi sempre la selezione a tutta la riga.</li><li>Voci scritte sempre uguali: i filtri funzionano solo con parole costanti.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-vita-quotidiana/lezione-5.mp4", "pdf": "pdf-lezioni/excel-vita-quotidiana/lezione-5.pdf",
+      "t": "Grafici semplici e stampa del foglio",
+      "testo": "<p>Un grafico vale più di dieci colonne quando devi far capire un andamento: le spese che salgono, i mesi in cui si risparmia. Excel crea grafici in due clic dai dati selezionati. E quando il foglio va stampato o mandato in PDF, l'anteprima e l'orientamento giusto evitano le classiche stampe tagliate a metà tabella.</p><p>Per procedere, segui questi passi:</p><ol><li>Seleziona le intestazioni e i totali da mostrare, poi Inserisci > Grafico: per confrontare categorie usa il grafico a colonne, per l'andamento nel tempo usa le linee.</li><li>Dai al grafico un titolo chiaro («Spese per categoria — gennaio 2027») e controlla che assi e numeri si leggano senza lente.</li><li>Non mettere troppi dati in un grafico: un grafico risponde a una domanda sola; per un'altra domanda fai un secondo grafico.</li><li>Per la stampa apri l'anteprima (Ctrl+P), scegli orientamento orizzontale per le tabelle larghe e «Adatta foglio a una pagina» solo se la tabella è di poco più larga.</li><li>Ripeti le intestazioni in stampa con Layout > Stampa titoli, così ogni pagina stampata mostra le intestazioni delle colonne.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Per la riunione di famiglia di fine anno, prepari un grafico a colonne con le spese per categoria dei dodici mesi: si vede subito che dicembre pesa il doppio di febbraio e che l'auto è la seconda voce. La discussione sulle spese del 2027 parte dai dati veri, non dalle impressioni: è il modo più pacifico di parlare di soldi in famiglia.</p></div><p><strong>Errori da evitare:</strong> grafici con dieci categorie e colori casuali che non si distinguono, stampare senza anteprima e scoprire la tabella tagliata, ingrandire un grafico piccolo invece di selezionare meno dati e rifarlo pulito.</p><p>Un consiglio in più: Stampa il riepilogo mensile e appendilo in cucina o conservalo in una cartellina: un foglio al mese, a fine anno hai la storia economica della famiglia in dodici pagine chiare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Colonne per confrontare categorie, linee per gli andamenti nel tempo.</li><li>Un grafico risponde a una domanda sola: semplice e con titolo chiaro.</li><li>Anteprima e orientamento si controllano sempre prima di stampare.</li></ul></div>"
+    },
+    { "video": "video-lezioni/excel-vita-quotidiana/lezione-6.mp4", "pdf": "pdf-lezioni/excel-vita-quotidiana/lezione-6.pdf",
+      "t": "Fogli multipli, protezione e copie di sicurezza",
+      "testo": "<p>Quando un foglio cresce, conviene dividerlo: un foglio per mese, oppure uno per argomento (Spese, Scadenze, Contatti), nella stessa cartella di lavoro. Aggiungi due abitudini da professionista: proteggere le celle con le formule, così non le cancelli per sbaglio, e tenere una copia di sicurezza del file, perché un foglio di mesi di dati vale oro.</p><p>Per procedere, segui questi passi:</p><ol><li>Crea nuovi fogli con il pulsante + in basso e rinominali con doppio clic sulla linguetta: Gennaio, Febbraio, oppure Spese, Scadenze, Auto.</li><li>Collega i fogli tra loro con formule di richiamo, per esempio il riepilogo annuale che somma i totali mensili: =Gennaio!C40+Febbraio!C40.</li><li>Proteggi le celle con le formule: seleziona le celle di inserimento, sbloccale da Formato celle > Protezione, poi attiva Revisione > Proteggi foglio.</li><li>Salva una copia di sicurezza ogni mese in una cartella diversa o su una chiavetta, con la data nel nome: «Bilancio casa 2027-01 copia».</li><li>Prima di modifiche importanti, duplica il foglio (clic destro sulla linguetta > Sposta o copia > Crea copia): se la modifica riesce male, l'originale è intatto.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il foglio delle scadenze di casa contiene bollette, assicurazioni, revisione auto e visite mediche: un anno di promemoria. Un clic sbagliato cancella una formula, ma la copia di sicurezza del mese prima ripristina tutto in due minuti. E con il foglio protetto, le formule dei totali non si possono più cancellare per distrazione.</p></div><p><strong>Errori da evitare:</strong> tenere tutto in un unico foglio chilometrico dove non si trova più nulla, proteggere il foglio con una password e poi dimenticarla (annotala nel tuo archivio sicuro), fare la copia di sicurezza solo sullo stesso computer e nella stessa cartella dell'originale.</p><p>Un consiglio in più: Il primo giorno del mese dedica cinque minuti al rito: duplica il riepilogo, salva la copia di sicurezza e controlla le scadenze dei prossimi trenta giorni. Cinque minuti al mese proteggono un anno di conti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Un foglio per mese o per argomento, collegati da formule di richiamo.</li><li>Le celle con le formule si proteggono dagli errori accidentali.</li><li>Copia di sicurezza mensile, in un posto diverso dall'originale.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come si chiama la cella che sta nella colonna C, riga 5?",
+      "opzioni": [
+        "5C",
+        "C5",
+        "Colonna 5"
+      ],
+      "corretta": 1,
+      "perche": "L'indirizzo di una cella è lettera della colonna seguita dal numero della riga."
+    },
+    {
+      "q": "Perché nelle celle degli importi vanno scritti solo numeri?",
+      "opzioni": [
+        "Perché Excel non accetta le lettere",
+        "Perché i numeri con parole accanto non possono essere sommati dalle formule",
+        "Per risparmiare spazio"
+      ],
+      "corretta": 1,
+      "perche": "Testi come «64 euro» non sono numeri: le formule non li calcolano."
+    },
+    {
+      "q": "Con quale simbolo inizia ogni formula in Excel?",
+      "opzioni": [
+        "Con il cancelletto #",
+        "Con il segno uguale =",
+        "Con la parentesi"
+      ],
+      "corretta": 1,
+      "perche": "Il segno uguale dice a Excel che deve calcolare, non solo scrivere."
+    },
+    {
+      "q": "Cosa calcola la formula =MEDIA(C2:C31)?",
+      "opzioni": [
+        "Il valore più alto",
+        "La media dei valori da C2 a C31",
+        "Il numero delle celle vuote"
+      ],
+      "corretta": 1,
+      "perche": "MEDIA restituisce la media aritmetica dell'intervallo indicato."
+    },
+    {
+      "q": "Qual è la regola d'oro per costruire una tabella?",
+      "opzioni": [
+        "Una riga per voce e una colonna per tipo di informazione",
+        "Tutto in una colonna sola",
+        "Righe vuote tra un gruppo e l'altro"
+      ],
+      "corretta": 0,
+      "perche": "Righe uniformi e colonne omogenee permettono somme, filtri e ordinamenti corretti."
+    },
+    {
+      "q": "A cosa servono le categorie nel bilancio di casa?",
+      "opzioni": [
+        "A colorare il foglio",
+        "A scoprire dove vanno i soldi e decidere dove correggere",
+        "A riempire più colonne"
+      ],
+      "corretta": 1,
+      "perche": "Senza categorie vedi solo il totale; con le categorie vedi le cause."
+    },
+    {
+      "q": "Cosa devi fare quando Excel, ordinando, chiede di espandere la selezione?",
+      "opzioni": [
+        "Rifiutare sempre",
+        "Espanderla, così ogni riga resta unita ai suoi dati",
+        "Cancellare le altre colonne"
+      ],
+      "corretta": 1,
+      "perche": "Ordinare una colonna sola mescolerebbe i dati tra righe diverse."
+    },
+    {
+      "q": "Quale grafico conviene per confrontare le spese per categoria?",
+      "opzioni": [
+        "Grafico a linee",
+        "Grafico a colonne",
+        "Nessun grafico, solo numeri"
+      ],
+      "corretta": 1,
+      "perche": "Le colonne confrontano grandezze diverse nello stesso momento; le linee mostrano andamenti nel tempo."
+    },
+    {
+      "q": "Come si collega un totale da un altro foglio della stessa cartella?",
+      "opzioni": [
+        "Copiandolo a mano ogni volta",
+        "Con una formula di richiamo come =Gennaio!C40",
+        "Stampando entrambi i fogli"
+      ],
+      "corretta": 1,
+      "perche": "Il richiamo con nome foglio e cella aggiorna il valore automaticamente."
+    },
+    {
+      "q": "Ogni quanto conviene fare la copia di sicurezza del foglio dei conti?",
+      "opzioni": [
+        "Mai, basta l'originale",
+        "Ogni mese, in un posto diverso dall'originale",
+        "Solo quando il computer si rompe"
+      ],
+      "corretta": 1,
+      "perche": "Una copia mensile separata protegge mesi di dati da errori e guasti."
+    }
+  ]
+},
+{
+  "id": "fogli-calcolo-negozio",
+  "area": "informatica-pc",
+  "stato": "attivo",
+  "titolo": "Fogli di calcolo per il negozio: listini e conti",
+  "livello": "Intermedio",
+  "descrizione": "Excel applicato alla piccola attività: listino prezzi con IVA e margini, registro di cassa giornaliero, giacenze semplici e confronto fornitori. Formule pratiche, tabelle stampabili e controlli che fanno risparmiare tempo ed errori a chi vende ogni giorno.",
+  "lezioni": [
+    { "video": "video-lezioni/fogli-calcolo-negozio/lezione-1.mp4", "pdf": "pdf-lezioni/fogli-calcolo-negozio/lezione-1.pdf",
+      "t": "Il listino prezzi: costo, margine e prezzo finale",
+      "testo": "<p>Un listino fatto bene risponde in un secondo a tre domande: quanto mi costa, quanto ci guadagno, a quanto lo vendo. Con quattro colonne — prodotto, costo, ricarico percentuale, prezzo di vendita — il foglio calcola i prezzi da solo e, quando un fornitore alza i costi, aggiorni una cifra e tutto il listino si sistema.</p><p>Per procedere, segui questi passi:</p><ol><li>Crea le colonne: Prodotto, Costo fornitore, Ricarico %, Prezzo vendita, e una riga per prodotto con nomi sempre uguali a quelli dell'etichetta in negozio.</li><li>Calcola il prezzo con la formula =B2*(1+C2): se il costo è in B e il ricarico (per esempio 40%) in C, il prezzo esce da solo.</li><li>Formatta costi e prezzi come valuta euro e il ricarico come percentuale: Formato celle > Valuta / Percentuale, così il foglio si legge come un listino vero.</li><li>Quando un costo cambia, modifica solo la cella del costo: prezzo e margine si aggiornano e puoi ristampare solo le etichette dei prodotti cambiati.</li><li>Aggiungi la colonna Prezzo arrotondato con la funzione ARROTONDA per portare i prezzi a cifre pulite, per esempio =ARROTONDA(D2;0) per prezzi interi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un negozio di articoli per la casa riceve il nuovo listino del fornitore con aumenti del 6%. Aggiorna i costi nel foglio: i prezzi di vendita si ricalcolano con i ricarichi abituali, e in mezz'ora il titolare sa esattamente quali dieci prodotti ritoccare in etichetta e quali assorbire. Senza foglio, avrebbe passato due serate con la calcolatrice.</p></div><p><strong>Errori da evitare:</strong> calcolare i prezzi a mano e scriverli come numeri fissi (al primo aumento fornitore il listino è da rifare), applicare il ricarico sul prezzo invece che sul costo senza accorgersene, dimenticare di aggiornare le etichette in negozio dopo aver cambiato il foglio.</p><p>Un consiglio in più: Una volta al mese confronta tre prezzi del foglio con tre scontrini fornitore reali: se coincidono, il listino è vivo; se no, hai trovato l'errore prima dei clienti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Costo, ricarico e prezzo in tre colonne collegate: cambi il costo e il prezzo si aggiorna.</li><li>La formula del prezzo è costo per (1 + ricarico).</li><li>Formati valuta e percentuale rendono il foglio leggibile come un listino.</li></ul></div>"
+    },
+    { "video": "video-lezioni/fogli-calcolo-negozio/lezione-2.mp4", "pdf": "pdf-lezioni/fogli-calcolo-negozio/lezione-2.pdf",
+      "t": "IVA nel listino: prezzi con e senza imposta",
+      "testo": "<p>Chi vende al pubblico ragiona con IVA inclusa, chi compra dai fornitori ragiona con imponibile e IVA separati. Confondere i due mondi è l'errore più costoso dei piccoli listini. Questa lezione mette in chiaro scorporo e aggiunta dell'IVA con le formule giuste, per aliquote diverse e senza mai sbagliare un prezzo.</p><p>Per procedere, segui questi passi:</p><ol><li>Ricorda la regola: prezzo con IVA = imponibile × (1 + aliquota); imponibile = prezzo con IVA ÷ (1 + aliquota). Per il 22%: moltiplica per 1,22 o dividi per 1,22.</li><li>Aggiungi al listino la colonna Aliquota IVA per prodotto: alimentari, servizi e altri beni possono avere aliquote diverse (22%, 10%, 4%).</li><li>Calcola lo scorporo con la formula =PrezzoIvato/1,22 per l'aliquota ordinaria e adatta il divisore all'aliquota della riga, per esempio /1,10 o /1,04.</li><li>Crea le colonne Prezzo IVA inclusa (quello per il cliente) e Imponibile (quello per i tuoi conti): entrambe visibili, mai mescolate nella stessa colonna.</li><li>Controlla un prezzo a campione con la calcolatrice del telefono: le formule si verificano sempre su almeno una riga prima di fidarsi di tutto il foglio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un B&B vende anche prodotti tipici: olio (IVA 4%), vino (22%) e pernottamenti (10%). Nel foglio listino ogni riga ha la sua aliquota e le due colonne prezzo/imponibile: a fine mese, il riepilogo per aliquota è già pronto per il commercialista, senza rifare i conti dalle ricevute una per una.</p></div><p><strong>Errori da evitare:</strong> applicare il 22% a tutto «per semplicità», scorporare l'IVA sottraendo il 22% dal prezzo (matematicamente sbagliato: si divide per 1,22), scrivere prezzi ivati e imponibili nella stessa colonna senza distinguerli.</p><p>Un consiglio in più: Tieni in cima al foglio una mini-tabella delle aliquote che usi davvero, con due esempi già calcolati: quando hai un dubbio, confronti il tuo prezzo con l'esempio invece di rifare la teoria.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Per aggiungere l'IVA si moltiplica per 1,22; per scorporarla si divide per 1,22.</li><li>Ogni prodotto ha la sua aliquota: 22%, 10% o 4% secondo il tipo.</li><li>Prezzo al cliente e imponibile vivono in colonne separate.</li></ul></div>"
+    },
+    { "video": "video-lezioni/fogli-calcolo-negozio/lezione-3.mp4", "pdf": "pdf-lezioni/fogli-calcolo-negozio/lezione-3.pdf",
+      "t": "Registro di cassa giornaliero: chiudere la giornata in dieci minuti",
+      "testo": "<p>Il registro di cassa non è burocrazia: è il modo per sapere, ogni sera, se la giornata è andata bene e se il contante in cassa corrisponde ai conti. Un foglio semplice con entrate per tipo di pagamento e uscite del giorno trasforma la chiusura in un rito di dieci minuti che previene errori e discussioni.</p><p>Per procedere, segui questi passi:</p><ol><li>Crea il foglio Mese con una riga per giorno e le colonne: Contanti, Carte/POS, Bonifici, Uscite del giorno, Totale giorno.</li><li>Calcola il totale giornaliero con =SOMMA sulle colonne dei pagamenti meno le uscite, e il totale del mese in fondo alla colonna.</li><li>Ogni sera conta il contante fisico e scrivilo in una colonna Contanti contati: la differenza con il contante atteso deve essere zero o spiegata in una nota.</li><li>Annota nelle note le voci particolari (un reso, un acconto, una spesa imprevista): tra un mese, la nota vale più del numero.</li><li>Confronta a fine settimana il totale POS del foglio con l'estratto del terminale: gli scostamenti piccoli si trovano subito, quelli vecchi diventano misteri.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una merceria chiude ogni sera col foglio cassa: il venerdì il contante contato è 35 euro sotto l'atteso. Nella nota del giorno trova «reso cliente pagato in contanti» che aveva dimenticato di registrare come uscita: differenza spiegata in un minuto. Senza registro, quei 35 euro sarebbero diventati un sospetto lungo un mese.</p></div><p><strong>Errori da evitare:</strong> ricostruire la cassa a fine settimana andando a memoria, mescolare spese personali e del negozio nello stesso conteggio, non segnare i resi e gli acconti che sono le prime cause di differenze in cassa.</p><p>Un consiglio in più: Chiudi la cassa sempre alla stessa ora e nello stesso modo, come si chiude la serranda: abitudine breve e regolare. Se salti una sera, recupera la mattina dopo con gli scontrini, mai a memoria dopo tre giorni.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Una riga per giorno, colonne per tipo di pagamento e uscite.</li><li>Contante contato e contante atteso devono coincidere o avere una nota.</li><li>Il confronto settimanale col POS trova gli errori quando sono piccoli.</li></ul></div>"
+    },
+    { "video": "video-lezioni/fogli-calcolo-negozio/lezione-4.mp4", "pdf": "pdf-lezioni/fogli-calcolo-negozio/lezione-4.pdf",
+      "t": "Giacenze semplici: sapere cosa hai senza magazzino complicato",
+      "testo": "<p>Per una piccola attività non serve un gestionale costoso: serve sapere quanti pezzi hai dei prodotti principali e quando riordinare. Un foglio giacenze con quantità iniziale, entrate, uscite e rimanenza calcolata in automatico dà esattamente questo, a patto di aggiornarlo con regolarità e onestà.</p><p>Per procedere, segui questi passi:</p><ol><li>Crea le colonne: Prodotto, Giacenza iniziale, Entrati, Usciti, Rimanenza; la rimanenza è una formula: =Iniziale+Entrati-Usciti.</li><li>Imposta una colonna Soglia minima per prodotto: quando la rimanenza scende sotto la soglia, il prodotto va riordinato.</li><li>Evidenzia automaticamente le righe sotto soglia con la formattazione condizionale (Home > Formattazione condizionale > Regole evidenziazione): il foglio «si accende» dove serve ordinare.</li><li>Aggiorna entrate e uscite a fine giornata dai documenti (fatture fornitore e vendite del giorno), non a memoria a fine settimana.</li><li>Una volta al mese fai un conteggio fisico dei dieci prodotti principali e correggi la giacenza iniziale: il foglio deve dire la verità, non avere ragione.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un piccolo negozio di detersivi scopre dalla formattazione condizionale che tre prodotti sono sotto soglia il lunedì mattina: l'ordine parte subito e arriva giovedì, prima del weekend di vendite. Prima del foglio, gli stessi prodotti finivano il sabato con scaffale vuoto e clienti persi.</p></div><p><strong>Errori da evitare:</strong> aggiornare le giacenze «quando c'è tempo» (cioè mai), tenere nel foglio anche prodotti che non tratti più da anni, non fare mai il conteggio fisico di verifica: un foglio mai confrontato con gli scaffali diventa fantasia.</p><p>Un consiglio in più: Comincia dai venti prodotti che vendi di più: la regola dell'80/20 vale anche in magazzino. Venti righe aggiornate bene battono duecento righe abbandonate.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Rimanenza = iniziale + entrati − usciti: la calcola la formula, non tu.</li><li>La soglia minima e la formattazione condizionale segnalano quando riordinare.</li><li>Conteggio fisico mensile dei prodotti principali: il foglio deve dire la verità.</li></ul></div>"
+    },
+    { "video": "video-lezioni/fogli-calcolo-negozio/lezione-5.mp4", "pdf": "pdf-lezioni/fogli-calcolo-negozio/lezione-5.pdf",
+      "t": "Confrontare i fornitori con numeri veri",
+      "testo": "<p>Scegliere un fornitore a sensazione costa caro: prezzi, spese di trasporto, quantità minime e tempi cambiano il costo reale di ogni pezzo. Una piccola tabella di confronto, aggiornata una volta a stagione, mostra il costo effettivo per prodotto e trasforma la trattativa in una conversazione con i numeri in mano.</p><p>Per procedere, segui questi passi:</p><ol><li>Crea una tabella con un fornitore per colonna e le righe: prezzo prodotto, trasporto, quantità minima, tempi di consegna, condizioni di pagamento.</li><li>Calcola il costo reale per pezzo: =(Prezzo×Quantità + Trasporto)/Quantità, perché il trasporto spalato sui pezzi cambia le classifiche.</li><li>Aggiungi una riga di giudizio non numerico (affidabilità, assistenza, resi facili) con voti da 1 a 5: il più economico che non consegna non è economico.</li><li>Aggiorna la tabella a ogni cambio listino e prima degli ordini grandi di stagione: i confronti vecchi di due anni ingannano.</li><li>Usa la tabella in trattativa con educazione: «con il trasporto, da voi pago 4,10 a pezzo contro 3,85: dove possiamo avvicinarci?» è una frase che i numeri rendono forte.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un bar confronta due fornitori di caffè: il secondo sembra più caro di 40 centesimi al chilo, ma ha trasporto gratuito e consegna in 48 ore. Il costo reale per chilo, calcolato nel foglio, è quasi uguale, e la consegna rapida evita le scorte enormi: la scelta diventa ragionata, non istintiva, e il titolare lo spiega anche al socio con una tabella di cinque righe.</p></div><p><strong>Errori da evitare:</strong> confrontare solo il prezzo di listino ignorando trasporto e minimi, cambiare fornitore a ogni piccola differenza perdendo continuità e assistenza, tenere i confronti nella testa invece che nel foglio dove restano e si aggiornano.</p><p>Un consiglio in più: Rinnova il confronto una volta a stagione, in un pomeriggio tranquillo: è il lavoro di un'ora che fa risparmiare per tre mesi, e i fornitori rispettano chi arriva con i numeri pronti.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il costo reale include il trasporto diviso per i pezzi.</li><li>Prezzo, tempi, minimi e affidabilità: il confronto è completo solo con tutto.</li><li>La tabella aggiornata rende la trattativa concreta e rispettata.</li></ul></div>"
+    },
+    { "video": "video-lezioni/fogli-calcolo-negozio/lezione-6.mp4", "pdf": "pdf-lezioni/fogli-calcolo-negozio/lezione-6.pdf",
+      "t": "Stampare listini e riepiloghi che si leggono in negozio",
+      "testo": "<p>Un listino o un riepilogo servono se si leggono bene dove vengono usati: in vetrina, al banco, in magazzino. Caratteri troppo piccoli e tabelle tagliate li rendono inutili. Questa lezione cura stampa e aspetto del foglio: griglie, intestazioni ripetute, anteprima e formati giusti per ogni uso.</p><p>Per procedere, segui questi passi:</p><ol><li>Imposta l'area di stampa (Layout > Area di stampa) per stampare solo la tabella utile, senza colonne di lavoro e appunti.</li><li>Ripeti la riga delle intestazioni su ogni pagina stampata con Stampa titoli, così i listini lunghi restano leggibili pagina per pagina.</li><li>Scegli caratteri grandi per i listini da banco (almeno 12-14) e orientamento orizzontale per le tabelle larghe; verifica tutto in anteprima.</li><li>Esporta in PDF il listino da mandare ai clienti via WhatsApp o email: il PDF non si modifica e si legge uguale su ogni telefono.</li><li>Scrivi in calce al listino stampato la data di aggiornamento: un listino senza data, dopo un mese, non si sa se è quello giusto.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il listino primavera del negozio viene stampato in dodici pagine: intestazioni ripetute, data in calce e prezzi in carattere 13. Una copia al banco, una in magazzino e il PDF ai clienti abituali su WhatsApp. Quando a maggio cambia un fornitore, si ristampano solo le due pagine toccate, indicate dalla data e dal confronto col foglio.</p></div><p><strong>Errori da evitare:</strong> stampare l'intero foglio con colonne di calcolo e note interne che i clienti non devono vedere, caratteri minuscoli per «far entrare tutto» in una pagina, listini senza data che convivono in versioni diverse sul banco.</p><p>Un consiglio in più: Tieni due versioni dello stesso foglio: quella di lavoro, con costi e margini, e quella «pulita» da stampare e inviare, con solo prodotto e prezzo. Si collegano con formule: aggiorni una, l'altra segue.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Area di stampa e intestazioni ripetute: si stampa solo ciò che serve, leggibile.</li><li>Data di aggiornamento sempre in calce al listino stampato.</li><li>Versione di lavoro e versione per i clienti: separate ma collegate.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Quale formula calcola il prezzo di vendita da costo e ricarico?",
+      "opzioni": [
+        "=Costo + 10",
+        "=Costo*(1+Ricarico)",
+        "=Ricarico/Costo"
+      ],
+      "corretta": 1,
+      "perche": "Prezzo = costo moltiplicato per (1 + ricarico): con ricarico 40% si moltiplica per 1,40."
+    },
+    {
+      "q": "Come si scorpora l'IVA 22% da un prezzo di 122 euro?",
+      "opzioni": [
+        "Si sottrae il 22%: 122 − 22",
+        "Si divide per 1,22: imponibile 100 euro",
+        "Si divide per 22"
+      ],
+      "corretta": 1,
+      "perche": "Lo scorporo si fa dividendo per (1 + aliquota): 122 / 1,22 = 100."
+    },
+    {
+      "q": "Perché prezzo al cliente e imponibile stanno in colonne separate?",
+      "opzioni": [
+        "Per riempire il foglio",
+        "Perché sono due valori diversi che non vanno mai mescolati",
+        "Solo per bellezza"
+      ],
+      "corretta": 1,
+      "perche": "Il prezzo ivato serve al cliente, l'imponibile ai conti: mescolarli crea errori costosi."
+    },
+    {
+      "q": "Nel registro di cassa, cosa fai se contante contato e atteso non coincidono?",
+      "opzioni": [
+        "Ignoro la differenza",
+        "Cerco la causa e la scrivo nelle note del giorno",
+        "Cambio i numeri del foglio"
+      ],
+      "corretta": 1,
+      "perche": "Ogni differenza va spiegata e annotata subito: resi e acconti dimenticati sono le cause tipiche."
+    },
+    {
+      "q": "Quale formula dà la rimanenza di magazzino?",
+      "opzioni": [
+        "Iniziale × Entrati",
+        "Iniziale + Entrati − Usciti",
+        "Usciti − Entrati"
+      ],
+      "corretta": 1,
+      "perche": "La rimanenza è ciò che avevi, più ciò che è entrato, meno ciò che è uscito."
+    },
+    {
+      "q": "A cosa serve la soglia minima nelle giacenze?",
+      "opzioni": [
+        "A decorare la riga",
+        "A segnalare quando un prodotto va riordinato",
+        "A calcolare l'IVA"
+      ],
+      "corretta": 1,
+      "perche": "Sotto la soglia scatta il riordino, prima che lo scaffale resti vuoto."
+    },
+    {
+      "q": "Nel confronto fornitori, perché il trasporto va incluso nel costo per pezzo?",
+      "opzioni": [
+        "Perché il costo reale cambia la classifica tra fornitori",
+        "Perché il trasporto è sempre gratuito",
+        "Solo per i grandi ordini"
+      ],
+      "corretta": 0,
+      "perche": "Trasporto diviso per i pezzi può ribaltare la convenienza apparente del solo prezzo di listino."
+    },
+    {
+      "q": "Ogni quanto conviene aggiornare la tabella di confronto fornitori?",
+      "opzioni": [
+        "Mai, basta la prima",
+        "A ogni cambio listino e prima degli ordini di stagione",
+        "Ogni cinque anni"
+      ],
+      "corretta": 1,
+      "perche": "Prezzi e condizioni cambiano: un confronto vecchio inganna le scelte nuove."
+    },
+    {
+      "q": "Cosa imposti per non stampare le colonne di lavoro del foglio?",
+      "opzioni": [
+        "L'area di stampa",
+        "Il carattere bianco",
+        "La stampa a colori"
+      ],
+      "corretta": 0,
+      "perche": "L'area di stampa delimita esattamente le celle che devono finire sulla carta."
+    },
+    {
+      "q": "Cosa non deve mai mancare in calce a un listino stampato?",
+      "opzioni": [
+        "Un disegno",
+        "La data di aggiornamento",
+        "Il nome del computer"
+      ],
+      "corretta": 1,
+      "perche": "Senza data non si distingue la versione giusta del listino da quelle vecchie."
+    }
+  ]
+},
+{
+  "id": "presentazioni-semplici",
+  "area": "informatica-pc",
+  "stato": "attivo",
+  "titolo": "Presentazioni semplici che si capiscono",
+  "livello": "Base",
+  "descrizione": "Crea presentazioni chiare con PowerPoint o strumenti gratuiti: poche parole per slide, immagini che aiutano, un filo logico dall'inizio alla fine. Per mostrare un'attività, un progetto, una proposta o i risultati di un'associazione, senza slide piene di testo che nessuno legge.",
+  "lezioni": [
+    { "video": "video-lezioni/presentazioni-semplici/lezione-1.mp4", "pdf": "pdf-lezioni/presentazioni-semplici/lezione-1.pdf",
+      "t": "Una slide, un'idea: la regola che salva ogni presentazione",
+      "testo": "<p>L'errore più comune delle presentazioni è mettere tutto il discorso scritto sulle slide: il pubblico legge, si stanca e smette di ascoltare. La regola d'oro è opposta: una slide contiene una sola idea, detta in poche parole grandi, mentre la spiegazione la dai tu a voce. Le slide sono lo sfondo del tuo discorso, non il discorso.</p><p>Per procedere, segui questi passi:</p><ol><li>Prima di aprire il programma, scrivi su carta le 5-8 idee della presentazione, una per riga: quella lista è già la scaletta delle slide.</li><li>Per ogni slide scrivi un titolo che dica già la conclusione («I clienti arrivano dai social», non «Social»), così anche chi guarda distrattamente coglie il messaggio.</li><li>Nella slide metti al massimo 4-5 righe brevi o una sola immagine grande con una frase: se una frase supera le dieci parole, accorciala.</li><li>Usa caratteri grandi: titoli almeno 32, testi almeno 24; se devi rimpicciolire per far entrare il testo, il testo è troppo.</li><li>Tutto ciò che non entra nella slide ma vuoi dire, scrivilo nelle note del relatore: lo leggi tu, il pubblico vede solo l'essenziale.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il presidente di un'associazione presenta i risultati dell'anno: invece di una slide con quaranta righe di attività, prepara sei slide — soci, eventi, raccolte, spese, foto della festa, obiettivi 2027 — ognuna con un titolo-conclusione e tre righe. L'assemblea segue, capisce e alla fine ricorda i tre numeri importanti: obiettivo raggiunto.</p></div><p><strong>Errori da evitare:</strong> copiare interi paragrafi sulle slide e poi leggerli ad alta voce, titoli generici che non dicono nulla, caratteri piccoli per farci stare tutto: il pubblico da lontano non legge e da vicino si annoia.</p><p>Un consiglio in più: Prova la presentazione guardandola da tre metri di distanza dallo schermo: se da lì non leggi i titoli e le frasi principali, chi siede in fondo alla sala non leggerà nulla.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Una slide, un'idea: le slide mostrano, tu spieghi a voce.</li><li>Titoli che dicono la conclusione guidano anche chi si distrae.</li><li>Caratteri grandi e poche parole: se devi rimpicciolire, taglia il testo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/presentazioni-semplici/lezione-2.mp4", "pdf": "pdf-lezioni/presentazioni-semplici/lezione-2.pdf",
+      "t": "Inizio, svolgimento e chiusura: il filo della storia",
+      "testo": "<p>Una presentazione è una piccola storia con tre atti: l'inizio dice perché siamo qui e cosa vedremo, lo svolgimento porta le idee in ordine, la chiusura riassume e dice cosa fare dopo. Senza questo filo, anche slide belle restano un elenco. Con questo filo, anche slide semplici diventano convincenti.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri con una slide di copertina: titolo dell'argomento, chi presenta, data; e subito dopo una slide «Cosa vedremo» con i tre punti principali.</li><li>Ordina lo svolgimento dal problema alla soluzione: situazione attuale, difficoltà, proposta, vantaggi, costi o tempi; ogni passaggio una slide.</li><li>Inserisci un esempio concreto a metà percorso: un caso vero, una foto del prima e dopo, un numero reale vale più di tre slide di teoria.</li><li>Chiudi con una slide di riepilogo con le tre cose da ricordare, dette in tre righe: è ciò che il pubblico porterà a casa.</li><li>Termina con l'azione richiesta: «Decidiamo oggi», «Iscrivetevi entro venerdì», «Contattateci per il preventivo»: una presentazione senza richiesta finale è solo informazione.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un artigiano presenta alla banca il progetto di ampliamento del laboratorio: copertina, situazione attuale con foto degli spazi stretti, la proposta con planimetria semplice, costi e tempi in una slide, vantaggi e richiesta precisa nell'ultima. Il funzionario segue il filo senza interrompere: alla fine la discussione parte già dai numeri, non dalla confusione.</p></div><p><strong>Errori da evitare:</strong> iniziare subito con i dettagli senza dire l'argomento, cambiare ordine logico tra una slide e l'altra, finire con «Grazie» senza riepilogo né richiesta: il pubblico esce senza sapere cosa doveva decidere o ricordare.</p><p>Un consiglio in più: Scrivi la frase di chiusura prima di costruire le slide: sapere dove vuoi arrivare decide l'ordine di tutto il resto, come in un viaggio si fissa prima la destinazione.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Tre atti: inizio che promette, svolgimento che dimostra, chiusura che chiede.</li><li>Dal problema alla soluzione: l'ordine logico che convince.</li><li>Riepilogo finale in tre righe e una richiesta chiara di azione.</li></ul></div>"
+    },
+    { "video": "video-lezioni/presentazioni-semplici/lezione-3.mp4", "pdf": "pdf-lezioni/presentazioni-semplici/lezione-3.pdf",
+      "t": "Immagini, colori e caratteri: l'aspetto che aiuta",
+      "testo": "<p>L'aspetto di una presentazione deve servire il contenuto: uno sfondo pulito, due colori che si ripetono, immagini grandi e pertinenti. Le decorazioni inutili distraggono e i colori casuali confondono. Bastano poche scelte coerenti, ripetute su tutte le slide, per sembrare professionali anche senza essere grafici.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli un modello (tema) del programma e non cambiarlo più: sfondo, colori e caratteri restano coerenti su tutte le slide.</li><li>Usa al massimo due colori principali più il nero/grigio per i testi, con contrasto forte: testo scuro su fondo chiaro o chiaro su scuro, mai colori simili tra loro.</li><li>Inserisci immagini grandi e legate all'idea della slide: una foto vera della tua attività vale più di dieci disegnini generici.</li><li>Evita animazioni ed effetti speciali, salvo una transizione semplice e uguale per tutte le slide: gli effetti rubano attenzione alle parole.</li><li>Lascia spazio bianco intorno ai contenuti: slide «piene fino ai bordi» affaticano l'occhio; il vuoto intorno a un'idea la fa risaltare.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il titolare di un agriturismo presenta i pacchetti per le scuole: tema verde e crema, una foto grande per slide (l'orto, gli animali, il laboratorio del pane) e tre righe di testo. Le insegnanti presenti ricordano le immagini e le tre proposte: la coerenza dei colori ha dato al tutto un'aria di ordine e affidabilità senza alcun effetto speciale.</p></div><p><strong>Errori da evitare:</strong> usare un colore diverso per ogni slide, testi gialli su fondo bianco o altri contrasti illeggibili, immagini piccole e sfocate allungate a forza, clipart datate che fanno sembrare vecchio anche un progetto nuovo.</p><p>Un consiglio in più: Fotografa tu stesso i tuoi spazi e prodotti con il telefono, in orizzontale e con buona luce: immagini vere e attuali battono qualsiasi archivio di foto generiche, e sono solo tue.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Un tema, due colori, contrasto forte: la coerenza fa professionalità.</li><li>Immagini grandi, vere e legate all'idea della slide.</li><li>Pochi effetti e spazio bianco: l'attenzione va alle parole.</li></ul></div>"
+    },
+    { "video": "video-lezioni/presentazioni-semplici/lezione-4.mp4", "pdf": "pdf-lezioni/presentazioni-semplici/lezione-4.pdf",
+      "t": "Numeri e grafici nelle slide: far vedere i dati",
+      "testo": "<p>Quando la presentazione contiene numeri — vendite, iscritti, costi — mostrarli in tabelle lunghe addormenta la sala. Meglio un grafico semplice o un numero grande da solo sulla slide: il dato diventa il protagonista e il pubblico lo ricorda. La regola è scegliere, per ogni numero, la forma visiva più onesta e immediata.</p><p>Per procedere, segui questi passi:</p><ol><li>Estrai dai dati il numero che conta e mettilo grande da solo sulla slide, con una riga di spiegazione: «+120 clienti in un anno» si ricorda, una tabella no.</li><li>Per confrontare poche voci usa un grafico a colonne creato dai tuoi dati di Excel: copialo nella slide grande e con titolo che dice la conclusione.</li><li>Per le parti di un tutto (quote di spesa, tipi di clienti) usa il grafico a torta solo con poche fette, al massimo cinque, altrimenti torna alle colonne.</li><li>Cita sempre fonte e periodo dei numeri, in piccolo sulla slide: «Dati del registro cassa, gennaio–dicembre 2026» rende il dato credibile.</li><li>Non mostrare mai dati che non sai spiegare: se in sala chiedono «questo numero da dove viene?», devi poter rispondere in una frase.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Alla riunione dei commercianti, la presidente mostra una sola slide: un grafico a colonne con i visitatori del mercatino negli ultimi tre anni e il numero grande «8.400 visitatori nel 2026». La proposta di allungare l'orario serale si discute su quel dato chiaro, non sulle impressioni: la slide ha fatto il suo lavoro in venti secondi.</p></div><p><strong>Errori da evitare:</strong> incollare tabelle Excel intere con caratteri minuscoli, grafici con dieci colori e nessuna conclusione nel titolo, mostrare percentuali senza dire su quale totale sono calcolate.</p><p>Un consiglio in più: Per ogni presentazione scegli i tre numeri che vuoi che restino in testa alla sala e costruisci le slide intorno a quelli: tutto il resto è supporto, e il supporto può stare nelle note.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Un numero grande e spiegato batte una tabella intera.</li><li>Colonne per confrontare, torta solo con poche fette.</li><li>Fonte e periodo scritti sulla slide rendono il dato credibile.</li></ul></div>"
+    },
+    { "video": "video-lezioni/presentazioni-semplici/lezione-5.mp4", "pdf": "pdf-lezioni/presentazioni-semplici/lezione-5.pdf",
+      "t": "Presentare a voce: tempi, prove e domande",
+      "testo": "<p>La presentazione non è il file: sei tu che parli. Slide buone con una spiegazione confusa falliscono comunque. Preparare la voce significa provare i tempi, sapere cosa dire su ogni slide senza leggerla e gestire le domande senza perdere il filo. Con due prove a voce alta, la differenza si sente tutta.</p><p>Per procedere, segui questi passi:</p><ol><li>Prova la presentazione a voce alta almeno due volte, con un timer: calcola circa un minuto o due per slide e taglia le slide che sforano il tempo totale.</li><li>Per ogni slide prepara una frase di apertura detta a memoria e una di passaggio alla slide successiva: il resto può essere naturale.</li><li>Guarda il pubblico, non lo schermo: la slide la conoscono loro, tu conosci il discorso; girati solo per indicare un dato preciso.</li><li>Prepara in anticipo le risposte alle tre domande più probabili e ai due punti deboli della proposta: in sala, la sicurezza nasce dalla preparazione.</li><li>Chiudi entro il tempo promesso e lascia spazio alle domande: finire in orario è una forma di rispetto che il pubblico nota e premia.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una giovane negoziante presenta il suo progetto ai soci di una cooperativa: ha provato tre volte con il timer, 12 minuti per 9 slide. In sala parla guardando le persone, risponde a due domande preparate il giorno prima e chiude in orario con la richiesta di voto. Il progetto passa: metà del merito è delle slide, metà della prova a voce alta.</p></div><p><strong>Errori da evitare:</strong> leggere le slide parola per parola dando le spalle al pubblico, improvvisare i tempi scoprendo a metà di essere in ritardo e correre sulle slide finali (proprio quelle con la richiesta), rispondere alle domande divagando e perdendo la chiusura preparata.</p><p>Un consiglio in più: Registra la prova con il telefono e riascoltati: scoprirai da solo le frasi troppo lunghe, i «cioè» ripetuti e i punti dove acceleri. Una registrazione vale più di dieci consigli.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Due prove a voce alta con timer: un minuto o due per slide.</li><li>Guarda il pubblico: le slide si mostrano, il discorso si fa a voce.</li><li>Domande probabili e punti deboli si preparano il giorno prima.</li></ul></div>"
+    },
+    { "video": "video-lezioni/presentazioni-semplici/lezione-6.mp4", "pdf": "pdf-lezioni/presentazioni-semplici/lezione-6.pdf",
+      "t": "Esportare, condividere e presentare ovunque senza sorprese",
+      "testo": "<p>La presentazione deve funzionare anche fuori dal tuo computer: in sala con un altro PC, su un telefono, in una videochiamata. Esportare in PDF per la condivisione, portare il file in due formati e provare sul posto sono le precauzioni che evitano la classica scena del file che non si apre davanti a tutti.</p><p>Per procedere, segui questi passi:</p><ol><li>Esporta una copia in PDF (File > Salva con nome > PDF): per invii e anteprime è il formato che si vede uguale ovunque e non si modifica.</li><li>Porta la presentazione in due copie: file originale e PDF, su chiavetta e sul telefono o nella posta: se un supporto fallisce, l'altro salva la giornata.</li><li>Controlla che i caratteri usati siano comuni (Calibri, Arial, Verdana): caratteri rari, sul computer di altri, vengono sostituiti e scombinano le slide.</li><li>Se proietti, prova prima sul posto: cavo, adattatore, audio per eventuali video e leggibilità dall'ultima fila si verificano un quarto d'ora prima.</li><li>In videochiamata condividi la finestra della presentazione (non tutto lo schermo) e tieni il PDF aperto come riserva in caso di blocchi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A un incontro fuori sede, il computer della sala non legge il file della presentazione di un fornitore: lui estrae la chiavetta con la copia PDF, la apre in un minuto e presenta senza perdere la calma né l'attenzione della sala. La preparazione silenziosa ha salvato un appuntamento preparato per settimane.</p></div><p><strong>Errori da evitare:</strong> portare una sola copia su un solo supporto, usare caratteri decorativi rari che sugli altri computer cambiano faccia alle slide, scoprire in sala che il video inserito non ha audio o che il cavo non è quello giusto.</p><p>Un consiglio in più: Crea una «borsa della presentazione»: chiavetta con file e PDF, adattatore, e un foglio con scaletta e tempi. Tenerla pronta in ufficio trasforma ogni invito a presentare in un semplice «sì».</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>PDF per condividere, originale per presentare: sempre due formati.</li><li>Due copie su due supporti diversi: la ridondanza salva le giornate.</li><li>Prova tecnica sul posto un quarto d'ora prima: cavi, audio e leggibilità.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Qual è la regola d'oro di ogni slide?",
+      "opzioni": [
+        "Scriverci tutto il discorso",
+        "Una slide, un'idea, con poche parole grandi",
+        "Almeno dieci righe per slide"
+      ],
+      "corretta": 1,
+      "perche": "Le slide mostrano l'idea; la spiegazione completa la dà chi parla."
+    },
+    {
+      "q": "Come dovrebbe essere il titolo di una slide?",
+      "opzioni": [
+        "Generico, come «Informazioni»",
+        "Una frase che dice già la conclusione",
+        "Una sola parola"
+      ],
+      "corretta": 1,
+      "perche": "Il titolo-conclusione guida anche chi segue distrattamente."
+    },
+    {
+      "q": "Qual è la struttura giusta di una presentazione?",
+      "opzioni": [
+        "Dettagli, dettagli, saluti",
+        "Inizio che promette, svolgimento dal problema alla soluzione, chiusura con riepilogo e richiesta",
+        "Solo grafici dall'inizio alla fine"
+      ],
+      "corretta": 1,
+      "perche": "I tre atti danno un filo: perché siamo qui, le prove, cosa decidiamo."
+    },
+    {
+      "q": "Cosa deve contenere l'ultima slide?",
+      "opzioni": [
+        "Solo la parola «Grazie»",
+        "Le immagini di repertorio",
+        "Il riepilogo in tre righe e l'azione richiesta"
+      ],
+      "corretta": 2,
+      "perche": "La chiusura fissa ciò che va ricordato e ciò che va fatto."
+    },
+    {
+      "q": "Quanti colori principali conviene usare in tutta la presentazione?",
+      "opzioni": [
+        "Uno diverso per slide",
+        "Al massimo due, più i neutri per i testi",
+        "Almeno sei"
+      ],
+      "corretta": 1,
+      "perche": "Pochi colori ripetuti danno coerenza e professionalità."
+    },
+    {
+      "q": "Per confrontare le vendite dei quattro trimestri, cosa mostri?",
+      "opzioni": [
+        "Una tabella con tutti gli scontrini",
+        "Un grafico a colonne con titolo-conclusione",
+        "Un elenco di venti righe"
+      ],
+      "corretta": 1,
+      "perche": "Le colonne confrontano poche grandezze in modo immediato."
+    },
+    {
+      "q": "Perché sulla slide dei numeri vanno indicati fonte e periodo?",
+      "opzioni": [
+        "Per riempire spazio",
+        "Perché rendono il dato credibile e verificabile",
+        "È obbligatorio per legge in ogni slide"
+      ],
+      "corretta": 1,
+      "perche": "«Registro cassa, gennaio–dicembre 2026» dice da dove viene il numero e di che periodo parla."
+    },
+    {
+      "q": "Quanto tempo si calcola in media per una slide parlando?",
+      "opzioni": [
+        "Circa dieci minuti",
+        "Circa uno o due minuti",
+        "Trenta secondi esatti per tutte"
+      ],
+      "corretta": 1,
+      "perche": "Uno-due minuti per slide è la misura pratica per pianificare la durata totale."
+    },
+    {
+      "q": "Come ci si prepara alle domande del pubblico?",
+      "opzioni": [
+        "Si improvvisa sempre",
+        "Si preparano le tre domande più probabili e i punti deboli",
+        "Si evitano le domande chiudendo in fretta"
+      ],
+      "corretta": 1,
+      "perche": "Le domande prevedibili e i punti deboli si studiano il giorno prima."
+    },
+    {
+      "q": "In quale formato esporti la presentazione da inviare per email?",
+      "opzioni": [
+        "Solo nel formato originale",
+        "In PDF",
+        "In un file audio"
+      ],
+      "corretta": 1,
+      "perche": "Il PDF si vede uguale ovunque e non può essere modificato da chi lo riceve."
+    }
+  ]
+},
+{
+  "id": "inglese-per-bambini",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Inglese per bambini: giocare e imparare",
+  "livello": "Base",
+  "descrizione": "Un percorso per genitori, nonni e insegnanti che vogliono avvicinare i bambini all'inglese giocando: colori, animali, numeri, canzoncine e piccole frasi di ogni giorno. Metodi dolci, attività di pochi minuti e trucchi per non trasformare mai l'inglese in un compito noioso.",
+  "lezioni": [
+    { "video": "video-lezioni/inglese-per-bambini/lezione-1.mp4", "pdf": "pdf-lezioni/inglese-per-bambini/lezione-1.pdf",
+      "t": "Perché da piccoli è più facile: il metodo del gioco",
+      "testo": "<p>I bambini imparano le lingue come hanno imparato l'italiano: ascoltando, imitando e giocando, senza paura di sbagliare. Il compito dell'adulto non è fare lezione, ma creare tante piccole occasioni di inglese dentro la giornata: cinque minuti di gioco valgono più di un'ora di esercizi imposti. Questa lezione imposta il metodo giusto fin dall'inizio.</p><p>Per procedere, segui questi passi:</p><ol><li>Parti da sessioni brevissime: 5-10 minuti di gioco in inglese, ogni giorno, sempre alla stessa ora o nello stesso momento (dopo merenda, in auto, prima del bagnetto).</li><li>Usa sempre le stesse frasi rituali per iniziare e finire: «Let's play in English!» per partire e «Well done!» per chiudere con un complimento.</li><li>Loda ogni tentativo e non correggere ogni errore: ripeti tu la frase giusta con naturalezza (il bambino dice «red cat», tu rispondi «Yes, the red cat!») e lui si corregge da solo.</li><li>Collega l'inglese a cose che il bambino ama già: i suoi animali, i suoi colori, i personaggi dei cartoni; l'interesse porta l'attenzione.</li><li>Chiudi sempre con una vittoria: un gioco riuscito, una parola nuova imparata, un applauso; il bambino deve aspettare il prossimo momento di inglese come un premio.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una nonna di Termini Imerese gioca dieci minuti ogni pomeriggio con la nipotina di sei anni: nominano in inglese i colori dei vestiti delle bambole. Dopo un mese la bambina saluta il nonno con «Hello grandpa, look: blue dress!» e ride: ha imparato giocando, senza mai aprire un libro di grammatica e senza una sola lacrima.</p></div><p><strong>Errori da evitare:</strong> trasformare l'inglese in un'interrogazione con voti e rimproveri, correggere ogni parola fino a spegnere l'entusiasmo, sessioni lunghe e rare invece di pochi minuti ogni giorno: la costanza batte la quantità.</p><p>Un consiglio in più: Prepara una scatola del gioco inglese: carte con disegni, una palla, due pupazzi che «parlano solo inglese». Quando la scatola si apre, si entra nel gioco: il rituale rende tutto naturale.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Pochi minuti ogni giorno, sempre in forma di gioco.</li><li>Non si corregge ogni errore: si ripete la forma giusta con naturalezza.</li><li>Si chiude sempre con un successo e un complimento.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-bambini/lezione-2.mp4", "pdf": "pdf-lezioni/inglese-per-bambini/lezione-2.pdf",
+      "t": "Colori, numeri e forme: le prime parole",
+      "testo": "<p>Le prime parole inglesi dei bambini sono quelle che si possono toccare e vedere: colori, numeri fino a dieci, forme semplici. Si imparano indicando oggetti veri in casa e fuori, non sulle pagine: il rosso della maglietta, i tre scalini, la palla rotonda. Ogni parola nasce legata a una cosa, e per questo resta in testa.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara i colori con gli oggetti di casa: red (rosso), blue (blu), yellow (giallo), green (verde), black (nero), white (bianco); il gioco è «Touch something red!»: tocca qualcosa di rosso.</li><li>Conta in inglese le cose vere: one, two, three… fino a ten, contando scalini, biscotti, macchinine e dita delle mani.</li><li>Aggiungi le forme che si vedono ovunque: circle (cerchio), square (quadrato), triangle (triangolo), star (stella), cercandole in casa e per strada.</li><li>Mescola le tre famiglie in giochi brevi: «How many red cars?» (quante macchine rosse?) unisce colore e numero in una domanda vera.</li><li>Ripeti le parole nuove per una settimana in contesti diversi prima di aggiungerne altre: dieci parole sicure valgono più di cinquanta mezze imparate.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Durante una passeggiata, un papà trasforma il tragitto in un gioco: «I see something blue!» (vedo qualcosa di blu) e la figlia cerca e indica il cartello blu. Poi contano i gradini della chiesa: one, two, three… Arrivano a casa avendo ripassato colori e numeri senza essersi mai seduti a studiare.</p></div><p><strong>Errori da evitare:</strong> insegnare liste di parole astratte senza oggetti da toccare, introdurre troppe parole nuove insieme, pretendere la pronuncia perfetta: a questa età conta riconoscere e usare, non la perfezione.</p><p>Un consiglio in più: Appendi in cameretta un cartellone con i colori scritti e disegnati dal bambino stesso: ciò che ha fatto con le sue mani resta suo, e lo riguarda ogni giorno senza sforzo.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Colori, numeri e forme si imparano toccando oggetti veri.</li><li>Giochi brevi che mescolano le parole: cerca, tocca, conta.</li><li>Poche parole ripetute in contesti diversi restano per sempre.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-bambini/lezione-3.mp4", "pdf": "pdf-lezioni/inglese-per-bambini/lezione-3.pdf",
+      "t": "Animali e natura: le parole che i bambini amano",
+      "testo": "<p>Gli animali sono la porta d'oro dell'inglese per i bambini: ogni bambino ha un animale preferito e vuole sapere come si chiama in ogni lingua. Da lì nascono versi, movimenti e piccole descrizioni: il cane che abbaia, l'uccello che vola. Questa lezione trasforma l'amore per gli animali in un vocabolario ricco e felice.</p><p>Per procedere, segui questi passi:</p><ol><li>Parti dagli animali di casa e fattoria: dog (cane), cat (gatto), bird (uccello), fish (pesce), horse (cavallo), cow (mucca), pig (maiale), duck (anatra).</li><li>Aggiungi i versi in inglese, che fanno ridere e ricordare: il cane fa «woof woof», il gatto «meow», la mucca «moo»: i versi inglesi sono diversi da quelli italiani e questo diverte i bambini.</li><li>Unisci animali e azioni: the bird flies (l'uccello vola), the fish swims (il pesce nuota), the dog runs (il cane corre); il bambino mima l'azione mentre la dice.</li><li>Gioca a «What animal am I?» (che animale sono?): un giocatore mima e fa il verso, gli altri indovinano in inglese.</li><li>Racconta ministorie di tre frasi con gli animali imparati: «The cat is small. The cat is black. The cat sleeps.» (Il gatto è piccolo, è nero, dorme).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In una classe della scuola dell'infanzia, la maestra porta una scatola con animali di plastica: ogni bambino pesca un animale, ne dice il nome inglese, il verso e lo fa muovere sul banco. In venti minuti la classe ha usato venti parole nuove, ridendo: il gioco del pescare rende ogni parola un piccolo premio.</p></div><p><strong>Errori da evitare:</strong> limitarsi agli animali esotici difficili dimenticando quelli che il bambino vede davvero, chiedere di scrivere parole che il bambino non sa ancora scrivere in italiano, usare gli animali solo come elenco da recitare senza giochi di movimento.</p><p>Un consiglio in più: Se avete un animale in casa o dai nonni, dategli un «nome inglese» per gioco e parlate di lui in inglese per qualche minuto al giorno: un animale vero è il miglior insegnante di vocabolario.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Animali di casa e fattoria prima, con versi e movimenti.</li><li>Nome, verso e azione insieme: la parola si ricorda col corpo.</li><li>Ministorie di tre frasi trasformano le parole in frasi vere.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-bambini/lezione-4.mp4", "pdf": "pdf-lezioni/inglese-per-bambini/lezione-4.pdf",
+      "t": "La giornata in inglese: saluti, cibo e vestiti",
+      "testo": "<p>Le frasi più utili sono quelle della giornata vera: salutare al mattino, chiedere la colazione, nominare i vestiti, dire che si ha fame o sonno. Se l'inglese entra nelle routine, il bambino lo vive come una seconda chiave per dire le stesse cose, non come una materia. Bastano poche frasi fisse, ripetute ogni giorno allo stesso momento.</p><p>Per procedere, segui questi passi:</p><ol><li>Usa i saluti veri della giornata: Good morning (buongiorno), Good night (buonanotte), Bye bye, e le gentilezze please (per favore) e thank you (grazie) a ogni occasione.</li><li>Nomina il cibo ai pasti: milk (latte), bread (pane), apple (mela), water (acqua), e la frase «I am hungry» (ho fame) prima di merenda.</li><li>Descrivi i vestiti mentre li indossi: «Put on your red shoes» (metti le scarpe rosse), unendo vestiti, colori e azioni in frasi della vita vera.</li><li>Introduci le frasi dei bisogni: I am tired (sono stanco), I am happy (sono felice), I like it (mi piace), I don't like it (non mi piace).</li><li>Crea un momento fisso bilingue, per esempio la storia della buonanotte con tre frasi in inglese: la ripetizione quotidiana è la vera maestra.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una mamma ha creato il rito della colazione in inglese: «Good morning! Milk or water?» e il figlio di cinque anni risponde «Milk, please!» da settimane. Ai nonni ha insegnato lui a dire «thank you» alla fine: la routine ha fatto da scuola, e il bambino si sente maestro, che è il motore più potente per continuare.</p></div><p><strong>Errori da evitare:</strong> tradurre ogni frase subito in italiano (il bambino smette di sforzarsi di capire), usare l'inglese solo per rimproverare o dare ordini, cambiare frasi ogni giorno invece di ripetere le stesse finché non diventano automatiche.</p><p>Un consiglio in più: Scegli tre soli momenti della giornata da «fare in inglese» — sveglia, merenda e buonanotte — e tienili fissi per un mese: tre ancore quotidiane bastano per costruire un'abitudine solida.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>L'inglese entra nelle routine: saluti, pasti, vestiti, bisogni.</li><li>Le stesse frasi, ogni giorno, allo stesso momento: così diventano automatiche.</li><li>Mai tradurre tutto subito: il contesto insegna il significato.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-bambini/lezione-5.mp4", "pdf": "pdf-lezioni/inglese-per-bambini/lezione-5.pdf",
+      "t": "Canzoncine, filastrocche e storie brevi",
+      "testo": "<p>Musica e ritmo sono la memoria segreta dei bambini: una canzoncina resta in testa per anni senza studiare. Le filastrocche inglesi tradizionali e le storie brevissime con immagini danno pronuncia, ritmo e intere frasi già pronte. Non serve cantare bene: serve cantare insieme, gesticolando e ridendo.</p><p>Per procedere, segui questi passi:</p><ol><li>Scegli canzoni con gesti: quelle sulle parti del corpo o sugli animali, dove ogni parola si accompagna a un movimento che la spiega.</li><li>Ascolta la stessa canzone per una settimana intera, una o due volte al giorno: la ripetizione musicale non annoia i bambini, li rassicura e li fa partecipare sempre di più.</li><li>Usa le storie brevi con immagini grandi e poche parole per pagina: leggi indicando le figure e lascia che il bambino completi le parole che conosce.</li><li>Trasforma le filastrocche in giochi di movimento: salta, batti le mani e girati dove la canzone lo dice; il corpo memorizza le parole al posto della testa.</li><li>Registra con il telefono il bambino che canta o racconta: riascoltarsi è una festa e crea il desiderio di imparare la canzone successiva.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In auto, nei viaggi verso il mare, una famiglia ha la sua canzone inglese dei colori: la cantano tutti, con la piccola di sette anni che fa la maestra e corregge la pronuncia dei genitori. I viaggi sono diventati la scuola preferita, e la sorellina di tre anni già canticchia le parole chiave senza che nessuno gliele abbia «insegnate».</p></div><p><strong>Errori da evitare:</strong> scegliere canzoni troppo veloci o con parole difficili da capire anche per l'adulto, far ripetere la canzone come un compito fino alla noia, vergognarsi di cantare: i bambini imparano da adulti che si divertono, non da adulti imbarazzati.</p><p>Un consiglio in più: Crea la playlist della famiglia: cinque canzoni inglesi per bambini, sempre quelle, da cantare in auto e in casa. Cinque canzoni sapute bene sono un piccolo tesoro di frasi pronte.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Musica e ritmo fissano le frasi senza studio.</li><li>La stessa canzone per una settimana: la ripetizione è il metodo.</li><li>Gesti e movimenti spiegano le parole meglio delle traduzioni.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-per-bambini/lezione-6.mp4", "pdf": "pdf-lezioni/inglese-per-bambini/lezione-6.pdf",
+      "t": "Piccole conversazioni: domande e risposte vere",
+      "testo": "<p>Il traguardo del percorso è scambiare frasi vere: chiedere il nome, l'età, cosa piace e rispondere. Con cinque domande e cinque risposte imparate come un gioco di botta e risposta, il bambino vive la prima vera conversazione in inglese: è il momento in cui capisce che l'inglese serve a parlare con le persone, non solo a nominare le cose.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara la coppia nome: «What's your name?» (Come ti chiami?) — «My name is…» e usala con pupazzi, familiari e nuovi amici di gioco.</li><li>Aggiungi età e stato: «How old are you?» (Quanti anni hai?) — «I am six»; «How are you?» (Come stai?) — «I am fine, thank you».</li><li>Lavora sui gusti: «What do you like?» (Cosa ti piace?) — «I like pizza / dogs / football», collegando tutto il vocabolario già imparato.</li><li>Gioca all'intervista con un microfono giocattolo o il telefono finto: domande e risposte diventano uno spettacolo in cui il bambino è il protagonista.</li><li>Festeggia la prima conversazione completa (tre scambi di seguito) come un traguardo: un diploma disegnato a mano, una foto ricordo, un racconto ai nonni.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al parco giochi, una bambina di Palermo incontra una coetanea inglese in vacanza. La mamma la incoraggia e lei prova: «Hello! What's your name?» La risposta arriva, poi «I am seven. And you?» Pochi scambi, molte risate e un'amicizia di un pomeriggio: quella sera la bambina racconta a tutti di aver «parlato inglese davvero».</p></div><p><strong>Errori da evitare:</strong> forzare il bambino a esibirsi davanti a parenti come uno spettacolo obbligato, pretendere risposte lunghe quando è pronto solo per una parola, interrompere la conversazione per correggere la pronuncia: la voglia di parlare si protegge, non si mette alla prova.</p><p>Un consiglio in più: Organizza ogni tanto un «incontro in inglese» con un altro bambino che sta imparando, cugino o compagno: parlare con un pari, anche con errori, è l'esperienza che trasforma il gioco in competenza vera.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Cinque domande e risposte coprono la prima conversazione vera.</li><li>Il gioco dell'intervista rende domande e risposte uno spettacolo.</li><li>La prima conversazione completa si festeggia come un traguardo.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Qual è la durata giusta delle sessioni di inglese per un bambino?",
+      "opzioni": [
+        "Un'ora una volta al mese",
+        "5-10 minuti di gioco ogni giorno",
+        "Due ore nel weekend"
+      ],
+      "corretta": 1,
+      "perche": "Sessioni brevi e quotidiane in forma di gioco: la costanza batte la quantità."
+    },
+    {
+      "q": "Come si corregge un bambino che dice «red cat» in modo incompleto?",
+      "opzioni": [
+        "Lo si rimprovera e gli si fa ripetere dieci volte",
+        "Si ripete la frase giusta con naturalezza: «Yes, the red cat!»",
+        "Si ignora l'inglese e si parla solo italiano"
+      ],
+      "corretta": 1,
+      "perche": "La correzione dolce per imitazione mantiene la voglia di provare."
+    },
+    {
+      "q": "Con quale gioco si imparano i colori toccando oggetti?",
+      "opzioni": [
+        "«Touch something red!»",
+        "Dettato dei colori",
+        "Lettura del libro dei colori"
+      ],
+      "corretta": 0,
+      "perche": "Cercare e toccare oggetti del colore nominato lega la parola alle cose vere."
+    },
+    {
+      "q": "Come si dice «cane» e che verso fa in inglese?",
+      "opzioni": [
+        "Dog, e fa «woof woof»",
+        "Cat, e fa «meow»",
+        "Dog, e fa «bau bau» come in italiano"
+      ],
+      "corretta": 0,
+      "perche": "Dog è il cane e il suo verso inglese è woof woof, diverso dal bau italiano."
+    },
+    {
+      "q": "Quale frase dice un bambino che ha fame?",
+      "opzioni": [
+        "I am tired",
+        "I am hungry",
+        "I am six"
+      ],
+      "corretta": 1,
+      "perche": "I am hungry significa «ho fame»; I am tired è «sono stanco», I am six è l'età."
+    },
+    {
+      "q": "Perché le stesse frasi vanno ripetute ogni giorno agli stessi momenti?",
+      "opzioni": [
+        "Per noia degli adulti",
+        "Perché la ripetizione nelle routine le rende automatiche",
+        "Non serve ripeterle"
+      ],
+      "corretta": 1,
+      "perche": "Routine fisse e frasi costanti trasformano l'inglese in abitudine naturale."
+    },
+    {
+      "q": "Cosa rende le canzoncine così efficaci per imparare?",
+      "opzioni": [
+        "Il volume alto",
+        "Musica, ritmo e gesti fissano le frasi senza studio",
+        "Le parole difficili"
+      ],
+      "corretta": 1,
+      "perche": "Ritmo e movimento fanno memorizzare intere frasi divertendosi."
+    },
+    {
+      "q": "Come si chiede «Come ti chiami?» in inglese?",
+      "opzioni": [
+        "How old are you?",
+        "What's your name?",
+        "What do you like?"
+      ],
+      "corretta": 1,
+      "perche": "What's your name? è la domanda del nome; si risponde My name is…"
+    },
+    {
+      "q": "Quanti anni hai? Come risponde un bambino di sei anni?",
+      "opzioni": [
+        "I have six",
+        "I am six",
+        "My name is six"
+      ],
+      "corretta": 1,
+      "perche": "In inglese l'età si dice con il verbo essere: I am six."
+    },
+    {
+      "q": "Cosa fai dopo la prima conversazione completa del bambino?",
+      "opzioni": [
+        "Un'interrogazione scritta",
+        "La festeggi come un traguardo",
+        "Passi subito alla grammatica"
+      ],
+      "corretta": 1,
+      "perche": "Festeggiare il traguardo alimenta la motivazione, che è il motore dell'apprendimento."
+    }
+  ]
+},
+{
+  "id": "inglese-salute",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Inglese della salute: visite e farmacia",
+  "livello": "Base",
+  "descrizione": "L'inglese essenziale per farsi capire quando non si sta bene all'estero: descrivere i sintomi, andare in farmacia, prenotare una visita, capire le indicazioni del medico e spiegare allergie e farmaci che si prendono. Frasi brevi, chiare e pronte per i momenti in cui la calma conta.",
+  "lezioni": [
+    { "video": "video-lezioni/inglese-salute/lezione-1.mp4", "pdf": "pdf-lezioni/inglese-salute/lezione-1.pdf",
+      "t": "Descrivere i sintomi senza andare in panico",
+      "testo": "<p>Quando stai male in un paese straniero, la difficoltà più grande non è la grammatica ma trovare le parole giuste per dire dove fa male e da quando. In inglese i sintomi si descrivono con poche strutture semplici: dire che hai qualcosa, che una parte del corpo fa male, che un disturbo dura da un certo tempo. Questa lezione ti dà le frasi base per farti capire subito da un medico o da un farmacista, anche con un vocabolario piccolo ma preciso.</p><p>Per procedere, segui questi passi:</p><ol><li>Usa I have (io ho) per i disturbi generali: I have a headache (ho mal di testa), I have a fever (ho la febbre), I have a cough (ho la tosse), I have a sore throat (ho mal di gola).</li><li>Usa hurts (fa male) per una parte precisa del corpo: My back hurts (mi fa male la schiena), My tooth hurts (mi fa male un dente), My stomach hurts (mi fa male lo stomaco).</li><li>Aggiungi da quando dura il disturbo: since yesterday (da ieri), for two days (da due giorni), since this morning (da stamattina).</li><li>Descrivi come ti senti nel complesso: I feel dizzy (mi gira la testa), I feel sick (ho la nausea), I feel very tired (mi sento molto stanco).</li><li>Chiudi con una richiesta semplice e chiara: I need a doctor (ho bisogno di un medico), Can you help me, please? (Può aiutarmi, per favore?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In vacanza a Londra ti svegli con febbre e mal di gola. In farmacia dici con calma: Good morning. I have a fever and a sore throat since yesterday. I feel very tired. Il farmacista capisce subito i tre sintomi e la durata, ti misura la temperatura e ti consiglia il prodotto giusto: hai risolto perché hai detto cosa hai, dove e da quando.</p></div><p><strong>Errori da evitare:</strong> indicare solo con la mano il punto che fa male senza dire la parola (il medico deve registrare il sintomo con precisione), confondere I have a fever (ho la febbre) con I am hot (ho caldo: è tutt'altra cosa), minimizzare dicendo solo a little quando il dolore è forte: usa very o a lot per far capire l'intensità vera.</p><p>Un consiglio in più: Prepara sul telefono una piccola lista dei tuoi sintomi più probabili già tradotti: in un momento di malessere non dovrai tradurre nulla, dovrai solo leggere e mostrare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>I have serve per febbre, tosse, mal di testa e mal di gola.</li><li>Hurts indica il dolore di una parte precisa del corpo.</li><li>Since e for dicono da quando dura il disturbo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-salute/lezione-2.mp4", "pdf": "pdf-lezioni/inglese-salute/lezione-2.pdf",
+      "t": "In farmacia: chiedere il prodotto giusto",
+      "testo": "<p>La farmacia è spesso il primo aiuto quando si sta male all'estero: il farmacista può dare prodotti senza ricetta per i disturbi leggeri e indicare un medico quando serve qualcosa di più. Per ottenere il prodotto giusto devi saper dire il sintomo, chiedere se serve la ricetta e capire come e quando prendere la medicina. Sono poche frasi, ma dette bene evitano errori con dosi e orari, che con i farmaci non sono dettagli.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri spiegando il sintomo in una frase: I need something for a headache (ho bisogno di qualcosa per il mal di testa), I need something for a cold (per il raffreddore).</li><li>Chiedi se serve la ricetta: Do I need a prescription? (Serve la ricetta?), Can I buy it without a prescription? (Posso comprarlo senza ricetta?).</li><li>Chiedi come si prende: How many times a day? (Quante volte al giorno?), Before or after food? (Prima o dopo i pasti?), For how many days? (Per quanti giorni?).</li><li>Chiedi gli effetti da conoscere: Are there side effects? (Ci sono effetti collaterali?), Can I drive after taking it? (Posso guidare dopo averlo preso?).</li><li>Ripeti le indicazioni ad alta voce per verificarle: So, one tablet, twice a day, after food. Is that right? (Allora, una compressa, due volte al giorno, dopo i pasti. È giusto?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Dublino compri uno sciroppo per la tosse. Prima di pagare chiedi: How many times a day? Il farmacista risponde: Three times a day, after food. Tu ripeti: Three times a day, after food, ok. Thank you. A casa non hai dubbi su dosi e orari perché li hai fatti ripetere e li hai ripetuti tu stesso alla cassa.</p></div><p><strong>Errori da evitare:</strong> comprare un farmaco simile a quello italiano solo perché la scatola sembra uguale, senza chiedere le dosi; non dire che prendi già altre medicine; annuire alle spiegazioni senza averle capite: con i farmaci bisogna sempre chiedere la ripetizione.</p><p>Un consiglio in più: Fotografa la scatola e scrivi subito sul telefono, in italiano, dose e orari appena uscito dalla farmacia: tra febbre e stanchezza la memoria è il primo farmaco che smette di funzionare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Something for... è la formula per chiedere un rimedio in farmacia.</li><li>Prescription è la ricetta medica.</li><li>Dosi e orari si ripetono sempre ad alta voce per verificarli.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-salute/lezione-3.mp4", "pdf": "pdf-lezioni/inglese-salute/lezione-3.pdf",
+      "t": "Prenotare e affrontare una visita medica",
+      "testo": "<p>Una visita medica all'estero spaventa soprattutto per la telefonata iniziale e per le domande del medico. In realtà le domande sono quasi sempre le stesse: sintomi, da quando, allergie, farmaci abituali, febbre misurata. Questa lezione prepara la prenotazione, l'arrivo in ambulatorio e le risposte alle domande standard, così la visita diventa un percorso conosciuto invece di un esame a sorpresa.</p><p>Per procedere, segui questi passi:</p><ol><li>Prenota con frasi semplici: I would like to make an appointment (vorrei fissare un appuntamento), I need to see a doctor today (devo vedere un medico oggi), Is there a doctor who speaks Italian? (C'è un medico che parla italiano?).</li><li>All'arrivo presentati e riassumi: I have an appointment at ten. My name is... (Ho un appuntamento alle dieci. Mi chiamo...).</li><li>Rispondi alla domanda chiave del medico, What is the problem? (Qual è il problema?), con sintomo e durata: I have a bad cough for three days (ho una brutta tosse da tre giorni).</li><li>Dì subito allergie e farmaci abituali: I am allergic to penicillin (sono allergico alla penicillina), I take medicine for blood pressure (prendo medicine per la pressione).</li><li>Prima di uscire verifica la cura: What do I need to take? (Cosa devo prendere?), When do I come back? (Quando devo tornare?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Tuo marito ha un forte mal di schiena in vacanza in Inghilterra. Telefoni allo studio: I would like to make an appointment for my husband. His back hurts a lot since yesterday. Ottieni la visita alle 15. Dal medico ripeti il sintomo, dici che non ha allergie e che prende solo una medicina per la pressione: la visita dura dieci minuti e uscite con la cura scritta.</p></div><p><strong>Errori da evitare:</strong> dimenticare di dire le allergie per la fretta (è l'informazione più importante della visita), non portare l'elenco dei farmaci che prendi abitualmente, andare via senza aver capito quando tornare per il controllo.</p><p>Un consiglio in più: Tieni nel portafoglio un biglietto in inglese con nome, allergie, farmaci abituali e gruppo sanguigno se lo conosci: in ambulatorio lo mostri e il medico ha subito metà della tua storia clinica.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Make an appointment significa fissare un appuntamento medico.</li><li>Allergie e farmaci abituali si dicono all'inizio, non alla fine.</li><li>Prima di uscire si chiedono sempre cura e data del controllo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-salute/lezione-4.mp4", "pdf": "pdf-lezioni/inglese-salute/lezione-4.pdf",
+      "t": "Capire le indicazioni del medico e le ricette",
+      "testo": "<p>Uscire dallo studio con una ricetta in mano non basta: bisogna capire cosa prendere, quanto, quando e cosa evitare. Il medico usa parole ricorrenti per dosi, frequenze e avvertenze, e riconoscerle è più importante che capire ogni sua frase. Questa lezione insegna il vocabolario delle prescrizioni e le domande di verifica da fare prima di lasciare l'ambulatorio, perché gli errori con le medicine nascono quasi sempre da indicazioni ascoltate una volta sola.</p><p>Per procedere, segui questi passi:</p><ol><li>Impara le parole delle dosi: one tablet (una compressa), two capsules (due capsule), one spoon (un cucchiaio), drops (gocce), cream (crema), twice a day (due volte al giorno).</li><li>Impara le frequenze: once a day (una volta al giorno), three times a day (tre volte al giorno), every eight hours (ogni otto ore), in the morning and in the evening (mattina e sera).</li><li>Impara il rapporto coi pasti: before meals (prima dei pasti), after meals (dopo i pasti), on an empty stomach (a stomaco vuoto).</li><li>Impara le avvertenze più comuni: Do not drive (non guidare), Avoid alcohol (evita l'alcol), Drink a lot of water (bevi molta acqua), Rest for two days (riposa per due giorni).</li><li>Se qualcosa non è chiaro, chiedi che venga scritto: Can you write it down, please? (Può scriverlo, per favore?). La scritta si rilegge, la voce no.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Il medico ti prescrive un antibiotico e parla in fretta. Tu hai capito solo antibiotic e twice. Invece di uscire con i dubbi, dici: Sorry, can you write it down, please? Il medico scrive: 1 tablet, twice a day, after meals, for five days. Ora la cura è chiara e la seguirai senza errori per tutti e cinque i giorni.</p></div><p><strong>Errori da evitare:</strong> fidarsi della memoria dopo una visita in cui eri agitato, confondere twice (due volte) con three times (tre volte), interrompere la cura appena stai meglio senza che il medico lo abbia detto: chiedi sempre For how many days? (Per quanti giorni?).</p><p>Un consiglio in più: Rileggi la ricetta appena fuori dallo studio e, se una parola non ti è chiara, torna subito dentro a chiedere: dopo un'ora sarà più difficile e in farmacia potranno solo indovinare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Tablet, capsule e drops sono le forme più comuni delle medicine.</li><li>Twice a day significa due volte al giorno, every eight hours ogni otto ore.</li><li>Can you write it down? è la frase che azzera i dubbi sulle cure.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-salute/lezione-5.mp4", "pdf": "pdf-lezioni/inglese-salute/lezione-5.pdf",
+      "t": "Allergie, farmaci abituali ed emergenze",
+      "testo": "<p>Ci sono informazioni sanitarie che possono diventare vitali: un'allergia a un farmaco, una malattia cronica, una medicina che non va mai sospesa. Dirle in inglese, subito e senza esitazioni, è una competenza che si prepara a casa, a mente fredda. Questa lezione costruisce le tue frasi di sicurezza personale e le frasi per chiedere aiuto urgente, dal malore in strada alla chiamata per un'ambulanza.</p><p>Per procedere, segui questi passi:</p><ol><li>Dichiara le allergie con la formula fissa: I am allergic to... (sono allergico a...), seguita da penicillin, nuts (frutta secca), dust (polvere) o il nome del tuo allergene.</li><li>Dichiara le condizioni abituali: I have diabetes (ho il diabete), I have high blood pressure (ho la pressione alta), I have asthma (ho l'asma).</li><li>Dichiara i farmaci importanti: I take insulin (prendo insulina), I take blood thinners (prendo anticoagulanti).</li><li>Chiedi aiuto urgente con frasi brevi: I need help (ho bisogno di aiuto), Call an ambulance, please (chiamate un'ambulanza, per favore), It is an emergency (è un'emergenza).</li><li>Indica dove sei e cosa è successo in modo essenziale: I am at the hotel. A man is ill (Sono in albergo. Un uomo sta male).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Durante una gita a Londra un compagno di viaggio si sente male e sviene quasi. Tu chiami i soccorsi e dici: I need help. It is an emergency. We are in front of the station. A man feels dizzy and he has diabetes. Poche frasi, ma contengono luogo, urgenza e condizione importante: l'ambulanza arriva preparata e il personale sa già cosa aspettarsi.</p></div><p><strong>Errori da evitare:</strong> aspettare che l'emergenza passi da sola per non disturbare, non sapere dire in inglese le proprie allergie (vanno imparate come il proprio nome), tenere i farmaci importanti in valigia in stiva invece che nel bagaglio a mano.</p><p>Un consiglio in più: Scrivi le tue tre frasi di sicurezza — allergie, condizioni, farmaci — su un cartoncino nel portafoglio e in una nota bloccata del telefono: devono esistere in due posti, perché servono proprio quando sei meno lucido.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>I am allergic to... è la frase sanitaria più importante da sapere.</li><li>Ambulance ed emergency sono le parole dell'aiuto urgente.</li><li>Le frasi di sicurezza si preparano scritte, a mente fredda.</li></ul></div>"
+    },
+    { "video": "video-lezioni/inglese-salute/lezione-6.mp4", "pdf": "pdf-lezioni/inglese-salute/lezione-6.pdf",
+      "t": "Dal dentista, dall'oculista e per i piccoli infortuni",
+      "testo": "<p>Non tutte le visite sono dal medico generico: un dente che si rompe, gli occhiali che si perdono, una caviglia storta dopo una caduta sono gli imprevisti sanitari più frequenti in viaggio. Ogni specialista ha le sue parole chiave, poche e molto concrete. Questa lezione le raccoglie insieme alle frasi per spiegare un piccolo infortunio, così sai descrivere cosa è successo in modo che chi ti aiuta capisca subito la gravità reale.</p><p>Per procedere, segui questi passi:</p><ol><li>Dal dentista: I have a toothache (ho mal di denti), A tooth is broken (un dente è rotto), I lost a filling (ho perso un'otturazione), My gum is swollen (la gengiva è gonfia).</li><li>Dall'oculista e in ottica: I lost my glasses (ho perso gli occhiali), My glasses are broken (gli occhiali sono rotti), I wear contact lenses (porto lenti a contatto), I cannot see well (non vedo bene).</li><li>Per gli infortuni: I fell (sono caduto), I twisted my ankle (mi sono storto la caviglia), I cut my finger (mi sono tagliato un dito), It is swollen (è gonfio), It is bleeding (sta sanguinando).</li><li>Per descrivere il dolore aiuta la scala semplice: It hurts a little (fa un po' male), It hurts a lot (fa molto male), The pain is getting worse (il dolore sta peggiorando).</li><li>Chiedi sempre cosa fare dopo: What can I do now? (Cosa posso fare ora?), Do I need an X-ray? (Serve una radiografia?), Can I travel tomorrow? (Posso viaggiare domani?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In vacanza a Malta cadi dagli scalini di una chiesa e la caviglia si gonfia. Al pronto soccorso dici: I fell on the stairs. I twisted my ankle, it is swollen and it hurts a lot. Il medico capisce il meccanismo dell'infortunio, dispone la radiografia e in un'ora hai diagnosi e fasciatura: descrivere bene l'incidente ha accelerato tutto.</p></div><p><strong>Errori da evitare:</strong> dire solo pain (dolore) senza indicare la parte e l'intensità, nascondere che il dolore peggiora per non rovinare la vacanza agli altri, dimenticare di chiedere se puoi viaggiare il giorno dopo: è la domanda che decide rientri e cambi di programma.</p><p>Un consiglio in più: Salva la prescrizione dei tuoi occhiali nel telefono prima di partire: se li perdi all'estero, un ottico può rifarli in giornata solo con quei numeri, in qualsiasi paese.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Toothache è il mal di denti, ankle è la caviglia.</li><li>Swollen vuol dire gonfio, bleeding vuol dire che sanguina.</li><li>Dopo un infortunio chiedi sempre se puoi viaggiare come previsto.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come dici che hai mal di gola?",
+      "opzioni": [
+        "I have a sore throat",
+        "My throat is a pain of me",
+        "I am sore in the mouth"
+      ],
+      "corretta": 0,
+      "perche": "I have a sore throat è l'espressione corretta per il mal di gola."
+    },
+    {
+      "q": "Cosa significa «My back hurts»?",
+      "opzioni": [
+        "Ho la schiena lunga",
+        "Mi fa male la schiena",
+        "Devo tornare indietro"
+      ],
+      "corretta": 1,
+      "perche": "Hurts indica che una parte del corpo fa male: qui è la schiena."
+    },
+    {
+      "q": "In farmacia, come chiedi se serve la ricetta?",
+      "opzioni": [
+        "Is the paper ok?",
+        "Do you want my prescription paper?",
+        "Do I need a prescription?"
+      ],
+      "corretta": 2,
+      "perche": "Do I need a prescription? chiede proprio se serve la ricetta medica."
+    },
+    {
+      "q": "Il farmacista dice «twice a day, after food». Cosa devi fare?",
+      "opzioni": [
+        "Prenderlo due volte al giorno, dopo i pasti",
+        "Prenderlo due volte a settimana, a digiuno",
+        "Prenderlo solo la sera, prima dei pasti"
+      ],
+      "corretta": 0,
+      "perche": "Twice a day è due volte al giorno e after food significa dopo i pasti."
+    },
+    {
+      "q": "Come fissi un appuntamento dal medico?",
+      "opzioni": [
+        "I want a doctor now in a room",
+        "I would like to make an appointment",
+        "Give me the doctor please"
+      ],
+      "corretta": 1,
+      "perche": "I would like to make an appointment è la formula cortese e corretta per prenotare una visita."
+    },
+    {
+      "q": "Quale informazione va detta per prima al medico?",
+      "opzioni": [
+        "Il prezzo che puoi pagare",
+        "Le allergie e i farmaci abituali",
+        "Il nome del tuo albergo"
+      ],
+      "corretta": 1,
+      "perche": "Allergie e farmaci abituali sono le informazioni sanitarie più importanti e vanno dette subito."
+    },
+    {
+      "q": "Cosa chiedi con «Can you write it down, please?»",
+      "opzioni": [
+        "Di pagare dopo",
+        "Di ripetere più forte",
+        "Di scrivere le indicazioni"
+      ],
+      "corretta": 2,
+      "perche": "Write it down significa mettere per iscritto: serve per non sbagliare dosi e orari."
+    },
+    {
+      "q": "Come dichiari un'allergia alla penicillina?",
+      "opzioni": [
+        "I am allergic to penicillin",
+        "Penicillin is not my friend today",
+        "I don't eat penicillin"
+      ],
+      "corretta": 0,
+      "perche": "I am allergic to... seguito dal nome dell'allergene è la formula fissa da imparare a memoria."
+    },
+    {
+      "q": "In un'emergenza, cosa significa «Call an ambulance, please»?",
+      "opzioni": [
+        "Chiamate un taxi, per favore",
+        "Chiamate un'ambulanza, per favore",
+        "Chiamate il medico domani"
+      ],
+      "corretta": 1,
+      "perche": "Ambulance è l'ambulanza: è la frase dell'aiuto urgente."
+    },
+    {
+      "q": "Ti sei storto la caviglia ed è gonfia. Quale frase è corretta?",
+      "opzioni": [
+        "I twisted my ankle, it is swollen",
+        "My ankle is happy and big",
+        "I broke the stairs with foot"
+      ],
+      "corretta": 0,
+      "perche": "Twisted my ankle dice la storta e swollen dice che è gonfia."
+    }
+  ]
+},
+{
+  "id": "spagnolo-accogliere-clienti",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Spagnolo per accogliere clienti",
+  "livello": "Intermedio",
+  "descrizione": "Lo spagnolo gentile e pratico per chi accoglie clienti ispanofoni in negozio, in albergo, al ristorante o in un B&B siciliano: benvenuto, informazioni, prezzi, prenotazioni, consigli sul territorio e saluti che lasciano un buon ricordo. Ogni frase spagnola è accompagnata dalla traduzione italiana.",
+  "lezioni": [
+    { "video": "video-lezioni/spagnolo-accogliere-clienti/lezione-1.mp4", "pdf": "pdf-lezioni/spagnolo-accogliere-clienti/lezione-1.pdf",
+      "t": "Il benvenuto in spagnolo: calore e professionalità",
+      "testo": "<p>Un cliente spagnolo che entra in una piccola attività siciliana si sente subito a casa se viene salutato nella sua lingua, anche solo con poche frasi corrette. Lo spagnolo dell'accoglienza è caldo e diretto: saluto secondo l'ora, benvenuto con il nome dell'attività, offerta di aiuto. Questa lezione costruisce i primi due minuti di rapporto, quelli che decidono se il cliente si rilassa, chiede e alla fine compra o prenota volentieri.</p><p>Per procedere, segui questi passi:</p><ol><li>Saluta secondo l'ora: Buenos días (buongiorno, la mattina), Buenas tardes (buon pomeriggio e buona sera), Buenas noches (buonasera tardi e buonanotte).</li><li>Dai il benvenuto con il nome: Bienvenidos a nuestra tienda (benvenuti nel nostro negozio), Bienvenidos a Sicilia (benvenuti in Sicilia).</li><li>Offri aiuto subito: ¿En qué puedo ayudarle? (In cosa posso aiutarla?), ¿Busca algo en particular? (Cerca qualcosa in particolare?).</li><li>Presentati in una frase: Me llamo Anna y estoy aquí para lo que necesite (mi chiamo Anna e sono qui per ciò di cui ha bisogno).</li><li>Se il cliente parla in fretta, guadagna tempo con cortesia: Un momento, por favor. Hablo un poco de español (un momento, per favore. Parlo un poco di spagnolo).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In un negozio di ceramiche a Termini Imerese entra una coppia di Madrid. La titolare sorride: Buenos días, bienvenidos. ¿En qué puedo ayudarles? La coppia si illumina, chiede dei piatti dipinti a mano e resta venti minuti. Il benvenuto nella loro lingua ha trasformato una visita veloce in una vendita e in una recensione entusiasta.</p></div><p><strong>Errori da evitare:</strong> usare sempre hola in ogni contesto anche formale senza aggiungere il saluto per ora, dare del tu a un cliente anziano mai visto: con i clienti nuovi si parte dal lei, usted implicito nelle forme ayudarle, restare in silenzio se non capisci invece di dirlo con la frase preparata.</p><p>Un consiglio in più: Impara il benvenuto della tua attività come un biglietto da visita parlato: saluto, nome del negozio e offerta di aiuto in un'unica frase fluida, ripetuta finché esce naturale.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Buenos días, buenas tardes e buenas noches coprono tutta la giornata.</li><li>Bienvenidos è la parola del benvenuto per più persone o un gruppo.</li><li>¿En qué puedo ayudarle? apre ogni accoglienza con professionalità.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-accogliere-clienti/lezione-2.mp4", "pdf": "pdf-lezioni/spagnolo-accogliere-clienti/lezione-2.pdf",
+      "t": "Capire cosa cerca il cliente e presentare i prodotti",
+      "testo": "<p>Dopo il benvenuto arriva la parte commerciale: capire cosa cerca il cliente, mostrargli le alternative giuste e descrivere i prodotti con parole semplici e convincenti. In spagnolo bastano aggettivi chiari — fatto a mano, tipico, fresco, di qualità — e frasi brevi che guidano senza pressare. Questa lezione ti dà le domande per capire il bisogno e le frasi per presentare un prodotto siciliano a un cliente spagnolo curioso.</p><p>Per procedere, segui questi passi:</p><ol><li>Chiedi il bisogno con gentilezza: ¿Es para usted o es un regalo? (È per lei o è un regalo?), ¿Qué tamaño busca? (Che misura cerca?), ¿Tiene algún color preferido? (Ha un colore preferito?).</li><li>Presenta con gli aggettivi del valore: Es un producto típico de Sicilia (è un prodotto tipico della Sicilia), Está hecho a mano (è fatto a mano), Es de muy buena calidad (è di ottima qualità).</li><li>Offri alternative senza confondere: Tenemos este modelo y también este otro, más grande (abbiamo questo modello e anche quest'altro, più grande).</li><li>Invita a toccare e provare: Puede tocarlo, sin problema (può toccarlo, senza problema), Puede probarlo si quiere (può provarlo se vuole).</li><li>Racconta in una frase la storia del prodotto: Lo hace un artesano de nuestro pueblo (lo fa un artigiano del nostro paese). Le storie vendono più degli aggettivi.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un cliente spagnolo cerca un regalo per la madre. Chiedi: ¿Es un regalo? ¿Busca algo típico? Poi mostri una sciarpa: Es de lana, hecha a mano por una señora de aquí. Le gusta a muchas clientas para regalo. Il cliente la compra e chiede anche il biglietto da visita: hai capito il bisogno, raccontato il prodotto e creato un cliente che tornerà.</p></div><p><strong>Errori da evitare:</strong> presentare dieci prodotti uno dopo l'altro senza aver capito cosa cerca il cliente, usare aggettivi esagerati per tutto (se tutto è maravilloso, niente lo è davvero), insistere dopo un no gracias chiaro: la gentilezza lascia la porta aperta, l'insistenza la chiude.</p><p>Un consiglio in più: Prepara in spagnolo la descrizione di trenta secondi dei tuoi tre prodotti principali: materiale, chi lo fa, perché è speciale. Sono le tre frasi che userai ogni settimana.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Capire regalo, misura e colore viene prima di mostrare i prodotti.</li><li>Hecho a mano e típico de Sicilia sono gli aggettivi del valore locale.</li><li>Una frase di storia vera vale più di cinque aggettivi generici.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-accogliere-clienti/lezione-3.mp4", "pdf": "pdf-lezioni/spagnolo-accogliere-clienti/lezione-3.pdf",
+      "t": "Prezzi, sconti e pagamento senza malintesi",
+      "testo": "<p>Prezzi e pagamenti sono il momento in cui la lingua deve essere precisissima: una cifra capita male crea discussioni anche tra persone in buona fede. In spagnolo i numeri si dicono con calma, si ripetono e si mostrano scritti o sul display. Questa lezione copre prezzi, sconti dichiarati onestamente, metodi di pagamento e ricevuta, con le frasi per confermare ogni passaggio prima di chiudere la vendita.</p><p>Per procedere, segui questi passi:</p><ol><li>Dì il prezzo in parole e mostralo: Cuesta veinticinco euros (costa venticinque euro), El precio está aquí, en la etiqueta (il prezzo è qui, sull'etichetta).</li><li>Per i totali ricapitola le voci: Son diez euros de esto y quince de esto otro: veinticinco en total (sono dieci euro di questo e quindici di quest'altro: venticinque in totale).</li><li>Per gli sconti usa solo promesse vere: Hoy tenemos un descuento del diez por ciento (oggi abbiamo uno sconto del dieci per cento), Este producto no tiene descuento (questo prodotto non ha sconto).</li><li>Chiedi il metodo di pagamento: ¿Cómo quiere pagar, con tarjeta o en efectivo? (Come vuole pagare, con carta o in contanti?).</li><li>Chiudi con ricevuta e ringraziamento: Aquí tiene el recibo. Muchas gracias por su compra (ecco la ricevuta. Grazie mille per il suo acquisto).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una cliente di Barcellona compra olio e pasta per un totale che capisce male al primo annuncio. La negoziante ricapitola con calma mostrando i prodotti: El aceite son doce euros, la pasta son seis: dieciocho euros en total. ¿Con tarjeta? Sì con carta. Pagamento liscio, nessun imbarazzo: il ricapitolo voce per voce ha fatto chiarezza prima della cassa.</p></div><p><strong>Errori da evitare:</strong> dire i prezzi velocemente e una volta sola, promettere sconti non previsti per chiudere la vendita (il cliente se ne accorge al pagamento e la fiducia cade), non mostrare mai il totale scritto quando le cifre sono alte.</p><p>Un consiglio in più: Tieni alla cassa un piccolo calcolatore o un foglio: scrivere il totale mentre lo dici è il gesto professionale che elimina il novanta per cento dei malintesi sui prezzi, in qualsiasi lingua.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Il prezzo si dice in parole e si mostra scritto o sull'etichetta.</li><li>Il totale si ricapitola voce per voce prima del pagamento.</li><li>Tarjeta è la carta, efectivo sono i contanti, recibo è la ricevuta.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-accogliere-clienti/lezione-4.mp4", "pdf": "pdf-lezioni/spagnolo-accogliere-clienti/lezione-4.pdf",
+      "t": "Prenotazioni al telefono e per messaggio",
+      "testo": "<p>Molti clienti spagnoli prenotano un tavolo, una camera o una visita con una telefonata o un messaggio in spagnolo. Le informazioni da raccogliere sono sempre le stesse: nome, giorno, ora, numero di persone e un telefono di contatto. Questa lezione prepara le domande standard, le conferme da ripetere e il messaggio scritto di conferma, che è la prova gentile dell'accordo e riduce le mancate presentazioni.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri la telefonata con attività e disponibilità: Hotel Luna, buenos días. ¿En qué puedo ayudarle? (Hotel Luna, buongiorno. In cosa posso aiutarla?).</li><li>Raccogli i dati uno alla volta: ¿Para qué día? (Per che giorno?), ¿A qué hora? (A che ora?), ¿Para cuántas personas? (Per quante persone?), ¿A nombre de quién? (A nome di chi?).</li><li>Chiedi il contatto e dettalo indietro: ¿Me deja un número de teléfono, por favor? (Mi lascia un numero di telefono, per favore?) e ripeti le cifre lentamente.</li><li>Conferma ricapitolando tutto: Entonces: sábado, a las ocho, mesa para cuatro, a nombre de García. ¿Es correcto? (Allora: sabato, alle otto, tavolo per quattro, a nome García. È corretto?).</li><li>Chiudi promettendo e mantenendo la conferma scritta: Le envío un mensaje de confirmación (le invio un messaggio di conferma).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Un ristorante di Cefalù riceve la chiamata di una famiglia spagnola. L'addetta raccoglie: viernes, a las nueve, cinco personas, nombre Fernández, e il telefono ripetuto cifra per cifra. Poi invia il messaggio: Confirmamos su mesa para el viernes a las 21:00, 5 personas. Grazie. Il venerdì la famiglia arriva puntuale e mostra il messaggio: prenotazione perfetta da entrambe le parti.</p></div><p><strong>Errori da evitare:</strong> prendere prenotazioni senza chiedere il telefono (se cambia qualcosa non puoi avvisare), confondere le date dettate in fretta senza ricapitolare, dimenticare la conferma scritta promessa: va inviata entro pochi minuti, non la sera.</p><p>Un consiglio in più: Crea un modello di messaggio di conferma in spagnolo con spazi per giorno, ora e persone: lo compili in trenta secondi e ogni prenotazione telefonica diventa subito anche una prenotazione scritta.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Giorno, ora, persone, nome e telefono: i cinque dati di ogni prenotazione.</li><li>Il ricapitolo con ¿Es correcto? chiude la telefonata senza dubbi.</li><li>La conferma scritta va inviata subito, come promesso.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-accogliere-clienti/lezione-5.mp4", "pdf": "pdf-lezioni/spagnolo-accogliere-clienti/lezione-5.pdf",
+      "t": "Consigliare il territorio: mare, cibo e luoghi da vedere",
+      "testo": "<p>Il cliente spagnolo in Sicilia chiede quasi sempre tre cose: dove andare al mare, dove mangiare bene e cosa vale la pena vedere in poco tempo. Rispondere in spagnolo con consigli veri e distanze chiare trasforma un negoziante o un albergatore in un punto di riferimento del viaggio. Questa lezione dà le frasi per consigliare luoghi, piatti e tempi, con la misura giusta tra entusiasmo e informazioni pratiche.</p><p>Per procedere, segui questi passi:</p><ol><li>Consiglia il mare con distanze: La playa más bonita está a diez minutos en coche (la spiaggia più bella è a dieci minuti in auto), Se puede ir a pie (si può andare a piedi).</li><li>Consiglia i luoghi con una ragione breve: El centro histórico es precioso, sobre todo al atardecer (il centro storico è bellissimo, soprattutto al tramonto).</li><li>Consiglia il cibo con i nomi veri: Tiene que probar la pasta con sardinas y los cannoli (deve provare la pasta con le sarde e i cannoli).</li><li>Dai tempi e orari utili: El museo abre de nueve a seis (il museo apre dalle nove alle sei), Es mejor ir por la mañana temprano (è meglio andare la mattina presto).</li><li>Segna i consigli su una mappa o un foglio: Le marco aquí los tres lugares (le segno qui i tre luoghi). Il foglio resta in tasca al cliente tutto il giorno.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Una coppia di Siviglia ha solo un pomeriggio libero. In albergo consigli: Por la tarde, vayan al centro histórico y a la catedral. Luego, un helado aquí cerca, es el mejor del pueblo. Mañana, la playa de aquí al lado, a cinco minutos a pie. La coppia segue il piano, torna felice e lo racconta nella recensione nominando l'albergo: un buon consiglio vale quanto una camera in più.</p></div><p><strong>Errori da evitare:</strong> consigliare solo i posti più famosi e affollati senza alternative, dare distanze vaghe come lejos o cerca senza minuti o mezzi, consigliare ristoranti in cui non mangeresti tu: il cliente lo capisce alla prima forchettata.</p><p>Un consiglio in più: Prepara una scheda in spagnolo con i tuoi cinque consigli del cuore — spiaggia, luogo, piatto, dolce, passeggiata — con distanze e orari: è il foglio più fotografato dai clienti stranieri.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Ogni consiglio unisce luogo, ragione breve e distanza chiara.</li><li>Atardecer è il tramonto, a pie significa a piedi.</li><li>I consigli segnati su mappa o foglio accompagnano il cliente tutto il giorno.</li></ul></div>"
+    },
+    { "video": "video-lezioni/spagnolo-accogliere-clienti/lezione-6.mp4", "pdf": "pdf-lezioni/spagnolo-accogliere-clienti/lezione-6.pdf",
+      "t": "Problemi, reclami e congedi che lasciano la porta aperta",
+      "testo": "<p>Anche con i clienti spagnoli può nascere un problema: un ritardo, un errore in un ordine, una camera diversa dall'attesa. Gestirlo in spagnolo con scusa breve, ascolto e soluzione concreta salva il rapporto e spesso la recensione. E quando tutto va bene, il congedo è l'ultima impressione: ringraziare, augurare buon viaggio e invitare a tornare con frasi calde e sincere chiude il cerchio aperto dal benvenuto.</p><p>Per procedere, segui questi passi:</p><ol><li>Accogli il problema con scusa e ascolto: Lo siento mucho. Cuénteme qué ha pasado (mi dispiace molto. Mi racconti cosa è successo).</li><li>Non giustificarti a lungo: riconosci e proponi: Tiene razón. Lo resolvemos ahora mismo (ha ragione. Lo risolviamo subito).</li><li>Offri una soluzione con tempi: En diez minutos tendrá la otra habitación lista (tra dieci minuti avrà l'altra camera pronta).</li><li>Verifica la chiusura del problema: ¿Está todo bien ahora? ¿Necesita algo más? (Ora è tutto a posto? Ha bisogno di altro?).</li><li>Congeda con calore: Muchas gracias por su visita. Que tengan un buen viaje y esperamos verles otra vez (grazie mille per la visita. Buon viaggio e speriamo di rivedervi ancora).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In un B&B, una cliente spagnola trova la camera diversa dalla foto. La titolare non discute: Lo siento, tiene razón. Le preparo ahora la habitación del jardín, más tranquila, al mismo precio. Venti minuti dopo la cliente è nella nuova camera con un dolce di benvenuto. Nel congedo dice: Volveremos el año que viene. Un problema gestito bene ha creato una cliente fedele.</p></div><p><strong>Errori da evitare:</strong> rispondere a un reclamo spiegando le colpe di altri prima di scusarsi, promettere soluzioni senza tempi per chiudere la conversazione, congedare in fretta con un adiós secco dopo un soggiorno intero: il saluto finale pesa quanto il benvenuto.</p><p>Un consiglio in più: Memorizza la tua frase ponte per i problemi — scusa, riconoscimento, soluzione con tempo — e usala identica ogni volta: la calma ripetuta è ciò che i clienti ricordano come professionalità.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Lo siento e tiene razón aprono la soluzione, non la discussione.</li><li>Ogni soluzione si annuncia con un tempo preciso.</li><li>Il congedo caldo con invito a tornare chiude il rapporto nel modo giusto.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come saluti un cliente che entra alle quattro del pomeriggio?",
+      "opzioni": [
+        "Buenas noches",
+        "Buenas tardes",
+        "Buenos días"
+      ],
+      "corretta": 1,
+      "perche": "Buenas tardes copre pomeriggio e prima serata; buenos días è per la mattina."
+    },
+    {
+      "q": "Cosa significa «Bienvenidos a Sicilia»?",
+      "opzioni": [
+        "Arrivederci dalla Sicilia",
+        "Benvenuti in Sicilia",
+        "Buona visita in Sicilia"
+      ],
+      "corretta": 1,
+      "perche": "Bienvenidos è il benvenuto dato a più persone o a un gruppo."
+    },
+    {
+      "q": "Come offri aiuto a un cliente appena entrato?",
+      "opzioni": [
+        "¿Qué quiere?",
+        "Pase y mire solo",
+        "¿En qué puedo ayudarle?"
+      ],
+      "corretta": 2,
+      "perche": "¿En qué puedo ayudarle? è la formula cortese e professionale per offrire aiuto."
+    },
+    {
+      "q": "Un prodotto «está hecho a mano». Cosa significa?",
+      "opzioni": [
+        "È fatto a macchina",
+        "È fatto a mano",
+        "È fatto su ordinazione ieri"
+      ],
+      "corretta": 1,
+      "perche": "Hecho a mano significa realizzato artigianalmente, a mano."
+    },
+    {
+      "q": "Come chiedi se il cliente paga con carta o contanti?",
+      "opzioni": [
+        "¿Cómo quiere pagar, con tarjeta o en efectivo?",
+        "¿Paga ahora o paga mañana?",
+        "¿Tiene dinero para esto?"
+      ],
+      "corretta": 0,
+      "perche": "Tarjeta è la carta ed efectivo sono i contanti: la domanda copre le due opzioni."
+    },
+    {
+      "q": "Cosa raccogli per primo in una prenotazione telefonica?",
+      "opzioni": [
+        "Solo il nome e chiudi",
+        "Giorno, ora, persone, nome e telefono",
+        "Il pagamento anticipato"
+      ],
+      "corretta": 1,
+      "perche": "I cinque dati — giorno, ora, persone, nome e telefono — rendono completa ogni prenotazione."
+    },
+    {
+      "q": "Come confermi una prenotazione prima di chiudere la chiamata?",
+      "opzioni": [
+        "Diciendo adiós rápido",
+        "Con un mensaje mañana",
+        "Ricapitulando tutto e chiedendo ¿Es correcto?"
+      ],
+      "corretta": 2,
+      "perche": "Il ricapitolo completo con la domanda di conferma elimina errori di data e ora."
+    },
+    {
+      "q": "«La playa está a cinco minutos a pie» significa:",
+      "opzioni": [
+        "La spiaggia è a cinque minuti a piedi",
+        "La spiaggia è chiusa per cinque minuti",
+        "La spiaggia è a cinque chilometri"
+      ],
+      "corretta": 0,
+      "perche": "A pie vuol dire a piedi: distanza e mezzo vanno sempre detti insieme."
+    },
+    {
+      "q": "Un cliente segnala un problema. Qual è la prima frase giusta?",
+      "opzioni": [
+        "No es mi culpa",
+        "Lo siento mucho. Cuénteme qué ha pasado",
+        "Espere a mañana, por favor"
+      ],
+      "corretta": 1,
+      "perche": "Scusa e ascolto vengono prima di qualsiasi spiegazione o soluzione."
+    },
+    {
+      "q": "Come congedi una coppia augurando buon viaggio?",
+      "opzioni": [
+        "Adiós y nada más",
+        "Que tengan un buen viaje y esperamos verles otra vez",
+        "Vuelvan a pagar pronto"
+      ],
+      "corretta": 1,
+      "perche": "Augurio di buon viaggio e invito a tornare chiudono il rapporto con calore."
+    }
+  ]
+},
+{
+  "id": "francese-per-viaggiare",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Francese per viaggiare",
+  "livello": "Base",
+  "descrizione": "Il francese pratico per un viaggio in Francia o in un paese francofono: salutare con cortesia, chiedere indicazioni, prenotare un albergo, ordinare al ristorante e risolvere i piccoli imprevisti. Ogni frase francese è accompagnata dalla traduzione italiana, con attenzione alla pronuncia semplice e alle formule di cortesia che i francesi apprezzano moltissimo.",
+  "lezioni": [
+    { "video": "video-lezioni/francese-per-viaggiare/lezione-1.mp4", "pdf": "pdf-lezioni/francese-per-viaggiare/lezione-1.pdf",
+      "t": "Saluti e cortesia alla francese: la chiave di tutto",
+      "testo": "<p>In Francia la cortesia non è un optional: entrare in un negozio senza salutare viene percepito come maleducazione, mentre un bonjour detto con un sorriso apre tutte le porte. Il francese dei saluti è semplice ma ha regole precise: si saluta ogni persona, si usa vous con chi non si conosce e si ringrazia spesso. Questa lezione ti dà le formule che rendono gentile ogni scambio successivo, anche se poi continui a gesti.</p><p>Per procedere, segui questi passi:</p><ol><li>Saluta sempre entrando: Bonjour (buongiorno, per tutto il giorno fino al tardo pomeriggio), Bonsoir (buonasera, dalla sera in poi).</li><li>Usa le formule di base: Merci beaucoup (grazie mille), S'il vous plaît (per favore), Excusez-moi (mi scusi), Pardon (mi scusi, per passare o per un piccolo urto).</li><li>Presentati in due frasi: Je m'appelle Marco (mi chiamo Marco), Je suis italien (sono italiano).</li><li>Chiedi con cortesia: Je voudrais... (vorrei...), Pourriez-vous m'aider? (Potrebbe aiutarmi?).</li><li>Congedati bene: Au revoir (arrivederci), Bonne journée (buona giornata), Bon voyage (buon viaggio).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Parigi entri in una piccola panetteria e dici subito: Bonjour, je voudrais une baguette, s'il vous plaît. La commessa sorride, ti serve e aggiunge un consiglio sul dolce del giorno. Il segreto non è la baguette: è quel bonjour iniziale che in Francia vale come una stretta di mano e cambia il tono di tutto lo scambio.</p></div><p><strong>Errori da evitare:</strong> entrare in un negozio o in un ristorante senza salutare nessuno, usare tu con persone appena conosciute (con gli sconosciuti si usa sempre vous), dimenticare s'il vous plaît dopo una richiesta: senza, la frase suona come un ordine.</p><p>Un consiglio in più: Metti il bonjour in automatico come il gesto di aprire una porta: ogni luogo chiuso in cui entri, prima bonjour, poi tutto il resto. Dopo due giorni di viaggio verrà naturale anche a te.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Bonjour entrando è obbligatorio in Francia, non facoltativo.</li><li>Vous è la forma da usare con chi non si conosce.</li><li>Merci, s'il vous plaît ed excusez-moi rendono gentile ogni frase.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-per-viaggiare/lezione-2.mp4", "pdf": "pdf-lezioni/francese-per-viaggiare/lezione-2.pdf",
+      "t": "Chiedere indicazioni e muoversi in città",
+      "testo": "<p>Perdersi in una città francese è facile, ritrovarsi anche, se sai chiedere e riconoscere le parole delle risposte: destra, sinistra, dritto, vicino, lontano. I francesi rispondono volentieri a chi chiede con cortesia, ma parlano in fretta: per questo servono le frasi per far ripetere e per farsi mostrare la strada su una mappa. Questa lezione prepara domande, risposte tipiche e frasi per taxi, metro e autobus.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri sempre con cortesia: Excusez-moi, je cherche la gare (mi scusi, cerco la stazione), Où se trouve la cathédrale? (Dove si trova la cattedrale?).</li><li>Impara le direzioni: à droite (a destra), à gauche (a sinistra), tout droit (sempre dritto), au coin de la rue (all'angolo della strada).</li><li>Impara le distanze: C'est près (è vicino), C'est loin (è lontano), à cinq minutes à pied (a cinque minuti a piedi).</li><li>Per i mezzi: Où est la station de métro? (Dov'è la stazione della metro?), Un ticket, s'il vous plaît (un biglietto, per favore), Je voudrais aller à cette adresse (vorrei andare a questo indirizzo).</li><li>Se non capisci, chiedi aiuto pratico: Pouvez-vous répéter lentement? (Può ripetere lentamente?), Pouvez-vous me le montrer sur la carte? (Può mostrarmelo sulla mappa?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Lione cerchi il museo ma il telefono è scarico. Ferma una signora: Excusez-moi, je cherche le musée, s'il vous plaît. Lei risponde in fretta, tu sorridi: Lentement, s'il vous plaît. Lei rallenta: Tout droit, puis à gauche, c'est près. Cinque minuti dopo sei al museo: la frase per far rallentare ha fatto la differenza tra capire e annuire a vuoto.</p></div><p><strong>Errori da evitare:</strong> annuire a indicazioni non capite per imbarazzo, confondere à droite (destra) e à gauche (sinistra) sotto pressione: ripetile sempre guardando le tue mani, chiedere indicazioni senza la parola magica iniziale excusez-moi.</p><p>Un consiglio in più: Scrivi sul telefono, in francese, l'indirizzo dell'albergo e dei tre luoghi che vuoi vedere: mostrarli scritti a chi chiedi elimina gli errori di pronuncia proprio quando la batteria o la calma mancano.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Je cherche significa cerco: è la formula per chiedere un luogo.</li><li>À droite, à gauche e tout droit sono le tre direzioni fondamentali.</li><li>Lentement, s'il vous plaît fa rallentare chi ti risponde.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-per-viaggiare/lezione-3.mp4", "pdf": "pdf-lezioni/francese-per-viaggiare/lezione-3.pdf",
+      "t": "In albergo: prenotare, arrivare e chiedere",
+      "testo": "<p>L'albergo francese usa un linguaggio gentile e prevedibile: prenotazione, camera, notti, colazione, chiave. Con le frasi di questa lezione puoi prenotare per telefono o per messaggio, fare l'arrivo senza intoppi, chiedere ciò che ti serve durante il soggiorno e segnalare un piccolo problema con cortesia. In Francia una richiesta ben formulata ottiene quasi sempre una soluzione rapida.</p><p>Per procedere, segui questi passi:</p><ol><li>Prenota con le basi: Je voudrais réserver une chambre (vorrei prenotare una camera), pour deux nuits (per due notti), pour deux personnes (per due persone).</li><li>All'arrivo: J'ai une réservation au nom de Rossi (ho una prenotazione a nome Rossi), À quelle heure est le petit déjeuner? (A che ora è la colazione?).</li><li>Chiedi i servizi: Où est l'ascenseur? (Dov'è l'ascensore?), Quel est le code du wifi? (Qual è il codice del wifi?), La chambre a la climatisation? (La camera ha l'aria condizionata?).</li><li>Durante il soggiorno: Je voudrais une autre serviette, s'il vous plaît (vorrei un altro asciugamano, per favore).</li><li>Segnala un problema con calma: Excusez-moi, il n'y a pas d'eau chaude dans ma chambre (mi scusi, nella mia camera non c'è acqua calda).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Arrivi in un albergo a Bordeaux dopo un lungo viaggio. Alla reception dici: Bonsoir, j'ai une réservation au nom de Bianchi, pour trois nuits. Poi chiedi colazione e wifi. In due minuti sei in camera con tutto chiaro: orari, codice e piano. La prenotazione detta con nome e notti precise ha evitato ogni ricerca e ogni attesa.</p></div><p><strong>Errori da evitare:</strong> arrivare senza dire il nome della prenotazione e aspettare che indovinino, chiedere la colazione il secondo giorno senza averne chiesto l'orario il primo, segnalare un problema solo alla partenza nelle recensioni invece che subito alla reception.</p><p>Un consiglio in più: Fotografa la conferma della prenotazione con nome, date e prezzo: mostrarla alla reception risolve in silenzio qualsiasi dubbio su notti e tariffe, in qualunque lingua.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Réservation, chambre e nuits sono le tre parole dell'albergo.</li><li>Petit déjeuner è la colazione, serviette è l'asciugamano.</li><li>I problemi si segnalano subito, con stanza e fatto preciso.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-per-viaggiare/lezione-4.mp4", "pdf": "pdf-lezioni/francese-per-viaggiare/lezione-4.pdf",
+      "t": "Al ristorante e al café: ordinare come un ospite gradito",
+      "testo": "<p>Mangiare in Francia è un rito piacevole con regole semplici: si saluta entrando, si chiede un tavolo, si ordina con je voudrais e si ringrazia spesso. Il menu ha parole ricorrenti che vale la pena conoscere prima di sedersi, dalle portate ai metodi di cottura. Questa lezione ti porta dall'ingresso al conto con le frasi giuste, incluse allergie ed esigenze da dichiarare subito al cameriere.</p><p>Per procedere, segui questi passi:</p><ol><li>Chiedi il tavolo: Bonjour, une table pour deux, s'il vous plaît (buongiorno, un tavolo per due, per favore), J'ai une réservation pour vingt heures (ho una prenotazione per le venti).</li><li>Leggi il menu con le parole chiave: entrée (antipasto), plat principal (piatto principale), dessert (dolce), boissons (bevande), du jour (del giorno).</li><li>Ordina con cortesia: Je voudrais le poisson, s'il vous plaît (vorrei il pesce, per favore), Pour moi, la soupe (per me, la zuppa).</li><li>Dichiara subito le esigenze: Je suis allergique aux noix (sono allergico alla frutta secca), Sans piment, s'il vous plaît (senza piccante, per favore).</li><li>Chiudi bene: L'addition, s'il vous plaît (il conto, per favore), C'était délicieux, merci (era delizioso, grazie). Un complimento sincero è ricordato.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In un bistrot a Marsiglia ordini: Je voudrais le plat du jour et une carafe d'eau, s'il vous plaît. Poi dichiari: Sans noix, je suis allergique. Il cameriere annuisce e segna tutto. A fine pasto: L'addition, s'il vous plaît. C'était très bon, merci. Hai mangiato sicuro, hai pagato senza attese e hai lasciato il ricordo di un ospite gentile.</p></div><p><strong>Errori da evitare:</strong> chiamare il cameriere alzando la voce o schioccando le dita (in Francia è considerato molto scortese), non dichiarare un'allergia contando di riconoscere gli ingredienti a vista, andarsene senza salutare: au revoir si dice anche uscendo da un café.</p><p>Un consiglio in più: Impara a memoria la frase delle tue allergie in francese e dilla appena ti siedi, prima ancora di aprire il menu: è l'unica frase del pasto che non ammette improvvisazioni.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Je voudrais più s'il vous plaît è la formula per ordinare.</li><li>Entrée è l'antipasto e addition è il conto.</li><li>Le allergie si dichiarano appena seduti, a memoria.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-per-viaggiare/lezione-5.mp4", "pdf": "pdf-lezioni/francese-per-viaggiare/lezione-5.pdf",
+      "t": "Shopping, prezzi e piccoli acquisti",
+      "testo": "<p>Nei negozi e nei mercati francesi le frasi utili sono poche: guardare senza impegno, chiedere un prezzo, provare un capo, chiedere una taglia diversa e pagare. I mercati all'aperto, poi, sono il luogo migliore per esercitarsi: i venditori parlano volentieri con chi prova a usare il francese. Questa lezione unisce negozio e mercato, con le formule per chiedere, confrontare e concludere un acquisto con un sorriso.</p><p>Per procedere, segui questi passi:</p><ol><li>Entra e saluta, poi rassicura: Bonjour, je regarde seulement, merci (buongiorno, sto solo guardando, grazie).</li><li>Chiedi i prezzi: Combien ça coûte? (Quanto costa?), C'est combien, le kilo? (Quanto costa al chilo?), al mercato è la domanda regina.</li><li>Per i capi: Je peux essayer? (Posso provarlo?), Vous avez une taille plus petite? (Avete una taglia più piccola?), più grande è plus grande.</li><li>Per trattative leggere solo dove è uso, come ai mercati delle pulci: Vous pouvez faire un petit prix? (Può farmi un piccolo sconto?). In boutique non si contratta.</li><li>Paga e saluta: Je paie par carte (pago con la carta), Merci beaucoup, au revoir (grazie mille, arrivederci).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al mercato di Nizza vuoi le olive e il formaggio. Chiedi: C'est combien, le kilo? E poi: Je voudrais deux cents grammes de fromage, s'il vous plaît. Il venditore pesa, sorride e aggiunge un assaggio di un'altra varietà. Con due domande e una richiesta precisa hai fatto la spesa come una persona del posto, non come un turista a gesti.</p></div><p><strong>Errori da evitare:</strong> toccare tutta la merce ai mercati senza chiedere (in Francia ai banchi di frutta spesso serve il venditore), contrattare in una boutique dove non è uso, uscire da un negozio senza au revoir: il saluto di uscita è atteso quanto quello di entrata.</p><p>Un consiglio in più: Porta sempre una borsa di tela e qualche moneta: ai mercati francesi la spesa è veloce, i sacchetti non sono scontati e le piccole somme in contanti fanno scorrere la fila e i sorrisi.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Combien ça coûte? è la domanda per ogni prezzo.</li><li>Taille è la taglia, essayer significa provare un capo.</li><li>Nei negozi francesi si saluta entrando e uscendo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/francese-per-viaggiare/lezione-6.mp4", "pdf": "pdf-lezioni/francese-per-viaggiare/lezione-6.pdf",
+      "t": "Imprevisti in viaggio: salute, oggetti persi e aiuto",
+      "testo": "<p>Un viaggio sereno si misura anche da come si affronta un imprevisto: un malessere, un portafoglio perso, un treno cancellato. In francese le frasi di emergenza sono brevi e vanno sapute prima, perché in quei momenti non c'è tempo di cercare sul telefono con le mani che tremano. Questa lezione raccoglie farmacia, aiuto urgente e oggetti smarriti, con le parole per spiegare cosa è successo in modo semplice e credibile.</p><p>Per procedere, segui questi passi:</p><ol><li>Per la salute: Je ne me sens pas bien (non mi sento bene), J'ai mal à la tête (ho mal di testa), J'ai de la fièvre (ho la febbre), Où est la pharmacie? (Dov'è la farmacia?).</li><li>In farmacia: Je voudrais quelque chose pour le rhume (vorrei qualcosa per il raffreddore), Il faut une ordonnance? (Serve la ricetta?).</li><li>Per gli oggetti persi: J'ai perdu mon portefeuille (ho perso il portafoglio), J'ai perdu mon passeport (ho perso il passaporto), J'ai oublié mon téléphone dans le train (ho dimenticato il telefono sul treno).</li><li>Per aiuto urgente: J'ai besoin d'aide (ho bisogno di aiuto), Appelez une ambulance, s'il vous plaît (chiamate un'ambulanza, per favore), C'est une urgence (è un'urgenza).</li><li>Per i trasporti saltati: Mon train est annulé (il mio treno è cancellato), Quel est le prochain train? (Qual è il prossimo treno?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Strasburgo non trovi più il portafoglio dopo il mercato. Al banco informazioni dici con calma: Excusez-moi, j'ai perdu mon portefeuille, probablement au marché. Ti indicano l'ufficio oggetti smarriti e prendono il tuo numero. Due ore dopo ti richiamano: un venditore lo ha consegnato. La frase giusta, detta subito al posto giusto, ha avviato la catena che lo ha ritrovato.</p></div><p><strong>Errori da evitare:</strong> aspettare ore prima di segnalare un oggetto perso sperando di ritrovarlo da soli, non sapere dire le proprie allergie in francese (imparale come il tuo indirizzo), partire senza una copia foto dei documenti nel telefono: in caso di smarrimento vale oro.</p><p>Un consiglio in più: Prima di partire salva nel telefono tre frasi francesi pronte — non mi sento bene, ho perso il passaporto, ho bisogno di aiuto — e una foto dei documenti: l'imprevisto si affronta con ciò che hai preparato a casa.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>J'ai perdu significa ho perso: apre ogni segnalazione di smarrimento.</li><li>Pharmacie è la farmacia, ordonnance è la ricetta.</li><li>Urgence e ambulance sono le parole dell'aiuto immediato.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Entrando in un negozio in Francia, cosa fai per prima cosa?",
+      "opzioni": [
+        "Entri in silenzio e guardi",
+        "Dici Bonjour",
+        "Chiedi subito i prezzi"
+      ],
+      "corretta": 1,
+      "perche": "In Francia salutare con bonjour entrando è una regola di cortesia fondamentale."
+    },
+    {
+      "q": "Con una persona appena conosciuta, quale forma usi?",
+      "opzioni": [
+        "Tu, sempre e subito",
+        "Vous",
+        "Il nome proprio senza formule"
+      ],
+      "corretta": 1,
+      "perche": "Vous è la forma di cortesia da usare con chi non si conosce."
+    },
+    {
+      "q": "Cosa significa «Je cherche la gare»?",
+      "opzioni": [
+        "Cerco la stazione",
+        "Aspetto il treno",
+        "Ho perso la stazione"
+      ],
+      "corretta": 0,
+      "perche": "Je cherche vuol dire cerco e gare è la stazione ferroviaria."
+    },
+    {
+      "q": "Ti indicano «tout droit, puis à gauche». Cosa fai?",
+      "opzioni": [
+        "Vai dritto e poi a destra",
+        "Torna indietro e poi a sinistra",
+        "Vai dritto e poi a sinistra"
+      ],
+      "corretta": 2,
+      "perche": "Tout droit è sempre dritto e à gauche è a sinistra."
+    },
+    {
+      "q": "Come prenoti una camera per due notti?",
+      "opzioni": [
+        "Je voudrais réserver une chambre pour deux nuits",
+        "Chambre deux, s'il vous plaît vite",
+        "Je dors deux nuits ici demain"
+      ],
+      "corretta": 0,
+      "perche": "Je voudrais réserver une chambre pour deux nuits è la frase completa e cortese."
+    },
+    {
+      "q": "In albergo leggi «petit déjeuner». Di cosa si parla?",
+      "opzioni": [
+        "Della cena piccola",
+        "Della colazione",
+        "Del pranzo veloce"
+      ],
+      "corretta": 1,
+      "perche": "Petit déjeuner è il nome francese della colazione."
+    },
+    {
+      "q": "Al ristorante, come chiedi il conto?",
+      "opzioni": [
+        "Le papier, vite",
+        "Money, s'il vous plaît",
+        "L'addition, s'il vous plaît"
+      ],
+      "corretta": 2,
+      "perche": "L'addition è il conto al ristorante e si chiede con s'il vous plaît."
+    },
+    {
+      "q": "«Je suis allergique aux noix» dichiara:",
+      "opzioni": [
+        "Che ami la frutta secca",
+        "Un'allergia alla frutta secca",
+        "Che vuoi un dolce alle noci"
+      ],
+      "corretta": 1,
+      "perche": "Je suis allergique aux... è la formula per dichiarare un'allergia alimentare."
+    },
+    {
+      "q": "Al mercato chiedi «C'est combien, le kilo?». Cosa vuoi sapere?",
+      "opzioni": [
+        "Se è fresco",
+        "Quanto costa al chilo",
+        "Se puoi assaggiare"
+      ],
+      "corretta": 1,
+      "perche": "La domanda chiede il prezzo al chilo, tipica dei banchi del mercato."
+    },
+    {
+      "q": "Hai perso il passaporto. Quale frase usi?",
+      "opzioni": [
+        "J'ai perdu mon passeport",
+        "Mon passeport est en vacances",
+        "Je cherche un papier bleu"
+      ],
+      "corretta": 0,
+      "perche": "J'ai perdu mon passeport dichiara lo smarrimento in modo chiaro e immediato."
+    }
+  ]
+},
+{
+  "id": "portoghese-da-zero",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Portoghese da zero",
+  "livello": "Base",
+  "descrizione": "Un primo percorso completo di portoghese europeo per chi parte da zero: saluti, presentazioni, numeri, indicazioni, cibo e frasi di ogni giorno per un viaggio in Portogallo o per accogliere ospiti portoghesi. Pronuncia spiegata con parole semplici e ogni frase portoghese accompagnata dalla traduzione italiana.",
+  "lezioni": [
+    { "video": "video-lezioni/portoghese-da-zero/lezione-1.mp4", "pdf": "pdf-lezioni/portoghese-da-zero/lezione-1.pdf",
+      "t": "Salutare e presentarsi in portoghese",
+      "testo": "<p>Il portoghese accoglie con calore: i saluti sono accompagnati da domande sincere su come stai e da presentazioni complete di nome, provenienza e lavoro. Per un italiano la buona notizia è che moltissime parole si assomigliano; la sfida è la pronuncia, più chiusa e musicale. Questa lezione costruisce il tuo primo scambio intero in portoghese, dal buongiorno al piacere di conoscerti, con le frasi che userai ogni giorno del viaggio.</p><p>Per procedere, segui questi passi:</p><ol><li>Saluta secondo l'ora: Bom dia (buongiorno, la mattina), Boa tarde (buon pomeriggio), Boa noite (buonasera e buonanotte).</li><li>Aggiungi la domanda di cortesia: Como está? (Come sta?), Tudo bem? (Tutto bene?), e rispondi Bem, obrigado (bene, grazie) — obrigada se a parlare è una donna.</li><li>Presentati in tre frasi: Chamo-me Luca (mi chiamo Luca), Sou italiano (sono italiano), Sou da Sicília (sono della Sicilia).</li><li>Dì dove vivi e cosa fai: Vivo em Palermo (vivo a Palermo), Trabalho numa loja (lavoro in un negozio).</li><li>Chiudi con le formule calde: Muito prazer (molto piacere), Até logo (a presto), Tenha um bom dia (le auguro una buona giornata).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Lisbona entri in una piccola libreria e saluti: Bom dia. Chamo-me Elena, sou italiana, da Sicília. A livraria sorride: Muito prazer, bem-vinda a Lisboa! In dieci secondi hai detto nome, nazionalità e provenienza in portoghese corretto, e la conversazione continua in un clima di simpatia che un semplice hello non avrebbe creato.</p></div><p><strong>Errori da evitare:</strong> dire obrigado se sei una donna (la forma cambia: obrigada per le donne, obrigado per gli uomini), usare lo spagnolo pensando che sia uguale (molte parole cambiano: grazie è obrigado, non gracias), salutare con boa noite al mattino: boa noite vale dalla sera in poi.</p><p>Un consiglio in più: Registra la tua presentazione di tre frasi sul telefono e riascoltala ogni mattina per una settimana: il portoghese si impara dall'orecchio, e la tua voce registrata è l'insegnante più paziente.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Bom dia, boa tarde e boa noite seguono le ore della giornata.</li><li>Obrigado lo dicono gli uomini, obrigada le donne.</li><li>Chamo-me, sou e vivo sono i tre verbi della presentazione.</li></ul></div>"
+    },
+    { "video": "video-lezioni/portoghese-da-zero/lezione-2.mp4", "pdf": "pdf-lezioni/portoghese-da-zero/lezione-2.pdf",
+      "t": "Numeri, prezzi, giorni e orari",
+      "testo": "<p>In viaggio i numeri portoghesi servono ovunque: prezzi al mercato, orari dei treni, giorni di apertura dei musei, numeri di telefono dettati alla reception. La serie da uno a cento ha qualche trappola per gli italiani — dois e três si pronunciano in modo particolare — ma la logica è regolare. Questa lezione costruisce numeri, giorni della settimana e il modo di chiedere e capire l'ora, che in Portogallo segue uno schema molto simile all'italiano.</p><p>Per procedere, segui questi passi:</p><ol><li>Conta a blocchi: um, dois, três, quatro, cinco (uno, due, tre, quatro, cinque), depois seis, sete, oito, nove, dez (sei, sette, otto, nove, dieci).</li><li>Costruisci le decine: vinte (venti), trinta (trenta), quarenta (quaranta), cinquenta (cinquanta), cem (cento).</li><li>Impara i giorni: segunda-feira (lunedì), terça-feira (martedì), quarta-feira (mercoledì), quinta-feira (giovedì), sexta-feira (venerdì), sábado (sabato), domingo (domenica).</li><li>Chiedi prezzi e ora: Quanto custa? (Quanto costa?), Que horas são? (Che ore sono?), A que horas abre? (A che ora apre?).</li><li>Capisci le risposte tipo: São três horas (sono le tre), Abre às nove (apre alle nove), Fecha ao domingo (chiude la domenica).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al mercato di Porto vuoi un chilo di arance. Chiedi: Quanto custa o quilo? Il venditore risponde: Dois euros e cinquenta. Tu ripeti per conferma: Dois e cinquenta, está bem. E aggiungi: Pode dar-me um quilo, por favor? Spesa fatta con numeri capiti e ripetuti: in Portogallo, come ovunque, il numero ripetuto è il numero giusto.</p></div><p><strong>Errori da evitare:</strong> confondere três (tre) pronunciandolo come in spagnolo, dire i giorni senza -feira nelle date formali (in parlato si può abbreviare, ma all'inizio meglio la forma completa), dettare il proprio numero di telefono a raffica: va detto a coppie e ripetuto.</p><p>Un consiglio in più: Allena i numeri con i prezzi veri: al mercato o al bar, prima di pagare prova a dire il totale in portoghese e poi confrontalo con lo scontrino. Ogni prezzo indovinato è un numero che non dimenticherai.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Quanto custa? è la domanda per ogni prezzo.</li><li>I giorni feriali finiscono in -feira.</li><li>São più l'ora dice che ore sono.</li></ul></div>"
+    },
+    { "video": "video-lezioni/portoghese-da-zero/lezione-3.mp4", "pdf": "pdf-lezioni/portoghese-da-zero/lezione-3.pdf",
+      "t": "Chiedere indicazioni e muoversi in Portogallo",
+      "testo": "<p>Lisbona e Porto sono città di salite, vicoli e tram: chiedere indicazioni in portoghese è una competenza da primo giorno. Le strutture sono simili all'italiano, e i portoghesi sono famosi per accompagnare le spiegazioni con gesti generosi e a volte con qualche passo insieme a te. Questa lezione ti dà le domande per luoghi e mezzi e le parole per capire le risposte senza perderti al secondo incrocio.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri con cortesia: Com licença (mi scusi, con permesso), Pode ajudar-me? (Può aiutarmi?).</li><li>Chiedi i luoghi: Onde fica a estação? (Dove si trova la stazione?), Onde há uma farmácia? (Dove c'è una farmacia?), Fica longe daqui? (È lontano da qui?).</li><li>Impara le direzioni: vire à direita (giri a destra), vire à esquerda (giri a sinistra), siga em frente (vada dritto), atravesse a rua (attraversi la strada).</li><li>Impara le posizioni: perto (vicino), longe (lontano), ao lado de (accanto a), em frente de (di fronte a), atrás de (dietro a).</li><li>Per i mezzi: Onde é a paragem do autocarro? (Dov'è la fermata dell'autobus?), Um bilhete para o centro, por favor (un biglietto per il centro, per favore).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Nel quartiere Alfama di Lisbona cerchi la cattedrale tra i vicoli. Chiedi a un anziano: Com licença, onde fica a Sé? Lui risponde: Siga em frente, depois vire à esquerda. É perto. Segui le due indicazioni e in tre minuti sei davanti alla Sé: destra, sinistra e dritto in portoghese valgono più di una mappa quando il telefono non prende tra i vicoli.</p></div><p><strong>Errori da evitare:</strong> confondere direita (destra) ed esquerda (sinistra) proprio quando sei stanco: ancorale alle mani come fai in italiano, partire senza aver capito e aver paura di chiedere la ripetizione: Pode repetir, por favor? (Può ripetere, per favore?) è sempre ben accetta.</p><p>Un consiglio in più: Impara le direzioni camminando: a ogni incrocio del tuo quartiere, per una settimana, di' a bassa voce in portoghese dove stai girando. Il corpo impara le parole nuove più in fretta dei libri.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Onde fica chiede dove si trova un luogo preciso.</li><li>À direita è a destra, à esquerda è a sinistra, em frente è dritto.</li><li>Perto significa vicino, longe significa lontano.</li></ul></div>"
+    },
+    { "video": "video-lezioni/portoghese-da-zero/lezione-4.mp4", "pdf": "pdf-lezioni/portoghese-da-zero/lezione-4.pdf",
+      "t": "Mangiare in Portogallo: ristorante, café e pasteis",
+      "testo": "<p>La tavola portoghese è semplice e generosa: pesce alla griglia, zuppe, il famoso bacalhau in mille versioni e dolci di convento come i pastéis de nata. Ordinare in portoghese è più facile che in altre lingue perché molte parole ricordano l'italiano e lo spagnolo, ma menu e formule di cortesia hanno i loro termini precisi. Questa lezione ti porta dal tavolo al conto, con le frasi per allergie e gusti da dichiarare senza esitazioni.</p><p>Per procedere, segui questi passi:</p><ol><li>Chiedi il tavolo: Uma mesa para dois, por favor (un tavolo per due, per favore), Tem uma mesa livre? (Ha un tavolo libero?).</li><li>Leggi il menu: entrada (antipasto), prato principal (piatto principale), peixe (pesce), carne (carne), sobremesa (dolce), bebida (bevanda).</li><li>Ordina i classici con le formule gentili: Queria o bacalhau grelhado (vorrei il baccalà alla griglia), Para mim, a sopa do dia (per me, la zuppa del giorno).</li><li>Dichiara esigenze e allergie: Sou alérgico a nozes (sono allergico alle noci), Sem picante, por favor (senza piccante, per favore).</li><li>Chiudi con conto e complimento: A conta, por favor (il conto, per favore), Estava delicioso, obrigado (era delizioso, grazie).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In una tasca di Lisbona ordini: Queria o peixe do dia grelhado e uma salada, por favor. Depois, um pastel de nata e um café. Il cameriere porta tutto giusto e alla fine sorride per il complimento: Estava tudo delicioso. Hai ordinato piatto, contorno, dolce tipico e caffè in portoghese dall'inizio alla fine, senza mai aprire il traduttore.</p></div><p><strong>Errori da evitare:</strong> ordinare indicando il menu col dito senza provare a dire il piatto (i camerieri apprezzano lo sforzo e aiutano), confondere peixe (pesce) e carne al momento dell'ordine, dimenticare che in Portogallo gli antipasti portati subito al tavolo si pagano: se non li vuoi, dillo subito con gentilezza.</p><p>Un consiglio in più: Costruisci il tuo menu portoghese personale: i cinque piatti che ordineresti davvero, scritti e pronunciati a casa. In viaggio ordinerai proprio quelli, e li ordinerai bene.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Queria è la formula gentile per ordinare, come vorrei.</li><li>Peixe è il pesce, sobremesa è il dolce, conta è il conto.</li><li>Gli antipasti serviti subito al tavolo, in Portogallo, sono a pagamento.</li></ul></div>"
+    },
+    { "video": "video-lezioni/portoghese-da-zero/lezione-5.mp4", "pdf": "pdf-lezioni/portoghese-da-zero/lezione-5.pdf",
+      "t": "Albergo, acquisti e frasi di ogni giorno",
+      "testo": "<p>Oltre al ristorante, la giornata del viaggiatore è fatta di albergo, negozi, biglietti e piccole commissioni. Il portoghese quotidiano premia chi conosce le frasi di servizio: chiedere la colazione, provare un capo, comprare un biglietto, chiedere uno sconto dove è lecito. Questa lezione raccoglie le situazioni di ogni giorno in un unico percorso, così alla fine della settimana in Portogallo gestisci da solo quasi tutto ciò che ti serve.</p><p>Per procedere, segui questi passi:</p><ol><li>In albergo: Tenho uma reserva em nome de... (ho una prenotazione a nome di...), A que horas é o pequeno-almoço? (A che ora è la colazione?), Qual é a palavra-passe do wifi? (Qual è la password del wifi?).</li><li>Nei negozi: Estou só a ver, obrigado (sto solo guardando, grazie), Posso experimentar? (Posso provarlo?), Tem um tamanho mais pequeno? (Ha una taglia più piccola?).</li><li>Per i biglietti: Dois bilhetes para Sintra, por favor (due biglietti per Sintra, per favore), A que horas parte o comboio? (A che ora parte il treno?).</li><li>Per le commissioni utili: Onde posso comprar selos? (Dove posso comprare francobolli?), Tem um mapa da cidade? (Ha una mappa della città?).</li><li>Per i saluti quotidiani incrociati per strada: Bom dia, Boa tarde, Até amanhã (a domani), Com licença quando passi tra le persone.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In un albergo a Coimbra fai tutto da sola in portoghese: Bom dia, tenho uma reserva em nome de Moretti. A que horas é o pequeno-almoço? Poi chiedi i biglietti del treno per il giorno dopo alla reception e una mappa della città. La receptionist ti risponde in portoghese lento e ti segna orari e binario sul foglio: autonomia completa, costruita frase dopo frase.</p></div><p><strong>Errori da evitare:</strong> usare parole spagnole convinti che siano portoghesi (treno è comboio, non tren; colazione è pequeno-almoço), chiedere sconti nei negozi normali dove non è uso, dimenticare com licença quando passi o interrompi: è la formula di cortesia più usata della giornata.</p><p>Un consiglio in più: Tieni una pagina del telefono con le tue frasi di servizio già pronte — albergo, taglia, biglietti, mappa — con i tuoi dati inseriti: in viaggio si copia e si adatta, non si improvvisa da zero.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Pequeno-almoço è la colazione, comboio è il treno.</li><li>Posso experimentar? chiede di provare un capo.</li><li>Com licença è il passepartout di cortesia della giornata.</li></ul></div>"
+    },
+    { "video": "video-lezioni/portoghese-da-zero/lezione-6.mp4", "pdf": "pdf-lezioni/portoghese-da-zero/lezione-6.pdf",
+      "t": "Salute, aiuto e imprevisti: le frasi che proteggono",
+      "testo": "<p>Anche in un paese accogliente come il Portogallo un imprevisto può capitare: un malessere, un oggetto perso, un volo in ritardo. Le frasi portoghesi di questa lezione sono poche ma vanno sapute con sicurezza, perché proteggono te e chi viaggia con te. Prepararle a casa, insieme ai documenti fotografati e ai numeri utili, è il modo più semplice per trasformare un problema in un episodio gestito e raccontato con un sorriso al rientro.</p><p>Per procedere, segui questi passi:</p><ol><li>Per la salute: Não me sinto bem (non mi sento bene), Dói-me a cabeça (mi fa male la testa), Tenho febre (ho la febbre), Onde fica a farmácia mais próxima? (Dov'è la farmacia più vicina?).</li><li>Per le allergie e le cure abituali: Sou alérgico a... (sono allergico a...), Tomo medicamentos para a tensão (prendo medicine per la pressione).</li><li>Per gli oggetti persi: Perdi a minha carteira (ho perso il portafoglio), Perdi o passaporte (ho perso il passaporto), Esqueci-me do telemóvel no táxi (ho dimenticato il cellulare nel taxi).</li><li>Per l'aiuto urgente: Preciso de ajuda (ho bisogno di aiuto), Chame uma ambulância, por favor (chiami un'ambulanza, per favore), É uma emergência (è un'emergenza).</li><li>Per i trasporti in crisi: O meu voo está atrasado (il mio volo è in ritardo), Perdi a ligação (ho perso la coincidenza), Qual é o próximo comboio? (Qual è il prossimo treno?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Faro tua moglie si sente male dopo cena. In albergo dici subito: A minha mulher não se sente bem, tem febre. Pode chamar um médico, por favor? La reception chiama il medico di guardia e annota le sue allergie, che avevi pronte in portoghese su un biglietto. Visita in un'ora e notte tranquilla: le frasi preparate hanno lavorato mentre tu pensavi solo a lei.</p></div><p><strong>Errori da evitare:</strong> minimizzare un malessere per non disturbare (in albergo sono abituati e preferiscono saperlo subito), non avere le allergie scritte in portoghese, tenere passaporto e carte nello stesso portafoglio: separali, così un furto non ti lascia senza tutto.</p><p>Un consiglio in più: Prepara il kit sicurezza del viaggio: biglietto con allergie e farmaci in portoghese, foto dei documenti, numero dell'albergo e dell'assicurazione. Cinque minuti a casa valgono ore di calma in emergenza.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Não me sinto bem dichiara un malessere in modo chiaro.</li><li>Perdi significa ho perso, preciso de ajuda significa ho bisogno di aiuto.</li><li>Ambulância ed emergência sono le parole dell'urgenza.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come saluti una persona alle dieci del mattino in Portogallo?",
+      "opzioni": [
+        "Boa noite",
+        "Bom dia",
+        "Boa tarde"
+      ],
+      "corretta": 1,
+      "perche": "Bom dia si usa la mattina; boa tarde dal pomeriggio e boa noite dalla sera."
+    },
+    {
+      "q": "Una donna portoghese come dice «grazie»?",
+      "opzioni": [
+        "Obrigado",
+        "Gracias",
+        "Obrigada"
+      ],
+      "corretta": 2,
+      "perche": "Le donne dicono obrigada, gli uomini obrigado."
+    },
+    {
+      "q": "«Chamo-me Luca, sou italiano» significa:",
+      "opzioni": [
+        "Mi chiamo Luca, sono italiano",
+        "Chiamo Luca, è italiano",
+        "Luca è il mio amico italiano"
+      ],
+      "corretta": 0,
+      "perche": "Chamo-me vuol dire mi chiamo e sou significa sono."
+    },
+    {
+      "q": "Come chiedi quanto costa qualcosa?",
+      "opzioni": [
+        "Quanto custa?",
+        "Que horas são?",
+        "Onde fica?"
+      ],
+      "corretta": 0,
+      "perche": "Quanto custa? è la domanda standard per il prezzo."
+    },
+    {
+      "q": "Quale giorno viene dopo la terça-feira (martedì)?",
+      "opzioni": [
+        "Segunda-feira",
+        "Quarta-feira",
+        "Sexta-feira"
+      ],
+      "corretta": 1,
+      "perche": "La sequenza è segunda, terça, quarta, quinta, sexta: dopo martedì viene mercoledì, quarta-feira."
+    },
+    {
+      "q": "Ti dicono «vire à esquerda». Cosa fai?",
+      "opzioni": [
+        "Vai dritto",
+        "Giri a destra",
+        "Giri a sinistra"
+      ],
+      "corretta": 2,
+      "perche": "À esquerda significa a sinistra; à direita è a destra."
+    },
+    {
+      "q": "Al ristorante, cosa ordini con «Queria o peixe do dia»?",
+      "opzioni": [
+        "La carne del giorno",
+        "Il pesce del giorno",
+        "La zuppa del giorno"
+      ],
+      "corretta": 1,
+      "perche": "Peixe è il pesce e queria è la formula gentile per ordinare."
+    },
+    {
+      "q": "In albergo, il «pequeno-almoço» è:",
+      "opzioni": [
+        "La cena leggera",
+        "La camera piccola",
+        "La colazione"
+      ],
+      "corretta": 2,
+      "perche": "Pequeno-almoço è il nome portoghese della colazione."
+    },
+    {
+      "q": "Come dici che hai perso il portafoglio?",
+      "opzioni": [
+        "Perdi a minha carteira",
+        "A carteira está longe",
+        "Quero uma carteira nova"
+      ],
+      "corretta": 0,
+      "perche": "Perdi a minha carteira dichiara lo smarrimento del portafoglio."
+    },
+    {
+      "q": "In un'emergenza, «Preciso de ajuda» significa:",
+      "opzioni": [
+        "Ho bisogno di aiuto",
+        "Posso aiutare io",
+        "Aiuto gli altri volentieri"
+      ],
+      "corretta": 0,
+      "perche": "Preciso de ajuda è la frase per chiedere aiuto in portoghese."
+    }
+  ]
+},
+{
+  "id": "greco-per-vacanze",
+  "area": "lingue",
+  "stato": "attivo",
+  "titolo": "Greco per le vacanze",
+  "livello": "Base",
+  "descrizione": "Il greco essenziale e gentile per una vacanza in Grecia: salutare, ringraziare, chiedere indicazioni, ordinare in taverna, comprare al mercato e risolvere i piccoli imprevisti. Le parole greche sono scritte in caratteri latini con la pronuncia guidata, e ogni frase è accompagnata dalla traduzione italiana: non serve conoscere l'alfabeto greco per farsi voler bene dai greci.",
+  "lezioni": [
+    { "video": "video-lezioni/greco-per-vacanze/lezione-1.mp4", "pdf": "pdf-lezioni/greco-per-vacanze/lezione-1.pdf",
+      "t": "Saluti greci: il sorriso che apre ogni porta",
+      "testo": "<p>I greci premiano come pochi altri popoli chi prova a parlare la loro lingua: bastano un saluto e un grazie in greco per trasformare uno scambio qualsiasi in un momento di simpatia, con consigli, assaggi e sorrisi in più. Il greco dei saluti cambia con l'ora del giorno e ha formule di benvenuto caldissime. Questa lezione, tutta in caratteri latini, ti dà i saluti, i ringraziamenti e le prime presentazioni per iniziare ogni giornata di vacanza nel modo giusto.</p><p>Per procedere, segui questi passi:</p><ol><li>Saluta secondo l'ora: Kaliméra (buongiorno, fino al primo pomeriggio), Kalispéra (buonasera, dal tardo pomeriggio), Kaliníchta (buonanotte, quando si va a dormire).</li><li>Usa le parole di cortesia in ogni scambio: Efcharistó (grazie), Parakaló (per favore e anche prego), Signómi (mi scusi).</li><li>Presentati in modo semplice: Me léne Marco (mi chiamo Marco), Ime Italós (sono italiano), Apó tin Sikeliá (dalla Sicilia).</li><li>Chiedi come sta e rispondi: Ti kánis? (Come stai?), Kalá, efcharistó (bene, grazie), Ki esís? (E lei? / E voi?).</li><li>Congedati con calore: Ya sas (arrivederci, forma di cortesia), Kaló taxídi (buon viaggio), Tha ta poúme (a presto, ci vediamo).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Rodi entri in una piccola taverna a gestione familiare e saluti: Kalispéra! Il proprietario si illumina: Kalispéra, kalós írthate! Ti porta al tavolo migliore e a fine cena offre un dolce dicendo che pochi turisti salutano in greco. Due parole imparate a casa hanno cambiato il livello dell'accoglienza per tutta la serata.</p></div><p><strong>Errori da evitare:</strong> usare kaliníchta come saluto serale di arrivo (è solo per andare a dormire; all'arrivo si dice kalispéra), dimenticare efcharistó dopo ogni piccolo servizio, parlare subito inglese senza provare il saluto greco: lo sforzo iniziale è il gesto che i greci ricompensano di più.</p><p>Un consiglio in più: Inizia ogni mattina di vacanza salutando in greco chiunque incontri — reception, bar, spiaggia: dopo tre giorni i saluti greci ti usciranno senza pensare e la vacanza avrà un altro sapore.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Kaliméra è il buongiorno, kalispéra è il buonasera.</li><li>Efcharistó significa grazie, parakaló per favore e prego.</li><li>Un saluto in greco vale più di dieci frasi in inglese.</li></ul></div>"
+    },
+    { "video": "video-lezioni/greco-per-vacanze/lezione-2.mp4", "pdf": "pdf-lezioni/greco-per-vacanze/lezione-2.pdf",
+      "t": "Numeri, prezzi e mercato greco",
+      "testo": "<p>Nei mercati e nei negozi greci i numeri servono per prezzi, pesi e quantità, e contrattare con garbo fa parte del gioco solo in certi contesti, come i mercatini. Il greco conta in modo regolare e molte cifre ricordano parole italiane di origine greca. Questa lezione costruisce i numeri da uno a cento, le domande sui prezzi e le frasi per comprare frutta, souvenir e prodotti tipici senza fraintendimenti sulle quantità.</p><p>Per procedere, segui questi passi:</p><ol><li>Conta il primo blocco: éna (uno), dío (due), tría (tre), téssera (quattro), pénde (cinque), éxi (sei), eftá (sette), októ (otto), enéa (nove), déka (dieci).</li><li>Costruisci le decine: íkosi (venti), triánda (trenta), saránda (quaranta), penínda (cinquanta), ekató (cento).</li><li>Chiedi i prezzi: Póso káni? (Quanto costa?), Póso échi to kiló? (Quanto costa al chilo?), per i mercati è la domanda fondamentale.</li><li>Compra con quantità precise: Éna kiló, parakaló (un chilo, per favore), Míso kiló (mezzo chilo), Lígo (poco), Polí (molto).</li><li>Chiudi la spesa: Tha páro aftó (prendo questo), Me kartá í me metritá? — in realtà chiedi tu: Boró na pliróso me kárta? (Posso pagare con la carta?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Al mercato di Atene vuoi olive e feta. Chiedi: Póso échi to kiló? Poi ordini: Míso kiló apó aftés, parakaló, ke dío ekatostá feta. Il venditore pesa, aggiunge qualche oliva in più e ti saluta con un sorriso. Quantità dette in greco, spesa precisa e un piccolo regalo: è il mercato come lo vivono i greci, non i turisti di passaggio.</p></div><p><strong>Errori da evitare:</strong> indicare la merce con le mani senza dire la quantità (al banco serve la parola esatta), contrattare nei negozi normali con prezzi esposti dove non è uso, confondere déka (dieci) con dío (due) quando si detta un prezzo in fretta: ripeti sempre il totale capito.</p><p>Un consiglio in più: Allena i numeri contando in greco le cose della vacanza: gradini, ombrelloni, isole viste dal traghetto. Associare i numeri a immagini vere li fissa molto più di una lista ripetuta in camera.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Póso káni? chiede quanto costa qualsiasi cosa.</li><li>Éna, dío, tría sono i primi tre numeri greci.</li><li>Míso kiló significa mezzo chilo, domanda tipica del mercato.</li></ul></div>"
+    },
+    { "video": "video-lezioni/greco-per-vacanze/lezione-3.mp4", "pdf": "pdf-lezioni/greco-per-vacanze/lezione-3.pdf",
+      "t": "Indicazioni, spiagge e traghetti",
+      "testo": "<p>La Grecia delle vacanze è fatta di isole, porti, spiagge e stradine bianche: muoversi bene significa saper chiedere dove si trova qualcosa, capire destra e sinistra in greco e gestire orari di autobus e traghetti. Le domande sono semplici e i greci rispondono con grande disponibilità, spesso accompagnandoti per un pezzo di strada. Questa lezione copre indicazioni, mezzi e le frasi del porto, dove perdere una coincidenza costa mezza giornata di mare.</p><p>Per procedere, segui questi passi:</p><ol><li>Apri con cortesia: Signómi (mi scusi), Pou íne...? (Dov'è...?), Pou íne i paralía? (Dov'è la spiaggia?), Pou íne to limáni? (Dov'è il porto?).</li><li>Impara le direzioni: dexiá (a destra), aristerá (a sinistra), ísia (dritto), kondá (vicino), makriá (lontano).</li><li>Per autobus e taxi: Pou íne i stási? (Dov'è la fermata?), Éna isitírio, parakaló (un biglietto, per favore), S' aftí tin diéfthinsi, parakaló (a questo indirizzo, per favore).</li><li>Per i traghetti: Ti óra févgi to plío? (A che ora parte la nave?), Ti óra ftáni? (A che ora arriva?), Éna isitírio gia tin... (un biglietto per...).</li><li>Se non capisci, chiedi con un sorriso: Boríte na to epanalávete sigá-sigá? (Può ripeterlo lentamente?), dove sigá-sigá vuol dire piano piano ed è amatissimo dai greci.</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>A Naxos devi raggiungere il porto per il traghetto delle 14. Alla fermata chiedi: Signómi, ti óra févgi to plío gia Santoríni? Una signora risponde e aggiunge che l'autobus per il porto passa tra cinque minuti, proprio lì. Prendi autobus e traghetto senza corse né ansia: una domanda fatta in greco al momento giusto ha salvato la coincidenza e il pomeriggio a Santorini.</p></div><p><strong>Errori da evitare:</strong> affidarsi solo al navigatore nelle stradine dei villaggi dove la rete non arriva, confondere dexiá e aristerá sotto pressione, arrivare al porto all'ultimo minuto: ai traghetti greci si arriva con mezz'ora di anticipo, sempre.</p><p>Un consiglio in più: Scrivi in greco traslitterato, sul telefono, i nomi dei tuoi luoghi chiave — albergo, porto, spiaggia preferita — con la pronuncia: mostrarli o leggerli a chi chiedi elimina gli equivoci sui nomi propri, che sono i più difficili da pronunciare.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Pou íne chiede dov'è un luogo.</li><li>Dexiá è destra, aristerá è sinistra, ísia è dritto.</li><li>Plío è la nave e limáni è il porto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/greco-per-vacanze/lezione-4.mp4", "pdf": "pdf-lezioni/greco-per-vacanze/lezione-4.pdf",
+      "t": "In taverna: ordinare i piatti greci veri",
+      "testo": "<p>La taverna è il cuore della vacanza greca: tavoli all'aperto, piatti da condividere al centro, olio nuovo e conto che arriva con calma. Ordinare in greco, anche solo i nomi dei piatti e le formule di cortesia, cambia il rapporto con chi serve e spesso migliora anche ciò che arriva in tavola. Questa lezione dà le frasi per il tavolo, i piatti classici da saper nominare, le richieste su ingredienti e allergie e la chiusura con conto e complimenti.</p><p>Per procedere, segui questi passi:</p><ol><li>Chiedi il tavolo: Éna trapézi gia dío, parakaló (un tavolo per due, per favore), Échete trapézi éxo? (Avete un tavolo fuori?).</li><li>Ordina i classici per nome: tin choriátiki (l'insalata greca), souvláki (spiedini), mousaká (la moussaka), tzatzíki (la salsa di yogurt e cetriolo), chtapódi (polpo).</li><li>Chiedi ingredienti e cottura: Ti échi mésa? (Cosa c'è dentro?), Íne pikántiko? (È piccante?), Xorís karídia, parakaló (senza noci, per favore).</li><li>Dichiara le allergie in modo fermo: Íme allergikós sta karídia (sono allergico alle noci), la formula cambia in allergikí se a parlare è una donna.</li><li>Chiudi con conto e cuore: To logariasmó, parakaló (il conto, per favore), Ítan óla nostimótata, efcharistó (era tutto buonissimo, grazie).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>In una taverna a Creta ordini in greco: Tin choriátiki, éna souvláki ke chtapódi sti schára, parakaló. E aggiungi: Xorís pikántika gia to pedí. Il cameriere, sorpreso e contento, porta i piatti giusti e alla fine offre anguria fresca a tutta la famiglia. Il conto arriva con calma, ma ormai anche l'attesa fa parte della serata greca che hai imparato a vivere.</p></div><p><strong>Errori da evitare:</strong> avere fretta in taverna e mostrarla: i tempi greci sono parte dell'esperienza, non un disservizio; non dichiarare allergie sperando di riconoscere gli ingredienti nei piatti condivisi al centro tavola; dimenticare che molti piatti si ordinano per il centro e si condividono: chiedere un piatto a testa come in Italia spesso significa troppo cibo.</p><p>Un consiglio in più: Impara i nomi dei cinque piatti che ami di più prima di partire e ordinali in greco dalla prima sera: la taverna ricambia chi ordina nella sua lingua con un'attenzione che i menu tradotti non comprano.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Trapézi è il tavolo, logariasmós è il conto.</li><li>Choriátiki è la vera insalata greca, con feta e olive.</li><li>In taverna molti piatti si condividono al centro del tavolo.</li></ul></div>"
+    },
+    { "video": "video-lezioni/greco-per-vacanze/lezione-5.mp4", "pdf": "pdf-lezioni/greco-per-vacanze/lezione-5.pdf",
+      "t": "Albergo, camere e piccole richieste in greco",
+      "testo": "<p>Anche in Grecia l'albergo o la pensione familiare parla un linguaggio semplice: prenotazione, camera, notti, colazione, aria condizionata. Le strutture sono spesso a gestione familiare e una richiesta in greco, detta con cortesia, riceve risposte generose: un cambio camera, una colazione anticipata per il traghetto, un asciugamano in più. Questa lezione prepara arrivo, soggiorno e partenza, con le frasi per segnalare un problema senza rovinare il clima di ospitalità.</p><p>Per procedere, segui questi passi:</p><ol><li>All'arrivo: Écho krátisi sto ónoma... (ho una prenotazione a nome...), Gia trís níchtes (per tre notti), To domátio íne étimo? (La camera è pronta?).</li><li>Chiedi l'essenziale: Ti óra íne to proinó? (A che ora è la colazione?), Pou íne to asansér? (Dov'è l'ascensore?), Poiós íne o kodikós tou wifi? (Qual è il codice del wifi?).</li><li>Durante il soggiorno: Boró na écho mia akómi petseta, parakaló? (Posso avere un altro asciugamano, per favore?).</li><li>Segnala un problema con calma: Signómi, den échi zestó neró sto domátio (mi scusi, in camera non c'è acqua calda), To klimatistikó den dulévi (l'aria condizionata non funziona).</li><li>Alla partenza: Févgo ávrio to proí norís (parto domani mattina presto), Boró na afíso tis aposkevés edó? (Posso lasciare i bagagli qui?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Devi prendere il traghetto delle sei e la colazione in albergo inizia alle sette. La sera prima dici alla titolare: Ávrio févgo polí norís gia to plío. Boró na écho to proinó stis pénde mísí? Lei sorride: la mattina trovi caffè, pane e marmellata pronti in cucina solo per te. Chiedere in greco, il giorno prima e con cortesia, ha trasformato un problema di orari in un gesto di ospitalità memorabile.</p></div><p><strong>Errori da evitare:</strong> chiedere favori speciali la mattina stessa all'ultimo minuto, segnalare un guasto solo alla partenza, lasciare la camera senza salutare la famiglia che gestisce la struttura: in Grecia il saluto finale con efcharistó gia óla (grazie di tutto) è atteso e ricordato.</p><p>Un consiglio in più: Annota le tre richieste che fai più spesso in albergo — asciugamano, colazione anticipata, bagagli in deposito — già pronte in greco sul telefono: sono le frasi che trasformano un soggiorno buono in un soggiorno su misura.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Krátisi è la prenotazione, domátio è la camera, proinó è la colazione.</li><li>Petseta significa asciugamano.</li><li>I favori si chiedono il giorno prima, mai all'ultimo minuto.</li></ul></div>"
+    },
+    { "video": "video-lezioni/greco-per-vacanze/lezione-6.mp4", "pdf": "pdf-lezioni/greco-per-vacanze/lezione-6.pdf",
+      "t": "Salute, aiuto e imprevisti in vacanza",
+      "testo": "<p>Sole forte, scottature, una medusa, un oggetto perso in spiaggia: gli imprevisti greci sono quasi sempre piccoli, ma vanno comunicati bene per risolverli in fretta. Le frasi di questa lezione coprono farmacia, malesseri leggeri, oggetti smarriti e aiuto urgente, con le parole per spiegare cosa è successo a chi può aiutarti. Prepararle prima di partire è il modo migliore per non averne bisogno con l'ansia addosso.</p><p>Per procedere, segui questi passi:</p><ol><li>Per i malesseri: Den esthanome kalá (non mi sento bene), Ponái to kefáli mou (mi fa male la testa), Écho pireto (ho la febbre), Káika ston ílio (mi sono scottato al sole).</li><li>In farmacia: Pou íne to farmakío? (Dov'è la farmacia?), Thélo káti gia ton ponokéfalo (vorrei qualcosa per il mal di testa), Chriázete sintagí? (Serve la ricetta?).</li><li>Per gli oggetti persi: Échasa to portofóli mou (ho perso il portafoglio), Échasa to diavatírio (ho perso il passaporto), Xéchasa to kinitó sto taxí (ho dimenticato il cellulare nel taxi).</li><li>Per l'aiuto urgente: Chriázome voíthia (ho bisogno di aiuto), Kaléste éna asthenofóro, parakaló (chiamate un'ambulanza, per favore), Íne epígon (è urgente).</li><li>Per il mare e la spiaggia: Me tsíbise médousa (mi ha punto una medusa), Pou íne o navagosóstis? (Dov'è il bagnino?).</li></ol><div class=\"lez-pratica\"><h3>In pratica</h3><p>Sulla spiaggia di Creta una medusa ti sfiora il braccio. Vai dal bagnino e dici: Signómi, me tsíbise médousa. Lui capisce al volo, ti tratta il braccio e ti indica la farmacia vicina per la crema: Thélo káti gia tsíbima médousas. In venti minuti il bruciore cala e torni sotto l'ombrellone. Conoscere la frase giusta ha accorciato il problema invece di allungare la giornata in un pronto soccorso a gesti.</p></div><p><strong>Errori da evitare:</strong> sottovalutare scottature e punture continuando a esporsi al sole, non sapere dire le proprie allergie in greco (la formula della lezione sulla taverna va imparata a memoria), tenere tutti i documenti e le carte in un unico portafoglio portato in spiaggia.</p><p>Un consiglio in più: Salva nel telefono le frasi di questa lezione in una nota unica chiamata Aiuto in greco, con allergie e farmaci scritti: è la pagina che speri di non aprire mai, ma che deve esistere prima della partenza.</p><div class=\"lez-riepilogo\"><h3>Da ricordare</h3><ul><li>Farmakío è la farmacia, pireto è la febbre.</li><li>Échasa significa ho perso, chriázome voíthia significa ho bisogno di aiuto.</li><li>Le frasi di emergenza si preparano a casa, non si improvvisano.</li></ul></div>"
+    }
+  ],
+  "soglia": 80,
+  "domande": [
+    {
+      "q": "Come saluti una persona alle nove del mattino in Grecia?",
+      "opzioni": [
+        "Kaliníchta",
+        "Kaliméra",
+        "Kalispéra"
+      ],
+      "corretta": 1,
+      "perche": "Kaliméra è il buongiorno che si usa fino al primo pomeriggio."
+    },
+    {
+      "q": "«Efcharistó» significa:",
+      "opzioni": [
+        "Per favore",
+        "Mi scusi",
+        "Grazie"
+      ],
+      "corretta": 2,
+      "perche": "Efcharistó è il grazie greco; parakaló è per favore e prego."
+    },
+    {
+      "q": "All'arrivo in un locale alle otto di sera, il saluto giusto è:",
+      "opzioni": [
+        "Kalispéra",
+        "Kaliméra",
+        "Kaliníchta"
+      ],
+      "corretta": 0,
+      "perche": "Kalispéra è il buonasera dell'arrivo; kaliníchta si dice solo andando a dormire."
+    },
+    {
+      "q": "Come chiedi quanto costa un oggetto?",
+      "opzioni": [
+        "Pou íne aftó?",
+        "Póso káni?",
+        "Ti óra íne?"
+      ],
+      "corretta": 1,
+      "perche": "Póso káni? è la domanda standard per chiedere un prezzo."
+    },
+    {
+      "q": "Al mercato ordini «míso kiló». Quanto ricevi?",
+      "opzioni": [
+        "Un chilo",
+        "Due chili",
+        "Mezzo chilo"
+      ],
+      "corretta": 2,
+      "perche": "Míso significa mezzo: míso kiló è mezzo chilo."
+    },
+    {
+      "q": "Ti indicano «dexiá, metá ísia». Cosa devi fare?",
+      "opzioni": [
+        "Girare a sinistra e poi tornare",
+        "Girare a destra, poi andare dritto",
+        "Fermarti subito"
+      ],
+      "corretta": 1,
+      "perche": "Dexiá è destra e ísia è dritto."
+    },
+    {
+      "q": "«Pou íne to limáni?» chiede dov'è:",
+      "opzioni": [
+        "La spiaggia",
+        "La stazione",
+        "Il porto"
+      ],
+      "corretta": 2,
+      "perche": "Limáni è il porto, parola chiave per i traghetti tra le isole."
+    },
+    {
+      "q": "In taverna, la «choriátiki» è:",
+      "opzioni": [
+        "L'insalata greca",
+        "Una zuppa di pesce",
+        "Il dolce della casa"
+      ],
+      "corretta": 0,
+      "perche": "La choriátiki è la vera insalata greca con pomodori, cetrioli, feta e olive."
+    },
+    {
+      "q": "Come chiedi il conto in taverna?",
+      "opzioni": [
+        "To trapézi, parakaló",
+        "To logariasmó, parakaló",
+        "To proinó, parakaló"
+      ],
+      "corretta": 1,
+      "perche": "Logariasmós è il conto; trapézi è il tavolo e proinó è la colazione."
+    },
+    {
+      "q": "Hai perso il passaporto. Quale frase usi?",
+      "opzioni": [
+        "Échasa to diavatírio",
+        "Thélo éna diavatírio",
+        "Pou íne to diavatírio sas?"
+      ],
+      "corretta": 0,
+      "perche": "Échasa to diavatírio dichiara lo smarrimento del passaporto in modo chiaro."
+    }
+  ]
 }
 ];
 
@@ -4680,26 +6050,6 @@ window.ACC_CORSI = [
 // Formato compatto: [id, titolo, livello] per area.
 window.ACC_ARRIVI = {
   "informatica-pc": [
-    [
-      "word-senza-segreti",
-      "Word senza segreti: lettere e documenti in ordine",
-      "Base"
-    ],
-    [
-      "excel-vita-quotidiana",
-      "Excel per la vita di tutti i giorni",
-      "Base"
-    ],
-    [
-      "fogli-calcolo-negozio",
-      "Fogli di calcolo per il negozio: listini e conti",
-      "Intermedio"
-    ],
-    [
-      "presentazioni-semplici",
-      "Presentazioni semplici che si capiscono",
-      "Base"
-    ],
     [
       "pc-zero-assoluto",
       "Il PC per chi parte da zero assoluto",
@@ -4849,39 +6199,9 @@ window.ACC_ARRIVI = {
   ],
   "lingue": [
     [
-      "inglese-per-bambini",
-      "Inglese per bambini: giocare e imparare",
-      "Base"
-    ],
-    [
-      "portoghese-da-zero",
-      "Portoghese da zero",
-      "Base"
-    ],
-    [
-      "greco-per-vacanze",
-      "Greco per le vacanze",
-      "Base"
-    ],
-    [
-      "inglese-salute",
-      "Inglese della salute: visite e farmacia",
-      "Base"
-    ],
-    [
       "inglese-email-messaggi",
       "Inglese per email e messaggi",
       "Intermedio"
-    ],
-    [
-      "spagnolo-accogliere-clienti",
-      "Spagnolo per accogliere clienti",
-      "Intermedio"
-    ],
-    [
-      "francese-per-viaggiare",
-      "Francese per viaggiare",
-      "Base"
     ],
     [
       "inglese-avanzato-notizie",
